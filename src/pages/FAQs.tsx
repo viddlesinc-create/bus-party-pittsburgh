@@ -35,11 +35,11 @@ const FAQs = () => {
         },
         {
           question: "Do you require a deposit to secure my booking?",
-          answer: "Yes, we require a 25% deposit to secure your reservation. The remaining balance is due on the day of service. We accept cash, credit cards, and PayPal for your convenience."
+          answer: "Yes, a deposit is required to secure your reservation. The amount and balance terms are set out in your written booking agreement. We accept cash, credit cards, and PayPal for your convenience."
         },
         {
           question: "Can I modify or cancel my reservation?",
-          answer: "Modifications can be made up to 48 hours before your event at no charge. Cancellations made 7+ days in advance receive a full refund minus a $50 processing fee. Cancellations within 7 days forfeit the deposit."
+          answer: "Modifications can be made up to 48 hours before your event at no charge. Cancellation terms are set out in your booking agreement, and refunds are more generous the further ahead you cancel."
         },
         {
           question: "What if I need to extend my rental time?",
@@ -53,7 +53,7 @@ const FAQs = () => {
       faqs: [
         {
           question: "How much does a party bus rental cost in Pittsburgh?",
-          answer: "Pricing varies by vehicle size, day of week, and duration. Mini buses (8-12 passengers) start at $150/hour, while our largest party buses (26-30 passengers) are $250/hour. All rentals have a 3-4 hour minimum. Contact us for exact pricing for your event."
+          answer: "Pricing varies by vehicle size, date, and duration. Mini buses (8-12 passengers) have the lowest hourly rate and our largest party buses (26-30 passengers) the highest. All rentals have a 3-4 hour minimum. Contact us for an exact quote for your event."
         },
         {
           question: "What's included in the rental price?",
@@ -61,11 +61,11 @@ const FAQs = () => {
         },
         {
           question: "Are there any hidden fees I should know about?",
-          answer: "No hidden fees! We're completely transparent about pricing. The only additional charges might be: gratuity (18-20% suggested), extra stops beyond 3 ($15 each), waiting time beyond 15 minutes ($50/hour), and any damage or excessive cleaning ($100-300)."
+          answer: "No hidden fees. The only additional charges might be: gratuity (18-20% customary), extra stops beyond 3, waiting time beyond 15 minutes, and any damage or excessive cleaning. Each optional charge is listed in your written quote before you book."
         },
         {
           question: "Do you offer any discounts?",
-          answer: "Yes! We offer discounts for: weekday bookings (Monday-Thursday), off-season events, military personnel, and repeat customers. Ask about our student discounts for prom and graduation events."
+          answer: "We do not run published discounts. Every booking is quoted individually, and weekday and off-season dates have the most availability if your date is flexible."
         }
       ]
     },
@@ -97,7 +97,7 @@ const FAQs = () => {
       faqs: [
         {
           question: "Are your drivers licensed and insured?",
-          answer: "Yes! All our chauffeurs have commercial driver's licenses (CDL), undergo background checks, regular drug testing, and defensive driving training. Our company carries comprehensive insurance including $2M liability coverage."
+          answer: "Yes! All our chauffeurs have commercial driver's licenses (CDL), undergo background checks, regular drug testing, and defensive driving training. Our company carries comprehensive commercial liability insurance."
         },
         {
           question: "Can we bring our own alcohol?",
@@ -105,7 +105,7 @@ const FAQs = () => {
         },
         {
           question: "What's your policy on smoking?",
-          answer: "Smoking is strictly prohibited inside all vehicles. This includes cigarettes, cigars, e-cigarettes, and vaping devices. Violations result in a $300 cleaning fee. We can make stops for smoking breaks upon request."
+          answer: "Smoking is strictly prohibited inside all vehicles. This includes cigarettes, cigars, e-cigarettes, and vaping devices. Violations result in a cleaning fee. We can make stops for smoking breaks upon request."
         },
         {
           question: "What happens if there's bad weather?",
@@ -131,7 +131,7 @@ const FAQs = () => {
         },
         {
           question: "Can you accommodate multiple stops?",
-          answer: "Absolutely! Up to 3 stops are included in your rental. Additional stops are $15 each. We can coordinate complex itineraries including restaurant reservations, venue timing, and photo locations."
+          answer: "Absolutely! Up to 3 stops are included in your rental. Additional stops are priced in your quote. We can coordinate complex itineraries including restaurant reservations, venue timing, and photo locations."
         }
       ]
     }
@@ -337,11 +337,11 @@ const FAQs = () => {
               { topic: "Booking Timeline", answer: "Book 2-4 weeks in advance for best availability" },
               { topic: "Group Size", answer: "We accommodate groups from 2 to 30 passengers" },
               { topic: "Service Area", answer: "All of Pittsburgh and surrounding communities" },
-              { topic: "Pricing", answer: "Starting at $150/hour with 3-4 hour minimums" },
+              { topic: "Pricing", answer: "Quoted per booking, with 3-4 hour minimums" },
               { topic: "Alcohol Policy", answer: "BYOB allowed for passengers 21+ with valid ID" },
               { topic: "Weather Policy", answer: "We operate in most conditions, safety first" },
-              { topic: "Payment", answer: "25% deposit required, balance due day of service" },
-              { topic: "Cancellation", answer: "Full refund for cancellations 7+ days in advance" }
+              { topic: "Payment", answer: "Deposit required; terms in your booking agreement" },
+              { topic: "Cancellation", answer: "Terms set out in your booking agreement" }
             ].map((item, index) => (
               <Card key={index} className="border-border shadow-card-custom hover:shadow-party transition-all duration-300">
                 <CardContent className="p-6 text-center">

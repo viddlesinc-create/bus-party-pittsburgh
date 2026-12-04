@@ -162,12 +162,6 @@ export const organizationSchema = {
           "name": "Party Bus Rental",
           "description": "Luxury party buses for groups of 12-30 passengers with premium sound systems, LED lighting, and full bar setup",
           "url": "https://pittpartybus.com/fleet"
-        },
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "price": "150",
-          "priceCurrency": "USD",
-          "unitText": "HOUR"
         }
       },
       {
@@ -177,12 +171,6 @@ export const organizationSchema = {
           "name": "Small Party Bus Rental",
           "description": "Mini party buses for 8-14 passengers, perfect for small groups",
           "url": "https://pittpartybus.com/fleet"
-        },
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "price": "150",
-          "priceCurrency": "USD",
-          "unitText": "HOUR"
         }
       },
       {
@@ -419,7 +407,6 @@ export const articleSchema = (article: {
 export const serviceSchema = (service: {
   name: string;
   description: string;
-  price: string;
 }) => ({
   "@context": "https://schema.org",
   "@type": "Service",
@@ -434,10 +421,5 @@ export const serviceSchema = (service: {
   "areaServed": {
     "@type": "City",
     "name": BUSINESS_INFO.address.city
-  },
-  "offers": {
-    "@type": "Offer",
-    "price": service.price,
-    "priceCurrency": "USD"
   }
 });

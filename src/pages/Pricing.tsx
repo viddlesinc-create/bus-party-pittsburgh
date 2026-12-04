@@ -17,7 +17,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { 
-  DollarSign,
+  Receipt,
   Clock,
   Users,
   Calendar,
@@ -33,7 +33,6 @@ const Pricing = () => {
   const pricingTiers = [
     {
       name: "Mini Party Bus (8-12)",
-      hourlyRate: "$150",
       minimumHours: 3,
       popular: false,
       features: [
@@ -47,7 +46,6 @@ const Pricing = () => {
     },
     {
       name: "Party Van (13-15)",
-      hourlyRate: "$175",
       minimumHours: 3,
       popular: false,
       features: [
@@ -61,7 +59,6 @@ const Pricing = () => {
     },
     {
       name: "Executive Party Bus (20-25)",
-      hourlyRate: "$200",
       minimumHours: 4,
       popular: true,
       features: [
@@ -75,7 +72,6 @@ const Pricing = () => {
     },
     {
       name: "Large Party Bus (26-30)",
-      hourlyRate: "$250",
       minimumHours: 4,
       popular: false,
       features: [
@@ -91,31 +87,32 @@ const Pricing = () => {
 
   const additionalServices = [
     { service: "Red carpet service", price: "Complimentary" },
-    { service: "Decorations setup", price: "$25-50" },
-    { service: "Extra stops (beyond 3)", price: "$15 per stop" },
-    { service: "Waiting time", price: "$50/hour" },
-    { service: "Airport pickup/drop-off", price: "$25 fee" },
-    { service: "Gratuity", price: "18-20% suggested" }
+    { service: "Up to 3 stops", price: "Included" },
+    { service: "Decorations setup", price: "Quoted on request" },
+    { service: "Extra stops (beyond 3)", price: "Quoted on request" },
+    { service: "Extended waiting time", price: "Quoted on request" },
+    { service: "Airport pickup/drop-off", price: "Quoted on request" },
+    { service: "Gratuity", price: "Not included; 18-20% customary" }
   ];
 
   const priceFactors = [
     {
       icon: Clock,
       title: "Duration",
-      description: "Most rentals have 3-4 hour minimums. Longer rentals get better per-hour rates."
+      description: "Most rentals have 3-4 hour minimums. Total cost scales with the hours you book."
     },
     {
       icon: Calendar,
       title: "Date & Time", 
-      description: "Peak times (Friday/Saturday nights, prom season) may have premium pricing."
+      description: "Friday and Saturday nights, prom season and wedding season are in highest demand."
     },
     {
       icon: Users,
       title: "Group Size",
-      description: "Larger vehicles cost more but offer better per-person value for big groups."
+      description: "Vehicle size sets the base rate, so match the bus to your real headcount."
     },
     {
-      icon: DollarSign,
+      icon: Receipt,
       title: "Distance",
       description: "Local trips within Pittsburgh area included. Long-distance may have fuel surcharges."
     }
@@ -124,14 +121,13 @@ const Pricing = () => {
   return (
     <div className="min-h-screen bg-background">
       <MetaTags 
-        title="How Much Does a Party Bus Cost? Pittsburgh Pricing | $150-250/hr"
-        description="Party bus rental costs in Pittsburgh from $150-250/hour. See pricing for 10, 15, 20, 25, 30+ passenger buses. No hidden fees. Free instant estimates."
+        title="Party Bus Prices Pittsburgh | What Sets Your Hourly Rate"
+        description="What sets the cost of a party bus in Pittsburgh: vehicle size, date, hours, rental minimums and what the rate includes. Call for a free, no-obligation quote."
         canonical="/pricing"
       />
       <StructuredData data={serviceSchema({
         name: "Party Bus Rental Pricing",
-        description: "Competitive party bus rental rates in Pittsburgh starting at $150 per hour",
-        price: "$150-250 per hour"
+        description: "Party bus rental in Pittsburgh, quoted by vehicle size, date and hours"
       })} />
       <Navigation />
       
@@ -144,11 +140,11 @@ const Pricing = () => {
       <section className="py-20 bg-hero-gradient">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-primary-foreground mb-6">
-            Pittsburgh Party Bus Pricing — Rates from $150/Hour
+            Pittsburgh Party Bus Pricing — How Your Quote Is Built
           </h1>
           <p className="text-xl text-primary-foreground/90 max-w-3xl mx-auto mb-8">
-            How much does a party bus cost in Pittsburgh? Get transparent party bus rental rates starting at $150/hour.
-            Free instant estimates with no hidden fees. All <Link to="/fleet" className="text-white hover:underline font-semibold">vehicles</Link> include 
+            How much does a party bus cost in Pittsburgh? It depends on the vehicle, the date and the hours you need,
+            so every booking gets its own free, no-obligation quote. All <Link to="/fleet" className="text-white hover:underline font-semibold">vehicles</Link> include 
             professional chauffeurs, insurance, and amenities. We serve 
             all <Link to="/locations" className="text-white hover:underline font-semibold">Pittsburgh areas</Link> for 
             any <Link to="/events" className="text-white hover:underline font-semibold">event type</Link>. 
@@ -262,7 +258,7 @@ const Pricing = () => {
               Our Pricing Structure
             </h2>
             <p className="text-xl text-muted-foreground">
-              Competitive rates with no hidden fees - what you see is what you pay
+              Four vehicle sizes, each with its own rental minimum. Call or request a quote for your rate.
             </p>
           </div>
 
@@ -276,8 +272,8 @@ const Pricing = () => {
                 )}
                 <CardHeader className="text-center">
                   <CardTitle className="text-lg">{tier.name}</CardTitle>
-                  <div className="text-2xl font-bold text-accent">{tier.hourlyRate}</div>
-                  <CardDescription>starting per hour</CardDescription>
+                  <div className="text-2xl font-bold text-accent">Call for Quote</div>
+                  <CardDescription>rate set by date and hours</CardDescription>
                   <div className="text-sm text-muted-foreground">
                     {tier.minimumHours} hour minimum
                   </div>
@@ -345,7 +341,7 @@ const Pricing = () => {
               Additional Services & Fees
             </h2>
             <p className="text-xl text-muted-foreground">
-              Optional extras and additional charges - full transparency
+              Optional extras, priced in your written quote before you book
             </p>
           </div>
 
@@ -375,11 +371,11 @@ const Pricing = () => {
                 <div className="mx-auto mb-4 p-3 bg-hero-gradient rounded-full w-fit">
                   <Shield className="h-6 w-6 text-primary-foreground" />
                 </div>
-                <CardTitle>Price Lock Guarantee</CardTitle>
+                <CardTitle>Written Quotes</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
-                  Your quoted price is locked in when you book. No surprise charges or hidden fees.
+                  Your quote is confirmed in writing before you book, with every charge listed.
                 </p>
               </CardContent>
             </Card>
@@ -389,11 +385,11 @@ const Pricing = () => {
                 <div className="mx-auto mb-4 p-3 bg-hero-gradient rounded-full w-fit">
                   <Star className="h-6 w-6 text-primary-foreground" />
                 </div>
-                <CardTitle>Best Price Promise</CardTitle>
+                <CardTitle>Right-Sized Vehicle</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
-                  We'll match any legitimate competitor's quote for comparable service and vehicles.
+                  We recommend the vehicle that fits your real headcount, not the biggest one available.
                 </p>
               </CardContent>
             </Card>
@@ -432,7 +428,7 @@ const Pricing = () => {
               Learn More About Party Bus Pricing
             </h2>
             <p className="text-xl text-muted-foreground">
-              Expert guides to help you understand costs and get the best value
+              Guides to help you understand what goes into a party bus quote
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
@@ -442,7 +438,7 @@ const Pricing = () => {
                   <CardTitle className="text-lg group-hover:text-primary transition-colors">Complete Party Bus Pricing Guide</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-muted-foreground text-sm">Comprehensive breakdown of party bus rental costs in Pittsburgh. Learn what affects pricing and how to get the best deal.</p>
+                  <p className="text-muted-foreground text-sm">What affects party bus rental costs in Pittsburgh, and how to plan a booking that fits your budget.</p>
                 </CardContent>
               </Card>
             </Link>
@@ -459,10 +455,10 @@ const Pricing = () => {
             <Link to="/blog/party-bus-vs-limo" className="group">
               <Card className="h-full border-border shadow-card-custom hover:shadow-party transition-all duration-300">
                 <CardHeader>
-                  <CardTitle className="text-lg group-hover:text-primary transition-colors">Party Bus vs Limo: Cost Comparison</CardTitle>
+                  <CardTitle className="text-lg group-hover:text-primary transition-colors">Party Bus vs Limo: Which Fits Your Group</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-muted-foreground text-sm">Compare the costs of party buses and limousines. Find out which option offers better value for your group.</p>
+                  <p className="text-muted-foreground text-sm">Compare party buses and limousines by capacity, amenities and occasion to find the right fit.</p>
                 </CardContent>
               </Card>
             </Link>
@@ -493,7 +489,7 @@ const Pricing = () => {
             <Link to="/blog/party-bus-pricing-guide" className="group">
               <div className="p-6 border border-border rounded-lg hover:border-primary hover:shadow-card-custom transition-all text-center">
                 <h3 className="font-bold text-lg mb-2 group-hover:text-primary">Pricing Guide →</h3>
-                <p className="text-sm text-muted-foreground">Complete cost breakdown</p>
+                <p className="text-sm text-muted-foreground">What affects your cost</p>
               </div>
             </Link>
             <Link to="/faqs" className="group">
@@ -509,31 +505,31 @@ const Pricing = () => {
       {/* CTA Section */}
       <InternalLinkCTA 
         title="Ready for Your Free Quote?"
-        description="Get accurate pricing in minutes, not days. No pressure, just honest estimates from Pittsburgh's most trusted party bus service."
+        description="Tell us your date, group size and stops, and we will put together a written quote. No pressure and no obligation."
         primaryLink={{ text: "Get Quote Online", href: "/contact" }}
         secondaryLink={{ text: "Call (412) 385-3877", href: "tel:4123853877" }}
         bgClass="bg-accent"
       />
 
-      {/* Real table markup for the same rates rendered as cards above — built
-          from pricingTiers, so it cannot state a different number. */}
+      {/* Real table markup for the tiers rendered as cards above — built from
+          pricingTiers. It deliberately states no dollar amounts: rates are
+          quoted per booking (see BUSINESS_INFO.priceRange). */}
       <section className="py-14 bg-muted/40">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold mb-6">Hourly rates at a glance</h2>
+          <h2 className="text-3xl font-bold mb-6">Vehicle options at a glance</h2>
           <ComparisonTable
-            caption="Pitt Party Bus hourly rates in Pittsburgh, PA, by vehicle size."
-            columns={["Vehicle", "Hourly rate", "Minimum hours", "Typical 4-hour total", "Best for"]}
+            caption="Pitt Party Bus vehicle options in Pittsburgh, PA, by size and rental minimum."
+            columns={["Vehicle", "Minimum hours", "Best for", "Pricing"]}
             rows={pricingTiers.map((t) => [
               t.name,
-              `${t.hourlyRate}/hour`,
               `${t.minimumHours} hours`,
-              `${Number(t.hourlyRate.replace("$", "")) * 4}`,
               t.bestFor,
+              "Quoted per booking",
             ])}
           />
           <p className="text-sm text-muted-foreground mt-4">
-            Rates include the chauffeur, fuel, tolls and insurance. Gratuity of
-            18&ndash;20% is customary and not included.
+            Every quote includes the chauffeur, fuel, tolls and insurance. Gratuity is
+            not included; 18&ndash;20% is customary.
           </p>
         </div>
       </section>

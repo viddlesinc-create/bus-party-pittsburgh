@@ -134,12 +134,8 @@ const PartyBusVsLimo = () => {
 
       <h3>Cost per Person</h3>
       <p>
-        <strong>Party Bus Wins:</strong> For larger groups, the cost per person is typically lower with 
-        a party bus, despite higher total rental costs.
-      </p>
-      <p>
-        <strong>Limo Wins:</strong> Smaller groups often find limousines more economical, with lower 
-        total rental costs that don't need to be split among as many people.
+        <strong>It depends on headcount:</strong> A party bus has a higher total rental cost, so compare
+        each option's quote divided by your real group size rather than assuming either is cheaper.
       </p>
 
       <h3>Accessibility</h3>

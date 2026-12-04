@@ -36,8 +36,8 @@ const AccuratePartyBusEstimate = () => {
         <li>Estimated return time</li>
         <li>Total duration needed</li>
       </ul>
-      <p><strong>Tip:</strong> Friday and Saturday nights cost 20-30% more than weekdays. Major holidays 
-      have premium pricing.</p>
+      <p><strong>Tip:</strong> Friday and Saturday nights and major holidays are in the highest demand,
+      so give us your date as early as you can.</p>
 
       <h3>2. Passenger Count</h3>
       <p>

@@ -212,12 +212,12 @@ const PromTransportationSafety = () => {
 
       <h3>Investment in Peace of Mind</h3>
       <p>
-        Professional prom transportation costs $400-$800 for 4-6 hours. See our 
+        Most prom bookings run four to six hours, and the cost is shared across the group. See our 
         complete <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> for 
         current <Link to="/pricing" className="text-primary hover:underline">party bus rental rates</Link>:
       </p>
       <ul>
-        <li>Split among 10-15 students: $30-80 per person</li>
+        <li>Cost split evenly among 10-15 students</li>
         <li>Includes all safety features and professional service</li>
         <li>Eliminates teen driving risks entirely</li>
         <li>Provides parent monitoring capabilities</li>
@@ -228,8 +228,8 @@ const PromTransportationSafety = () => {
       <ul>
         <li><strong>Teen driving:</strong> Insurance risk, potential accidents</li>
         <li><strong>Parent driving:</strong> Inconvenient, less fun for students</li>
-        <li><strong>Rideshares:</strong> Unknown drivers, no oversight, more expensive split up</li>
-        <li><strong>Professional transport:</strong> Best safety, best value, best experience</li>
+        <li><strong>Rideshares:</strong> Unknown drivers, no oversight, group split across cars</li>
+        <li><strong>Professional transport:</strong> Vetted chauffeur, one vehicle, parents know the plan</li>
       </ul>
 
       <h2>What to Look for in a Prom Transportation Company</h2>

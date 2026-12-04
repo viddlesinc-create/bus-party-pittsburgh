@@ -22,14 +22,14 @@ export interface PageSeo {
 
 export const PAGE_SEO: Record<string, PageSeo> = {
   "/": {
-    title: "Pittsburgh Party Bus Rental | Limos & Buses $150/hr",
+    title: "Pittsburgh Party Bus Rental | Limos & Buses, 2-30 Seats",
     description:
-      "Party bus and limo rental in Pittsburgh for 2 to 30 passengers. Weddings, proms and bachelor parties from $150/hour. Call (412) 385-3877 for a free quote.",
+      "Party bus and limo rental in Pittsburgh for 2 to 30 passengers. Weddings, proms and bachelor parties, quoted per date. Call (412) 385-3877 for a free quote.",
   },
   "/fleet": {
     title: "Party Bus Fleet Pittsburgh | 12 to 30 Passenger Buses",
     description:
-      "See every party bus, limo and shuttle in our Pittsburgh fleet, with photos, passenger capacities and hourly rates. Book the right vehicle for your group today.",
+      "See every party bus, limo and shuttle in our Pittsburgh fleet, with photos, passenger capacities and amenities. Book the right vehicle for your group today.",
   },
   "/events": {
     title: "Event Transportation Pittsburgh | Weddings & Proms",
@@ -37,9 +37,9 @@ export const PAGE_SEO: Record<string, PageSeo> = {
       "Party bus and limo transportation for Pittsburgh weddings, proms, concerts, corporate events and game days. Professional chauffeurs. Get a free quote today.",
   },
   "/pricing": {
-    title: "Party Bus Prices Pittsburgh | $150-$250 Hourly Rates",
+    title: "Party Bus Prices Pittsburgh | What Sets Your Hourly Rate",
     description:
-      "What a party bus really costs in Pittsburgh: hourly rates by vehicle size, rental minimums and add-on fees, with no hidden charges. Get a free instant estimate.",
+      "What sets the cost of a party bus in Pittsburgh: vehicle size, date, hours, rental minimums and what the rate includes. Call for a free, no-obligation quote.",
   },
   "/locations": {
     title: "Party Bus Service Areas | Pittsburgh & Allegheny Co",

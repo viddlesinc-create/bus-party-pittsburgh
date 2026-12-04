@@ -105,9 +105,9 @@ const About = () => {
             </p>
 
             <p className="text-muted-foreground leading-relaxed">
-              We quote by the hour, with rates currently running{" "}
-              {BUSINESS_INFO.priceRange.replace("/hour", " per hour")} depending on
-              vehicle size and date, and a rental minimum that varies by vehicle. There
+              We quote by the hour, with the rate set by vehicle size and date and
+              confirmed in writing before you book, and a rental minimum that varies
+              by vehicle. There
               are no per-mile surcharges inside our standard service area, and fuel,
               tolls and the chauffeur are included in the hourly rate.
             </p>
