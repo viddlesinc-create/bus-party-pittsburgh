@@ -39,7 +39,7 @@ const FAQs = () => {
         },
         {
           question: "Can I modify or cancel my reservation?",
-          answer: "Modifications can be made up to 48 hours before your event at no charge. Cancellation terms are set out in your booking agreement, and refunds are more generous the further ahead you cancel."
+          answer: "Modifications can be made up to 48 hours before your event at no charge. Cancellation terms are set out in your booking agreement before you pay."
         },
         {
           question: "What if I need to extend my rental time?",
@@ -65,7 +65,7 @@ const FAQs = () => {
         },
         {
           question: "Do you offer any discounts?",
-          answer: "We do not run published discounts. Every booking is quoted individually, and weekday and off-season dates have the most availability if your date is flexible."
+          answer: "We do not publish discounts on this site. Every booking is quoted individually, and weekday and off-season dates have the most availability if your date is flexible."
         }
       ]
     },

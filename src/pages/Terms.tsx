@@ -104,8 +104,6 @@ const Terms = () => {
                   <h3 className="font-semibold text-foreground mb-2">Cancellations by Customer</h3>
                   <ul className="list-disc pl-6 space-y-2">
                     <li>Cancellation and refund terms are set out in your written booking agreement before you pay</li>
-                    <li>Refunds are more generous the further ahead of your event you cancel</li>
-                    <li>Cancellations close to the event date may forfeit the deposit</li>
                   </ul>
                   <p className="mt-3">For questions about cancellations, please <Link to="/contact" className="text-accent hover:underline">contact us</Link>.</p>
                 </div>

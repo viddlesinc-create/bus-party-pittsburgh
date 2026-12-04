@@ -188,7 +188,7 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "What does a South Hills booking typically cost?",
       answer:
-        "Most South Hills bookings with Pitt Party Bus land between four and six hours, and the price is set by the vehicle and those hours, with fuel, tolls, insurance and the chauffeur included in the rate. A wedding party of twenty usually needs a mid-size bus for around five hours; a smaller family group often fits the Denali SUV limo for four. There is no per-mile charge for Mt Lebanon, Upper St Clair, Peters Township or Bethel Park, so the distance into Pittsburgh does not change the price — only the hours and the vehicle do. Gratuity of eighteen to twenty percent is customary and not included. Tell us your date, group size and stops and we will send an exact written quote, usually the same day.",
+        "Most South Hills bookings with Pitt Party Bus land between four and six hours, and the price is set by the vehicle and those hours, with fuel, tolls, insurance and the chauffeur included in the rate. A wedding party of twenty usually needs a mid-size bus for around five hours; a smaller family group often fits the Denali SUV limo for four. There is no per-mile charge for Mt Lebanon, Upper St Clair, Peters Township or Bethel Park, so the distance into Pittsburgh does not change the price — only the hours and the vehicle do. Gratuity of eighteen to twenty percent is customary and not included. Tell us your date, group size and stops and we will send an exact written quote.",
     },
   ],
 };
@@ -319,7 +319,7 @@ export const FAQ_PAGE_FAQS: Faq[] = [
   {
     question: "Can I modify or cancel my reservation?",
     answer:
-      "Modifications are free up to forty-eight hours before your event, which covers almost every change groups actually need: pickup times shifting, an extra stop appearing, a headcount moving up or down. Talk to Pitt Party Bus as soon as you know and we will adjust the Pittsburgh booking. Cancellation terms are set out in your booking agreement before you pay, and they are more generous the further ahead you cancel. That is because a vehicle released a week out can usually be rebooked and one released two days out generally cannot. If your plans are genuinely uncertain, say so when you book and we will tell you honestly which date carries the most risk.",
+      "Modifications are free up to forty-eight hours before your event, which covers almost every change groups actually need: pickup times shifting, an extra stop appearing, a headcount moving up or down. Talk to Pitt Party Bus as soon as you know and we will adjust the Pittsburgh booking. Cancellation terms are set out in your booking agreement before you pay, so read them before you commit. If you might cancel, do it early, because a vehicle released a week out can usually be rebooked and one released two days out generally cannot. If your plans are genuinely uncertain, say so when you book and we will tell you honestly which date carries the most risk.",
   },
   {
     question: "What if I need to extend my rental time?",
@@ -344,7 +344,7 @@ export const FAQ_PAGE_FAQS: Faq[] = [
   {
     question: "Do you offer any discounts?",
     answer:
-      "Pitt Party Bus does not run published discounts or promotions, because every Pittsburgh booking is quoted individually and the quote already reflects the vehicle, the date and the hours. What does change a quote is flexibility. Monday through Thursday, and off-season dates outside the spring prom and summer wedding peaks, have the most availability, so if your date can move you have more vehicle options to choose from. Booking the vehicle that fits your real headcount, rather than one size up, is the other choice that genuinely affects the total. Peak Saturdays book up first, so the earlier you call, the more choice you have. Tell us when you call if your date is flexible and we will tell you which options make the most sense for your group.",
+      "Pitt Party Bus does not publish discounts or promotions on this site, because every Pittsburgh booking is quoted individually and the quote already reflects the vehicle, the date and the hours. What does change a quote is flexibility. Monday through Thursday, and off-season dates outside the spring prom and summer wedding peaks, have the most availability, so if your date can move you have more vehicle options to choose from. Booking the vehicle that fits your real headcount, rather than one size up, is the other choice that genuinely affects the total. Peak Saturdays book up first, so the earlier you call, the more choice you have. Tell us when you call if your date is flexible and we will tell you which options make the most sense for your group.",
   },
   {
     question: "What types of vehicles do you have?",
