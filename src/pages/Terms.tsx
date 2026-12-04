@@ -65,10 +65,10 @@ const Terms = () => {
                   <h3 className="font-semibold text-foreground mb-2">Reservations</h3>
                   <ul className="list-disc pl-6 space-y-2">
                     <li>All reservations must be made by <Link to="/contact" className="text-accent hover:underline">phone or through our website</Link></li>
-                    <li>A 25% non-refundable deposit is required to secure your booking</li>
-                    <li>The remaining balance is due on the day of service before departure</li>
+                    <li>A deposit is required to secure your booking; the amount is stated in your written booking agreement</li>
+                    <li>Balance terms are set out in your booking agreement before any payment is taken</li>
                     <li>We accept cash, credit cards, and PayPal</li>
-                    <li>All <Link to="/pricing" className="text-accent hover:underline">prices</Link> are subject to change until deposit is received</li>
+                    <li>All <Link to="/pricing" className="text-accent hover:underline">quotes</Link> are subject to change until the deposit is received</li>
                   </ul>
                 </div>
                 <div>
@@ -83,10 +83,10 @@ const Terms = () => {
                   <h3 className="font-semibold text-foreground mb-2">Additional Charges</h3>
                   <ul className="list-disc pl-6 space-y-2">
                     <li>Gratuity: 18-20% gratuity is customary and appreciated</li>
-                    <li>Extra stops: $15 per stop beyond the first 3 stops</li>
-                    <li>Waiting time: $50/hour if vehicle waits beyond 15 minutes</li>
+                    <li>Extra stops: Up to 3 stops are included; additional stops are priced in your quote</li>
+                    <li>Waiting time: Waiting beyond 15 minutes may be charged, at the rate in your booking agreement</li>
                     <li>Fuel surcharge: May apply for trips exceeding 50 miles</li>
-                    <li>Cleaning fee: $100-300 for excessive mess or damage</li>
+                    <li>Cleaning fee: Charged for excessive mess or damage, as set out in your booking agreement</li>
                   </ul>
                 </div>
               </CardContent>
@@ -103,10 +103,7 @@ const Terms = () => {
                 <div>
                   <h3 className="font-semibold text-foreground mb-2">Cancellations by Customer</h3>
                   <ul className="list-disc pl-6 space-y-2">
-                    <li>Cancellations 30+ days before event: Full refund minus $50 processing fee</li>
-                    <li>Cancellations 15-29 days before event: 50% refund of deposit</li>
-                    <li>Cancellations 7-14 days before event: 25% refund of deposit</li>
-                    <li>Cancellations within 7 days: No refund</li>
+                    <li>Cancellation and refund terms are set out in your written booking agreement before you pay</li>
                   </ul>
                   <p className="mt-3">For questions about cancellations, please <Link to="/contact" className="text-accent hover:underline">contact us</Link>.</p>
                 </div>
@@ -139,7 +136,7 @@ const Terms = () => {
               <CardContent className="space-y-4 text-muted-foreground">
                 <p>The following activities are strictly prohibited:</p>
                 <ul className="list-disc pl-6 space-y-2">
-                  <li><strong>Smoking:</strong> Smoking of any kind (cigarettes, cigars, vaping) inside the vehicle ($300 fine)</li>
+                  <li><strong>Smoking:</strong> Smoking of any kind (cigarettes, cigars, vaping) inside the vehicle (a cleaning fee applies)</li>
                   <li><strong>Illegal substances:</strong> Use or possession of illegal drugs will result in immediate service termination</li>
                   <li><strong>Underage drinking:</strong> We check IDs. No alcohol for anyone under 21</li>
                   <li><strong>Excessive intoxication:</strong> Driver reserves right to refuse service for safety</li>
@@ -165,7 +162,7 @@ const Terms = () => {
                 <div>
                   <h3 className="font-semibold text-foreground mb-2">Insurance and Licensing</h3>
                   <ul className="list-disc pl-6 space-y-2">
-                    <li>All vehicles are fully insured with $2M liability coverage</li>
+                    <li>All vehicles carry commercial liability insurance</li>
                     <li>All drivers hold valid commercial driver's licenses (CDL)</li>
                     <li>All vehicles undergo regular DOT safety inspections</li>
                     <li>Background checks and drug testing for all drivers</li>

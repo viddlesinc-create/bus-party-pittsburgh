@@ -61,28 +61,16 @@ export const locationsLoader: LoaderFunction<LocationsData> = async () => {
 };
 
 // Pricing page data
-export interface PricingData extends PageData {
-  priceRanges: {
-    vehicleType: string;
-    minPrice: number;
-    maxPrice: number;
-  }[];
-}
+// No dollar figures: rates are quoted per booking (see BUSINESS_INFO.priceRange).
+export type PricingData = PageData;
 
 export const pricingLoader: LoaderFunction<PricingData> = async () => {
   return {
     meta: {
       title: "Party Bus Pricing & Rates | Pittsburgh Party Bus",
-      description: "Transparent party bus rental pricing in Pittsburgh. Hourly rates from $100-$200/hour. Get instant quotes for limousines, party buses, and shuttle services.",
+      description: "How party bus rental pricing works in Pittsburgh: vehicle size, date, hours and rental minimums. Get a free quote for limousines, party buses, and shuttles.",
       canonical: "/pricing"
     },
-    priceRanges: [
-      { vehicleType: 'Party Bus (22-30 passengers)', minPrice: 150, maxPrice: 200 },
-      { vehicleType: 'Mini Party Bus (12-14 passengers)', minPrice: 125, maxPrice: 150 },
-      { vehicleType: 'Limousine (6-14 passengers)', minPrice: 100, maxPrice: 150 },
-      { vehicleType: 'Shuttle Bus (14-23 passengers)', minPrice: 100, maxPrice: 125 },
-      { vehicleType: 'Private Car (3-6 passengers)', minPrice: 75, maxPrice: 100 },
-    ],
   };
 };
 

@@ -68,7 +68,9 @@ async function prerender() {
       const { html, headTags, initialData } = await entryServer.render(route, {});
 
       // Inject HTML into the SSR outlet
-      let finalHtml = template.replace("<!--ssr-outlet-->", html);
+      // Function replacers throughout: a string replacement interprets "$$",
+      // "$&" and "$`" inside the page HTML, which turned priceRange "$$" into "$".
+      let finalHtml = template.replace("<!--ssr-outlet-->", () => html);
 
       // When the page's Helmet emitted a real <title>, strip the template's
       // static title/description/OG/Twitter tags so every page ships exactly
@@ -86,9 +88,9 @@ async function prerender() {
       // Inject HEAD_TAGS
       if (headTags && headTags.length > 0) {
         if (finalHtml.includes("<!--HEAD_TAGS-->")) {
-          finalHtml = finalHtml.replace("<!--HEAD_TAGS-->", headTags);
+          finalHtml = finalHtml.replace("<!--HEAD_TAGS-->", () => headTags);
         } else {
-          finalHtml = finalHtml.replace("</head>", `${headTags}\n</head>`);
+          finalHtml = finalHtml.replace("</head>", () => `${headTags}\n</head>`);
         }
       }
 
@@ -96,9 +98,9 @@ async function prerender() {
       if (initialData) {
         const dataScript = `<script>window.__SSR_DATA__=${initialData}</script>`;
         if (finalHtml.includes("<!--INITIAL_DATA-->")) {
-          finalHtml = finalHtml.replace("<!--INITIAL_DATA-->", dataScript);
+          finalHtml = finalHtml.replace("<!--INITIAL_DATA-->", () => dataScript);
         } else {
-          finalHtml = finalHtml.replace("</body>", `${dataScript}\n</body>`);
+          finalHtml = finalHtml.replace("</body>", () => `${dataScript}\n</body>`);
         }
       }
 

@@ -199,7 +199,7 @@ const CorporateEventTransportation = () => {
         current rates and packages.
       </p>
       <ul>
-        <li><strong>Hourly rates:</strong> $100-$300 depending on vehicle</li>
+        <li><strong>Hourly rates:</strong> Quoted per booking, depending on vehicle size and date</li>
         <li><strong>Minimum rental periods:</strong> Typically 3-4 hours</li>
         <li><strong>Gratuity:</strong> Usually 15-20% (sometimes included)</li>
         <li><strong>Fuel surcharges:</strong> May apply for distant destinations</li>
@@ -207,7 +207,7 @@ const CorporateEventTransportation = () => {
 
       <h3>Maximizing Value</h3>
       <ul>
-        <li>Book multiple events together for volume discounts</li>
+        <li>Book multiple events together so one schedule covers them all</li>
         <li>Choose off-peak times when possible</li>
         <li>Accurately estimate time needed to avoid overtime</li>
         <li>Consider annual contracts for frequent use</li>

@@ -32,7 +32,7 @@ const ConcertPartyBus = () => {
         Pittsburgh concert venues can present serious parking challenges:
       </p>
       <ul>
-        <li>PPG Paints Arena: Limited parking, high fees ($20-40)</li>
+        <li>PPG Paints Arena: Limited parking and high event-night fees</li>
         <li>Stage AE: Crowded lots, long walks</li>
         <li>Heinz Hall: Downtown parking difficulties</li>
         <li>Roxian Theatre: Suburban location with limited options</li>
@@ -81,7 +81,7 @@ const ConcertPartyBus = () => {
       <ul>
         <li>Capacity: 19,000</li>
         <li>Typical events: Major concerts, sporting events</li>
-        <li>Party bus benefit: Skip $30+ parking fees</li>
+        <li>Party bus benefit: Skip event parking entirely</li>
       </ul>
 
       <h3>Stage AE</h3>
@@ -242,9 +242,9 @@ const ConcertPartyBus = () => {
 
       <h3>Splitting Costs</h3>
       <p>
-        <Link to="/pricing" className="text-primary hover:underline">Party bus rental rates</Link> ($150-250/hour) 
-        divided among 15-25 people often costs less per person than parking, rideshares, and drinks if everyone 
-        drove separately. View our complete <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> for 
+        <Link to="/pricing" className="text-primary hover:underline">Party bus rental rates</Link> are quoted per
+        booking and split evenly among 15-25 people, so compare your share against the parking, rideshares and
+        designated-driver hassle of everyone driving separately. View our complete <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> for 
         detailed information.
       </p>
 

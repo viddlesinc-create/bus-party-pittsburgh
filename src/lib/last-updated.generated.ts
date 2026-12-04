@@ -4,7 +4,7 @@
 export const LAST_UPDATED: Record<string, string> = {
   "/": "2026-08-26",
   "/fleet": "2026-08-26",
-  "/contact": "2026-08-26",
+  "/contact": "2026-11-26",
   "/about": "2026-08-26",
   "/events": "2026-08-26",
   "/locations": "2026-08-26",
@@ -33,4 +33,4 @@ export const LAST_UPDATED: Record<string, string> = {
 };
 
 /** Build date, used when a route is missing from the map above. */
-export const BUILD_DATE = "2026-08-26";
+export const BUILD_DATE = "2026-12-04";

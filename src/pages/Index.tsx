@@ -100,8 +100,8 @@ const Index = () => {
   return (
     <>
       <MetaTags 
-        title="Pittsburgh Party Bus Rental | $150/hr Party Buses & Limos | Pitt Party Bus"
-        description="Pittsburgh's #1 party bus rental. Buses for 2-30 passengers starting at $150/hr. Weddings, proms, bachelor parties. Free instant quotes. Call (412) 385-3877"
+        title="Pittsburgh Party Bus Rental | Limos & Buses, 2-30 Seats"
+        description="Party bus and limo rental in Pittsburgh for 2 to 30 passengers. Weddings, proms and bachelor parties, quoted per date. Call (412) 385-3877 for a free quote."
         canonical="/"
       />
       <StructuredData data={combinedSchema} />
@@ -484,11 +484,11 @@ const Index = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 id="pricing-preview-heading" className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              Transparent, Competitive Pricing
+              Quoted for Your Date, Group and Route
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
-              We believe in honest, upfront <Link to="/pricing" className="text-accent hover:underline font-semibold">party bus pricing</Link> with no hidden fees. 
-              Our rates are competitive, and we offer the best value for luxury transportation in Pittsburgh. Check out 
+              Every booking is quoted individually, because the rate depends on the vehicle, the date and how many
+              hours you need. See <Link to="/pricing" className="text-accent hover:underline font-semibold">what sets party bus pricing</Link>, or read
               our <Link to="/blog/party-bus-pricing-guide" className="text-accent hover:underline font-semibold">complete pricing guide</Link> to 
               understand what factors affect your rental cost.
             </p>
@@ -497,41 +497,41 @@ const Index = () => {
           <div className="grid md:grid-cols-4 gap-6 mb-12">
             <Card className="border-border shadow-card-custom text-center">
               <CardHeader>
-                <CardTitle className="text-2xl text-accent">$150+</CardTitle>
+                <CardTitle className="text-2xl text-accent">8-12 Guests</CardTitle>
                 <CardDescription>Mini Party Bus</CardDescription>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground">8-12 passengers<br/>Perfect for small groups</p>
+                <p className="text-sm text-muted-foreground">Perfect for small groups</p>
               </CardContent>
             </Card>
             
             <Card className="border-border shadow-card-custom text-center">
               <CardHeader>
-                <CardTitle className="text-2xl text-accent">$175+</CardTitle>
+                <CardTitle className="text-2xl text-accent">13-15 Guests</CardTitle>
                 <CardDescription>Party Van</CardDescription>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground">13-15 passengers<br/>Great for medium events</p>
+                <p className="text-sm text-muted-foreground">Great for medium events</p>
               </CardContent>
             </Card>
             
             <Card className="border-border shadow-card-custom text-center">
               <CardHeader>
-                <CardTitle className="text-2xl text-accent">$200+</CardTitle>
+                <CardTitle className="text-2xl text-accent">20-25 Guests</CardTitle>
                 <CardDescription>Executive Bus</CardDescription>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground">20-25 passengers<br/>Ideal for weddings</p>
+                <p className="text-sm text-muted-foreground">Ideal for weddings</p>
               </CardContent>
             </Card>
             
             <Card className="border-border shadow-card-custom text-center">
               <CardHeader>
-                <CardTitle className="text-2xl text-accent">$250+</CardTitle>
+                <CardTitle className="text-2xl text-accent">26-30 Guests</CardTitle>
                 <CardDescription>Large Bus</CardDescription>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground">26-30 passengers<br/>Ultimate party experience</p>
+                <p className="text-sm text-muted-foreground">Ultimate party experience</p>
               </CardContent>
             </Card>
           </div>
@@ -566,7 +566,7 @@ const Index = () => {
             </div>
             <div className="text-center mt-8">
               <Button variant="hero" size="lg" asChild>
-                <Link to="/pricing">Get Detailed Pricing</Link>
+                <Link to="/pricing">How Pricing Works</Link>
               </Button>
               <p className="text-sm text-muted-foreground mt-4">
                 Or get an <Link to="/blog/accurate-party-bus-estimate" className="text-accent hover:underline">accurate instant estimate online</Link>
@@ -677,7 +677,7 @@ const Index = () => {
               <CardContent>
                 <p className="text-muted-foreground">
                   Every rental includes a professional chauffeur, fuel, insurance, basic amenities (ice, cups, napkins), and red carpet service. 
-                  View our complete <Link to="/pricing" className="text-accent hover:underline font-semibold">pricing breakdown</Link> for details.
+                  See <Link to="/pricing" className="text-accent hover:underline font-semibold">how pricing works</Link> for details.
                 </p>
               </CardContent>
             </Card>
