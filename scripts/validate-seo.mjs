@@ -24,17 +24,20 @@ const DESC_MIN = 140, DESC_MAX = 160;
 const FAQ_MIN = 100, FAQ_MAX = 200;
 
 /**
- * Every hourly figure the site is allowed to state.
+ * No dollar figure may ship, anywhere in a page.
  *
- * The site once told six different price stories at the same time — $150-$250 in
- * schema, $100-$175 in business-info, $100-$200 in the pricing loader, "$115" in
- * the /pricing H1, "$" on /testimonials, and a $100/$125-150/$175 rate table on
- * a blog post. This gate is what stops a seventh appearing.
+ * This is a lead-generation site: bookings are fulfilled by a partner operator
+ * whose rates are quoted per booking. Published figures (once $150-$250/hour,
+ * before that six contradictory price stories at once) disagreed with the
+ * operator's quotes and confused callers, so the site states no dollar
+ * amounts at all — not in copy, titles, meta descriptions or JSON-LD.
+ * LocalBusiness.priceRange uses the symbol "$$", which names no figure and
+ * does not match this pattern.
  *
- * 150/175/200/250 are the per-vehicle rates on /pricing. 50 is the waiting-time
- * fee, which is also quoted per hour and is not a vehicle rate.
+ * The check runs on the full HTML rather than the visible text so that a
+ * figure in <title>, a meta tag or structured data is caught too.
  */
-const ALLOWED_HOURLY = new Set([150, 175, 200, 250, 50]);
+const DOLLAR_FIGURE = /\$\s?\d[\d,.]*(?:\s?[kKmM]\b)?/g;
 
 /**
  * Largest vehicle we actually operate.
@@ -214,15 +217,13 @@ for (const abs of files) {
     else if (!/<caption/.test(html)) fail(file, '<table> is missing a <caption>');
   }
 
-  // Any dollar figure quoted per hour must be one we actually charge.
-  for (const m of visible.matchAll(/\$\s?([\d,]+)(?:\s*(?:-|–|—|to)\s*\$?\s?([\d,]+))?\s*(?:\/|\s+per\s+|\s+an\s+|\s+a\s+)hour/gi)) {
-    for (const raw of [m[1], m[2]]) {
-      if (!raw) continue;
-      const n = Number(raw.replace(/,/g, ''));
-      if (!ALLOWED_HOURLY.has(n)) {
-        fail(file, `states ${n}/hour, which is not a rate we charge (allowed: ${[...ALLOWED_HOURLY].sort((a, b) => a - b).join(', ')}) — context: "${m[0]}"`);
-      }
-    }
+  // No dollar figure anywhere in the shipped page (see DOLLAR_FIGURE above).
+  // Inline <script> bodies other than JSON-LD are skipped: analytics loaders
+  // are not page content and never state a price.
+  const scanned = html.replace(/<script(?![^>]*application\/ld\+json)[^>]*>[\s\S]*?<\/script>/gi, '');
+  for (const m of scanned.matchAll(DOLLAR_FIGURE)) {
+    const ctx = decode(scanned.slice(Math.max(0, m.index - 40), m.index + m[0].length + 30)).replace(/\s+/g, ' ').trim();
+    fail(file, `states a dollar figure "${m[0]}" — the site quotes per booking and must not publish prices. Context: "${ctx}"`);
   }
 
   // No page may advertise a vehicle larger than the one we operate.
@@ -230,22 +231,6 @@ for (const abs of files) {
     const top = Number(m[2]);
     if (top > MAX_CAPACITY) {
       fail(file, `advertises up to ${top} passengers; the largest vehicle seats ${MAX_CAPACITY} — context: "${m[0]}"`);
-    }
-  }
-
-  // "$150+" style rate floors are the other way a price story gets told. They
-  // carry no "/hour", so the hourly check above cannot see them — the homepage
-  // ran a whole $100+/$125+/$150+/$175+ ladder against /pricing's $150-$250.
-  // The negative lookahead skips costs that are plainly not ours — parking,
-  // tickets, gratuity, tax, per-person splits — so only our own rate floors
-  // are checked.
-  const NOT_OUR_COST = /^\s*(parking|fee|fees|ticket|tickets|cover|tip|tips|gratuity|tax|taxes|per person|per head|deposit|damage)/i;
-  for (const m of visible.matchAll(/\$\s?([\d,]+)\s?\+/g)) {
-    const trailing = visible.slice(m.index + m[0].length, m.index + m[0].length + 24);
-    if (NOT_OUR_COST.test(trailing)) continue;
-    const n = Number(m[1].replace(/,/g, ''));
-    if (!ALLOWED_HOURLY.has(n)) {
-      fail(file, `states a "${m[0]}" rate floor, which is not a rate we charge — followed by: "${trailing.trim().slice(0, 30)}"`);
     }
   }
 

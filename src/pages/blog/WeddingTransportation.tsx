@@ -168,17 +168,17 @@ const WeddingTransportation = () => {
         <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link>, visit our pricing page.
       </p>
 
-      <h3>Average Costs in Pittsburgh</h3>
+      <h3>What Drives Wedding Transportation Costs</h3>
       <ul>
-        <li><strong>Limousine (3-4 hours):</strong> $400-$800</li>
-        <li><strong>Party Bus (5-6 hours):</strong> $800-$1,500</li>
-        <li><strong>Guest Shuttle Service:</strong> $500-$1,200</li>
-        <li><strong>Luxury/Vintage Vehicle:</strong> $600-$1,500</li>
+        <li><strong>Vehicle type:</strong> A limousine for the couple, a party bus for the wedding party and a guest shuttle are each quoted separately</li>
+        <li><strong>Hours booked:</strong> Most weddings need five to six hours once photos and the reception exit are counted</li>
+        <li><strong>Date:</strong> Saturdays in peak wedding season book up first</li>
+        <li><strong>Number of vehicles:</strong> Large guest counts may need a second vehicle or multiple shuttle loops</li>
       </ul>
 
       <h3>Money-Saving Tips</h3>
       <ul>
-        <li>Book weekday weddings for lower rates</li>
+        <li>Weekday and off-season dates have the most availability</li>
         <li>Combine transportation needs (one vehicle for multiple purposes)</li>
         <li>Limit shuttle hours with strategic timing</li>
         <li>Book during off-season (January-March)</li>

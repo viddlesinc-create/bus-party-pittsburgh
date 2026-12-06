@@ -153,13 +153,17 @@ const PartyBusesNearMe = () => {
         you budget for your event. When searching for party buses near me, here's what to expect:
       </p>
 
-      <h3>Typical Pittsburgh Party Bus Rates</h3>
+      <h3>Pittsburgh Party Bus Options and Minimums</h3>
       <ul>
-        <li><strong>Mini Party Bus (8-12):</strong> $150/hour (3-hour minimum)</li>
-        <li><strong>Party Van (13-15):</strong> $175/hour (3-hour minimum)</li>
-        <li><strong>Executive Party Bus (20-25):</strong> $200/hour (4-hour minimum)</li>
-        <li><strong>Largest Party Buses:</strong> $250/hour (4-hour minimum)</li>
+        <li><strong>Mini Party Bus (8-12):</strong> 3-hour minimum</li>
+        <li><strong>Party Van (13-15):</strong> 3-hour minimum</li>
+        <li><strong>Executive Party Bus (20-25):</strong> 4-hour minimum</li>
+        <li><strong>Largest Party Buses (26-30):</strong> 4-hour minimum</li>
       </ul>
+      <p>
+        Rates are quoted per booking and depend on the vehicle, the date and the hours you need.
+        Call for an exact quote for your event.
+      </p>
 
       <h3>What's Included</h3>
       <p>
@@ -183,7 +187,7 @@ const PartyBusesNearMe = () => {
 
       <p>
         Read our complete <Link to="/blog/party-bus-pricing-guide" className="text-primary hover:underline">party bus pricing guide</Link> for 
-        tips on getting the best value.
+        tips on planning your booking.
       </p>
 
       <h2>Popular Events for Party Bus Rentals Near Pittsburgh</h2>

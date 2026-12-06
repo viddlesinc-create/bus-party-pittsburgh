@@ -19,7 +19,7 @@ import {
   CheckCircle,
   Phone,
   Calendar,
-  DollarSign
+  Receipt
 } from "lucide-react";
 import { useLoaderData } from "@/lib/use-loader-data";
 import { FleetData } from "@/loaders/fleet";
@@ -340,14 +340,13 @@ const Fleet = () => {
   return (
     <div className="min-h-screen bg-background">
       <MetaTags 
-        title="Party Bus Fleet Pittsburgh | 10, 15, 20, 25, 30 Passenger Buses & Limos"
-        description="View our Pittsburgh party bus fleet. 10, 12, 15, 20, 22, 24, 26, 28, 30 passenger party buses. Limousines and shuttles. Photos, features & pricing."
+        title="Party Bus Fleet Pittsburgh | 12 to 30 Passenger Buses"
+        description="View our Pittsburgh party bus fleet. 10, 12, 15, 20, 22, 24, 26, 28, 30 passenger party buses. Limousines and shuttles. Photos, features & amenities."
         canonical="/fleet"
       />
       <StructuredData data={serviceSchema({
         name: "Party Bus & Limousine Fleet",
-        description: "Premium party bus and limousine rental fleet serving Pittsburgh, PA",
-        price: "$150-250 per hour"
+        description: "Premium party bus and limousine rental fleet serving Pittsburgh, PA"
       })} />
       <StructuredData data={breadcrumbSchema([
         { name: "Home", url: "/" },
@@ -370,7 +369,7 @@ const Fleet = () => {
             Looking for a party bus rental in Pittsburgh? Explore our diverse fleet from small party buses (8-14 passengers) 
             to large party buses (20-30 guests). Perfect for any <Link to="/events" className="text-white hover:underline font-semibold">event</Link>. 
             All vehicles serve the entire <Link to="/locations" className="text-white hover:underline font-semibold">Pittsburgh area</Link> with 
-            competitive <Link to="/pricing" className="text-white hover:underline font-semibold">hourly rates</Link>. 
+            <Link to="/pricing" className="text-white hover:underline font-semibold">quotes built for your date</Link>. 
             Read our <Link to="/blog/party-bus-vs-limo" className="text-white hover:underline font-semibold">party bus vs limo guide</Link> to 
             choose the right vehicle.
           </p>
@@ -472,8 +471,8 @@ const Fleet = () => {
               </CardHeader>
               <CardContent className="pt-6">
                 <div className="flex items-center justify-between mb-4">
-                  <span className="text-muted-foreground">Hourly Rate</span>
-                  <span className="text-2xl font-bold text-accent">$150/hr</span>
+                  <span className="text-muted-foreground">Rental Minimum</span>
+                  <span className="text-2xl font-bold text-accent">3-hour min</span>
                 </div>
                 <p className="text-muted-foreground mb-4">
                   Perfect for small groups, intimate celebrations, wine tours, and birthday parties. Our mini party buses offer all the amenities in a compact package.
@@ -508,8 +507,8 @@ const Fleet = () => {
               </CardHeader>
               <CardContent className="pt-6">
                 <div className="flex items-center justify-between mb-4">
-                  <span className="text-muted-foreground">Hourly Rate</span>
-                  <span className="text-2xl font-bold text-accent">$175/hr</span>
+                  <span className="text-muted-foreground">Rental Minimum</span>
+                  <span className="text-2xl font-bold text-accent">3-hour min</span>
                 </div>
                 <p className="text-muted-foreground mb-4">
                   Ideal for medium groups wanting extra space. Great for bachelor/bachelorette parties, prom groups, and nights out in Pittsburgh.
@@ -544,8 +543,8 @@ const Fleet = () => {
               </CardHeader>
               <CardContent className="pt-6">
                 <div className="flex items-center justify-between mb-4">
-                  <span className="text-muted-foreground">Hourly Rate</span>
-                  <span className="text-2xl font-bold text-accent">$200/hr</span>
+                  <span className="text-muted-foreground">Rental Minimum</span>
+                  <span className="text-2xl font-bold text-accent">4-hour min</span>
                 </div>
                 <p className="text-muted-foreground mb-4">
                   Our most popular size for weddings, corporate events, and larger celebrations. Room to dance and mingle with full party amenities.
@@ -580,8 +579,8 @@ const Fleet = () => {
               </CardHeader>
               <CardContent className="pt-6">
                 <div className="flex items-center justify-between mb-4">
-                  <span className="text-muted-foreground">Hourly Rate</span>
-                  <span className="text-2xl font-bold text-accent">$200/hr</span>
+                  <span className="text-muted-foreground">Rental Minimum</span>
+                  <span className="text-2xl font-bold text-accent">4-hour min</span>
                 </div>
                 <p className="text-muted-foreground mb-4">
                   Perfect for larger wedding parties, birthday celebrations, and group outings. Premium features with ample space for everyone.
@@ -617,8 +616,8 @@ const Fleet = () => {
               </CardHeader>
               <CardContent className="pt-6">
                 <div className="flex items-center justify-between mb-4">
-                  <span className="text-muted-foreground">Hourly Rate</span>
-                  <span className="text-2xl font-bold text-accent">$250/hr</span>
+                  <span className="text-muted-foreground">Rental Minimum</span>
+                  <span className="text-2xl font-bold text-accent">4-hour min</span>
                 </div>
                 <p className="text-muted-foreground mb-4">
                   Our largest luxury party buses for big celebrations. Ideal for large weddings, corporate groups, and major events in Pittsburgh.
@@ -647,31 +646,31 @@ const Fleet = () => {
             <Card className="border-border shadow-luxury bg-muted/30">
               <CardHeader className="text-center">
                 <div className="mx-auto mb-2 p-3 bg-hero-gradient rounded-full w-fit">
-                  <DollarSign className="h-6 w-6 text-primary-foreground" />
+                  <Receipt className="h-6 w-6 text-primary-foreground" />
                 </div>
-                <CardTitle>Quick Pricing Guide</CardTitle>
+                <CardTitle>Rental Minimums</CardTitle>
               </CardHeader>
               <CardContent>
                 <div className="space-y-3">
                   <div className="flex justify-between items-center py-2 border-b border-border">
                     <span className="font-medium">10-12 passengers</span>
-                    <span className="text-accent font-bold">$150/hr</span>
+                    <span className="text-accent font-bold">3-hour minimum</span>
                   </div>
                   <div className="flex justify-between items-center py-2 border-b border-border">
                     <span className="font-medium">14-15 passengers</span>
-                    <span className="text-accent font-bold">$175/hr</span>
+                    <span className="text-accent font-bold">3-hour minimum</span>
                   </div>
                   <div className="flex justify-between items-center py-2 border-b border-border">
                     <span className="font-medium">20-26 passengers</span>
-                    <span className="text-accent font-bold">$200/hr</span>
+                    <span className="text-accent font-bold">4-hour minimum</span>
                   </div>
                   <div className="flex justify-between items-center py-2">
                     <span className="font-medium">28-30 passengers</span>
-                    <span className="text-accent font-bold">$250/hr</span>
+                    <span className="text-accent font-bold">4-hour minimum</span>
                   </div>
                 </div>
                 <Button variant="outline" className="w-full mt-6" asChild>
-                  <Link to="/pricing">View Full Pricing Details</Link>
+                  <Link to="/pricing">How Pricing Works</Link>
                 </Button>
               </CardContent>
             </Card>
@@ -778,7 +777,7 @@ const Fleet = () => {
                   <CardTitle className="text-lg group-hover:text-primary transition-colors">Party Bus Pricing Guide</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-muted-foreground text-sm">Understand party bus rental costs in Pittsburgh. Get tips on getting the best value and what factors affect pricing.</p>
+                  <p className="text-muted-foreground text-sm">Understand party bus rental costs in Pittsburgh. Learn what factors affect pricing.</p>
                 </CardContent>
               </Card>
             </Link>
@@ -802,7 +801,7 @@ const Fleet = () => {
             <Link to="/pricing" className="group">
               <div className="p-6 border border-border rounded-lg hover:border-primary hover:shadow-card-custom transition-all text-center">
                 <h3 className="font-bold text-lg mb-2 group-hover:text-primary">View Pricing →</h3>
-                <p className="text-sm text-muted-foreground">Transparent rates & packages</p>
+                <p className="text-sm text-muted-foreground">How your quote is built</p>
               </div>
             </Link>
             <Link to="/events" className="group">

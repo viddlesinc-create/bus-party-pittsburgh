@@ -59,17 +59,14 @@ export const BUSINESS_INFO = {
     ],
   },
   
-  // Pricing — SINGLE SOURCE OF TRUTH.
-  // Previously the site told five different price stories: this constant said
-  // $100-$175, organizationSchema said $150-$250, the pricing loader said
-  // $100-$200, the /pricing H1 said "from $115" while the paragraph under it
-  // said $150, and Testimonials said "$$". Everything now reads from here.
-  // Range is taken from the visible per-vehicle rates on /pricing ($150 mini →
-  // $250 large), which is the figure the FAQs, homepage and pricing copy agree on.
-  // OWNER TO CONFIRM these are the current rates.
-  priceRange: "$150-$250/hour",
-  priceMin: 150,
-  priceMax: 250,
+  // Pricing — deliberately NOT stated anywhere on the site.
+  // This is a lead-generation site; bookings are fulfilled by a partner
+  // operator whose rates are set per quote. Publishing hourly figures here
+  // contradicted the operator's own quotes and confused callers, so the site
+  // states no dollar amounts at all. "$$" is the schema.org price-level symbol
+  // Google accepts for LocalBusiness.priceRange; it names no figure.
+  // scripts/validate-seo.mjs fails the build if a dollar amount reappears.
+  priceRange: "$$",
 
   // Founded — used by the footer, /about and LocalBusiness.foundingDate.
   // Confirmed by the owner. Note the operator behind this brand publicly claims
