@@ -1,4 +1,3 @@
-import { lazy, Suspense } from "react";
 import { MetaTags } from "@/components/MetaTags";
 import { StructuredData, organizationSchema, websiteSchema, localBusinessSchema } from "@/components/StructuredData";
 import { FAQSection } from "@/components/FAQSection";
@@ -8,7 +7,7 @@ import Hero from "@/components/Hero";
 import Footer from "@/components/Footer";
 
 // Code splitting: Lazy load below-fold component
-const LatestArticles = lazy(() => import("@/components/LatestArticles").then(m => ({ default: m.LatestArticles })));
+import { LatestArticles } from "@/components/LatestArticles";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -312,7 +311,7 @@ const Index = () => {
               <CardContent>
                 <ul className="space-y-2 text-muted-foreground">
                   <li className="flex items-center"><CheckCircle className="h-4 w-4 text-accent mr-2" /> Pittsburgh Airport (PIT)</li>
-                  <li className="flex items-center"><CheckCircle className="h-4 w-4 text-accent mr-2" /> Heinz Field & PNC Park</li>
+                  <li className="flex items-center"><CheckCircle className="h-4 w-4 text-accent mr-2" /> Acrisure Stadium & PNC Park</li>
                   <li className="flex items-center"><CheckCircle className="h-4 w-4 text-accent mr-2" /> PPG Paints Arena</li>
                   <li className="flex items-center"><CheckCircle className="h-4 w-4 text-accent mr-2" /> Station Square & North Shore</li>
                   <li className="flex items-center"><CheckCircle className="h-4 w-4 text-accent mr-2" /> Surrounding Counties</li>
@@ -441,7 +440,7 @@ const Index = () => {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground mb-4">
-                  Skip parking hassles at Heinz Field, PNC Park, or PPG Arena. Our <Link to="/events" className="text-accent hover:underline">concert and game day transportation</Link> includes 
+                  Skip parking hassles at Acrisure Stadium, PNC Park, or PPG Paints Arena. Our <Link to="/events" className="text-accent hover:underline">concert and game day transportation</Link> includes 
                   pre-game tailgating and post-event pickup.
                 </p>
                 <Link to="/blog/concert-party-bus" className="text-accent hover:underline text-sm font-semibold">
@@ -691,10 +690,8 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Latest Articles - Code Split */}
-      <Suspense fallback={<div className="py-20 bg-muted/50"><div className="max-w-7xl mx-auto px-4 text-center text-muted-foreground">Loading articles...</div></div>}>
-        <LatestArticles />
-      </Suspense>
+      {/* Latest Articles: rendered inline so the prerendered HTML links every post */}
+      <LatestArticles />
 
       {/* CTA Section */}
       <section className="py-20 bg-hero-gradient" aria-labelledby="cta-heading">
