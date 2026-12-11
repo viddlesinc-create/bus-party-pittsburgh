@@ -75,7 +75,7 @@ const FAQs = () => {
       faqs: [
         {
           question: "What types of vehicles do you have?",
-          answer: "Our fleet includes: Mini party buses (8-12), Party vans (13-15), Executive party buses (20-25), Large party buses (26-30), Stretch limousines (up to 10), and SUV limos (up to 20). Each vehicle is equipped with premium amenities and regularly maintained."
+          answer: "Our fleet includes party buses seating 22, 24, 26, 28 and 30 passengers, Ford mini party buses for 12 and 14 passengers, a Denali SUV limo for 10 to 14, 14- and 23-passenger luxury shuttles, a Lincoln Town Car, and Ford Expedition and Lincoln Continental private cars. The fleet page lists every vehicle with photos and capacities."
         },
         {
           question: "What amenities are included in your party buses?",
