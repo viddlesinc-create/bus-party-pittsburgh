@@ -61,6 +61,16 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     description:
       "Pitt Party Bus serves Pittsburgh and Allegheny County, from Downtown and Oakland to the North and South Hills. Find your neighborhood and book a bus today.",
   },
+  "/locations/wexford": {
+    title: "Party Bus Rental Wexford PA | Limos & Party Buses for 2-30",
+    description:
+      "Party bus and limo rental in Wexford, PA, for proms, weddings and nights out in Pittsburgh. Pickups across Wexford, Pine and McCandless. Call (412) 385-3877.",
+  },
+  "/locations/mt-lebanon": {
+    title: "Party Bus Rental Mt. Lebanon PA | Limos & Party Buses",
+    description:
+      "Party bus and limo rental in Mt. Lebanon, PA, for proms, weddings and nights out in Pittsburgh. Home pickups and Uptown pickups. Call (412) 385-3877 today.",
+  },
   "/locations/north-hills": {
     title: "Party Bus Rental North Hills | Cranberry & Wexford",
     description:

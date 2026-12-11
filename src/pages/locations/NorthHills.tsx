@@ -68,6 +68,7 @@ const NorthHills = () => {
         text: "We've used Pitt Party Bus for three proms now - each of our kids! They're always professional, on time, and the kids have a blast. Best prom transportation in the North Hills!"
       }}
       nearbyAreas={[
+        { name: "Wexford", slug: "wexford" },
         { name: "Downtown Pittsburgh", slug: "downtown" },
         { name: "South Hills", slug: "south-hills" },
         { name: "Oakland", slug: "oakland" },
