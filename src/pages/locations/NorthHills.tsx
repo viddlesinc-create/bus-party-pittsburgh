@@ -69,6 +69,7 @@ const NorthHills = () => {
       }}
       nearbyAreas={[
         { name: "Wexford", slug: "wexford" },
+        { name: "Cranberry Township", slug: "cranberry" },
         { name: "Downtown Pittsburgh", slug: "downtown" },
         { name: "South Hills", slug: "south-hills" },
         { name: "Oakland", slug: "oakland" },

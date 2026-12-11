@@ -98,6 +98,36 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://pittpartybus.com/locations/cranberry</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pittpartybus.com/locations/monroeville</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pittpartybus.com/locations/bethel-park</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pittpartybus.com/locations/moon-robinson</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pittpartybus.com/locations/sewickley</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://pittpartybus.com/locations/downtown</loc>
     <lastmod>2026-03-27</lastmod>
     <changefreq>monthly</changefreq>

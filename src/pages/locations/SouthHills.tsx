@@ -69,6 +69,7 @@ const SouthHills = () => {
       }}
       nearbyAreas={[
         { name: "Mt. Lebanon", slug: "mt-lebanon" },
+        { name: "Bethel Park", slug: "bethel-park" },
         { name: "Downtown Pittsburgh", slug: "downtown" },
         { name: "North Hills", slug: "north-hills" },
         { name: "Oakland", slug: "oakland" },

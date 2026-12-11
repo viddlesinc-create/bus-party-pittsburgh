@@ -91,6 +91,31 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     description:
       "Party bus and limo rental in Mt. Lebanon, PA, for proms, weddings and nights out in Pittsburgh. Home pickups and Uptown pickups. Call (412) 385-3877 today.",
   },
+  "/locations/cranberry": {
+    title: "Party Bus Rental Cranberry Township PA | Limos & Buses 2-30",
+    description:
+      "Party bus and limo rental in Cranberry Township, PA, for proms, weddings, game days and nights out in Pittsburgh. Home and hotel pickups. Call (412) 385-3877.",
+  },
+  "/locations/monroeville": {
+    title: "Party Bus Rental Monroeville PA | Limos & Party Buses 2-30",
+    description:
+      "Party bus and limo rental in Monroeville, PA, for proms, concerts, conventions and nights out in Pittsburgh. Pickups in Monroeville and Plum. (412) 385-3877.",
+  },
+  "/locations/bethel-park": {
+    title: "Party Bus Rental Bethel Park PA | Limos & Party Buses 2-30",
+    description:
+      "Party bus and limo rental in Bethel Park, PA, for proms, weddings, birthdays and nights out in Pittsburgh. Home pickups in the South Hills. (412) 385-3877.",
+  },
+  "/locations/moon-robinson": {
+    title: "Party Bus Rental Moon & Robinson Township PA | Airport Rides",
+    description:
+      "Party bus and limo rental in Moon and Robinson Township, PA: airport pickups, proms, UPMC Events Center shows and nights out in Pittsburgh. (412) 385-3877.",
+  },
+  "/locations/sewickley": {
+    title: "Party Bus Rental Sewickley PA | Limos & Party Buses for 2-30",
+    description:
+      "Party bus and limo rental in Sewickley, PA, for proms, weddings and nights out in Pittsburgh. Pickups in the village and Sewickley Heights. Call (412) 385-3877.",
+  },
   "/locations/north-hills": {
     title: "Party Bus Rental North Hills | Cranberry & Wexford",
     description:
