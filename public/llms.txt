@@ -42,6 +42,13 @@ We maintain a fleet of party buses and limousines ranging from intimate 10-passe
 - [Home](https://pittpartybus.com/)
 - [Our Fleet](https://pittpartybus.com/fleet)
 - [Events We Serve](https://pittpartybus.com/events)
+- [Limo Bus Rental](https://pittpartybus.com/limo-bus-rental)
+- [Wedding Party Bus](https://pittpartybus.com/wedding-party-bus)
+- [Prom Party Bus](https://pittpartybus.com/prom-party-bus)
+- [Bachelor & Bachelorette Party Bus](https://pittpartybus.com/bachelor-party-bus)
+- [Birthday Party Bus](https://pittpartybus.com/birthday-party-bus)
+- [Game Day Party Bus](https://pittpartybus.com/game-day-party-bus)
+- [Concert Party Bus Rental](https://pittpartybus.com/concert-party-bus-rental)
 - [Pricing](https://pittpartybus.com/pricing)
 - [Service Areas](https://pittpartybus.com/locations)
 - [Contact Us](https://pittpartybus.com/contact)
@@ -65,6 +72,5 @@ We maintain a fleet of party buses and limousines ranging from intimate 10-passe
 
 ## Social Media
 
-- [Facebook](https://www.facebook.com/pittpartybus)
-- [Instagram](https://www.instagram.com/pittpartybus)
+- [X](https://x.com/PittPartyBus)
 - [Yelp](https://www.yelp.com/biz/pitt-party-bus-pittsburgh)

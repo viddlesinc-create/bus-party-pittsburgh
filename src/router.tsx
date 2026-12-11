@@ -12,6 +12,10 @@ import About from "./pages/About";
 const Events = lazy(() => import("./pages/Events"));
 const WeddingPartyBus = lazy(() => import("./pages/WeddingPartyBus"));
 const PromPartyBus = lazy(() => import("./pages/PromPartyBus"));
+const BachelorPartyBus = lazy(() => import("./pages/BachelorPartyBus"));
+const BirthdayPartyBus = lazy(() => import("./pages/BirthdayPartyBus"));
+const GameDayPartyBus = lazy(() => import("./pages/GameDayPartyBus"));
+const ConcertPartyBusRental = lazy(() => import("./pages/ConcertPartyBusRental"));
 const LimoBusRental = lazy(() => import("./pages/LimoBusRental"));
 const Locations = lazy(() => import("./pages/Locations"));
 const NorthHills = lazy(() => import("./pages/locations/NorthHills"));
@@ -75,6 +79,10 @@ export const routes: RouteConfig[] = [
   { path: "/events", component: Events, loader: eventsLoader, isLazy: true },
   { path: "/wedding-party-bus", component: WeddingPartyBus, isLazy: true },
   { path: "/prom-party-bus", component: PromPartyBus, isLazy: true },
+  { path: "/bachelor-party-bus", component: BachelorPartyBus, isLazy: true },
+  { path: "/birthday-party-bus", component: BirthdayPartyBus, isLazy: true },
+  { path: "/game-day-party-bus", component: GameDayPartyBus, isLazy: true },
+  { path: "/concert-party-bus-rental", component: ConcertPartyBusRental, isLazy: true },
   { path: "/limo-bus-rental", component: LimoBusRental, isLazy: true },
   { path: "/locations", component: Locations, loader: locationsLoader, isLazy: true },
   { path: "/locations/north-hills", component: NorthHills, isLazy: true },

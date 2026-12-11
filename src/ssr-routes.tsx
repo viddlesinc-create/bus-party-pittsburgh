@@ -9,6 +9,10 @@ import Index from "./pages/Index";
 import Fleet from "./pages/Fleet";
 import WeddingPartyBus from "./pages/WeddingPartyBus";
 import PromPartyBus from "./pages/PromPartyBus";
+import BachelorPartyBus from "./pages/BachelorPartyBus";
+import BirthdayPartyBus from "./pages/BirthdayPartyBus";
+import GameDayPartyBus from "./pages/GameDayPartyBus";
+import ConcertPartyBusRental from "./pages/ConcertPartyBusRental";
 import LimoBusRental from "./pages/LimoBusRental";
 import Contact from "./pages/Contact";
 import About from "./pages/About";
@@ -49,6 +53,10 @@ export const eagerComponents: Record<string, ComponentType> = {
   "/events": Events,
   "/wedding-party-bus": WeddingPartyBus,
   "/prom-party-bus": PromPartyBus,
+  "/bachelor-party-bus": BachelorPartyBus,
+  "/birthday-party-bus": BirthdayPartyBus,
+  "/game-day-party-bus": GameDayPartyBus,
+  "/concert-party-bus-rental": ConcertPartyBusRental,
   "/locations": Locations,
   "/locations/north-hills": NorthHills,
   "/locations/wexford": Wexford,

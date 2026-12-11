@@ -70,7 +70,8 @@ const Events = () => {
         "Multiple stop coordination",
         "Late-night availability",
         "Group entertainment"
-      ]
+      ],
+      page: { href: "/bachelor-party-bus", label: "Bachelor and bachelorette party bus details" }
     },
     {
       icon: Briefcase,
@@ -94,6 +95,10 @@ const Events = () => {
         "Group coordination",
         "Post-event pickup",
         "Designated driver service"
+      ],
+      links: [
+        { href: "/concert-party-bus-rental", label: "Concert party bus details" },
+        { href: "/game-day-party-bus", label: "Game day party bus details" }
       ]
     },
     {
@@ -106,7 +111,8 @@ const Events = () => {
         "Multiple venue stops",
         "Party coordination",
         "Special packages"
-      ]
+      ],
+      page: { href: "/birthday-party-bus", label: "Birthday party bus details" }
     }
   ];
 
@@ -232,6 +238,11 @@ const Events = () => {
                       {event.page.label}
                     </Link>
                   )}
+                  {"links" in event && event.links?.map((l) => (
+                    <Link key={l.href} to={l.href} className="block text-sm font-semibold text-primary underline">
+                      {l.label}
+                    </Link>
+                  ))}
 
                   <div className="pt-4 space-y-2">
                     <Button variant="hero" className="w-full" asChild>

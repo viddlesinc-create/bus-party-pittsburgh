@@ -46,6 +46,26 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     description:
       "Prom party bus rental in Pittsburgh for groups of 10 to 30. Every student booking runs dry, with the no-alcohol rule in writing. Call (412) 385-3877 to book.",
   },
+  "/bachelor-party-bus": {
+    title: "Bachelor & Bachelorette Party Bus Pittsburgh | BYOB 21+",
+    description:
+      "Bachelor and bachelorette party bus rental in Pittsburgh for groups of 10 to 30. BYOB for guests 21+, three stops included. Call (412) 385-3877 to book.",
+  },
+  "/birthday-party-bus": {
+    title: "Birthday Party Bus Pittsburgh | Sweet 16 and Adult Parties",
+    description:
+      "Birthday party bus rental in Pittsburgh, from dry sweet sixteen trips to adult nights out with BYOB for 21+. Three stops included. Call (412) 385-3877.",
+  },
+  "/game-day-party-bus": {
+    title: "Game Day Party Bus Pittsburgh | Steelers, Penguins, Pirates",
+    description:
+      "Game day party bus to Acrisure Stadium, PNC Park and PPG Paints Arena. Ride to Steelers, Pirates and Penguins games together. Call (412) 385-3877 today.",
+  },
+  "/concert-party-bus-rental": {
+    title: "Concert Party Bus Rental Pittsburgh | Star Lake & PPG Paints",
+    description:
+      "Concert party bus rental in Pittsburgh to Star Lake, PPG Paints Arena, Stage AE and Acrisure Stadium. The chauffeur waits for the ride home. Call us today.",
+  },
   "/events": {
     title: "Event Transportation Pittsburgh | Weddings & Proms",
     description:
