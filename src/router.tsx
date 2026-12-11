@@ -17,6 +17,11 @@ const Locations = lazy(() => import("./pages/Locations"));
 const NorthHills = lazy(() => import("./pages/locations/NorthHills"));
 const Wexford = lazy(() => import("./pages/locations/Wexford"));
 const MtLebanon = lazy(() => import("./pages/locations/MtLebanon"));
+const Cranberry = lazy(() => import("./pages/locations/Cranberry"));
+const Monroeville = lazy(() => import("./pages/locations/Monroeville"));
+const BethelPark = lazy(() => import("./pages/locations/BethelPark"));
+const MoonRobinson = lazy(() => import("./pages/locations/MoonRobinson"));
+const Sewickley = lazy(() => import("./pages/locations/Sewickley"));
 const SouthHills = lazy(() => import("./pages/locations/SouthHills"));
 const Downtown = lazy(() => import("./pages/locations/Downtown"));
 const SouthSide = lazy(() => import("./pages/locations/SouthSide"));
@@ -80,6 +85,11 @@ export const routes: RouteConfig[] = [
   { path: "/locations/north-hills", component: NorthHills, isLazy: true },
   { path: "/locations/wexford", component: Wexford, isLazy: true },
   { path: "/locations/mt-lebanon", component: MtLebanon, isLazy: true },
+  { path: "/locations/cranberry", component: Cranberry, isLazy: true },
+  { path: "/locations/monroeville", component: Monroeville, isLazy: true },
+  { path: "/locations/bethel-park", component: BethelPark, isLazy: true },
+  { path: "/locations/moon-robinson", component: MoonRobinson, isLazy: true },
+  { path: "/locations/sewickley", component: Sewickley, isLazy: true },
   { path: "/locations/south-hills", component: SouthHills, isLazy: true },
   { path: "/locations/downtown", component: Downtown, isLazy: true },
   { path: "/locations/south-side", component: SouthSide, isLazy: true },

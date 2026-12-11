@@ -96,6 +96,46 @@ const Locations = () => {
       distance: "5-8 miles south"
     },
     {
+      name: "Cranberry Township",
+      slug: "cranberry",
+      description: "North of the city where I-79 meets the Pennsylvania Turnpike.",
+      landmarks: ["Seneca Valley Senior High", "Cranberry Township Community Park", "UPMC Lemieux Sports Complex"],
+      events: ["High School Proms", "Game Days", "Wedding Transportation"],
+      distance: "20-25 miles north"
+    },
+    {
+      name: "Monroeville",
+      slug: "monroeville",
+      description: "East of the city on the Parkway East and Route 22.",
+      landmarks: ["Gateway High School", "Monroeville Mall", "Monroeville Convention Center"],
+      events: ["High School Proms", "Concerts", "Convention Shuttles"],
+      distance: "13-16 miles east"
+    },
+    {
+      name: "Bethel Park",
+      slug: "bethel-park",
+      description: "South Hills community next to South Park.",
+      landmarks: ["Bethel Park High School", "South Park", "South Hills Village"],
+      events: ["High School Proms", "Birthday Parties", "Wedding Transportation"],
+      distance: "8-10 miles south"
+    },
+    {
+      name: "Moon and Robinson",
+      slug: "moon-robinson",
+      description: "West of the city on the Parkway West, home to the airport.",
+      landmarks: ["Pittsburgh International Airport", "UPMC Events Center", "Robinson Town Centre"],
+      events: ["Airport Transfers", "High School Proms", "Concerts"],
+      distance: "10-18 miles west"
+    },
+    {
+      name: "Sewickley",
+      slug: "sewickley",
+      description: "Ohio River village with Beaver Street's shops and restaurants.",
+      landmarks: ["Quaker Valley High School", "Sewickley Village", "Sewickley Heights Borough Park"],
+      events: ["High School Proms", "Wedding Transportation", "Night Out Events"],
+      distance: "12-14 miles northwest"
+    },
+    {
       name: "East End",
       slug: "east-end",
       description: "Including Squirrel Hill, Point Breeze, and Regent Square neighborhoods.",
@@ -200,7 +240,7 @@ const Locations = () => {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {serviceAreas.map((area, index) => {
-              const hasDetailPage = ['downtown', 'oakland', 'south-side', 'north-hills', 'south-hills', 'wexford', 'mt-lebanon'].includes(area.slug);
+              const hasDetailPage = ['downtown', 'oakland', 'south-side', 'north-hills', 'south-hills', 'wexford', 'mt-lebanon', 'cranberry', 'monroeville', 'bethel-park', 'moon-robinson', 'sewickley'].includes(area.slug);
               
               return (
                 <Card key={index} className="border-border shadow-card-custom hover:shadow-party transition-all duration-300 relative">

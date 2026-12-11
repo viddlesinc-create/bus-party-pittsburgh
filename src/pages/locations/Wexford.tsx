@@ -53,7 +53,7 @@ const Wexford = () => {
         { name: "North Hills", slug: "north-hills" },
         { name: "Downtown Pittsburgh", slug: "downtown" },
         { name: "Mt. Lebanon", slug: "mt-lebanon" },
-        { name: "South Side", slug: "south-side" },
+        { name: "Cranberry Township", slug: "cranberry" },
       ]}
     />
   );

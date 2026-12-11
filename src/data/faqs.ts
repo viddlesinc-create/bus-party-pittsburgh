@@ -245,6 +245,141 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
         "Count everyone who will ride and pick the vehicle rated for that number, because Pitt Party Bus seat counts are firm. A dinner group of ten to fourteen fits a 12 or 14 passenger Ford mini party bus or the Denali SUV Limo, each with a three-hour minimum. Birthday groups, bachelorette parties and prom groups from fourteen up to thirty fit the party buses, which run from 22 to 30 passengers with a four-hour minimum. A couple heading to a Pittsburgh dinner or the airport can take the Lincoln Town Car. If the headcount is close to a vehicle's limit, size up rather than down, so a late addition does not leave someone without a seat. Every vehicle is listed with photos on our fleet page.",
     },
   ],
+  cranberry: [
+    {
+      question: "How long is the ride from Cranberry Township to Downtown Pittsburgh?",
+      answer:
+        "Plan on about forty minutes when I-79 and I-279 are clear, and closer to an hour on a Friday evening or when there is a game or concert on the North Shore. Cranberry sits where I-79 meets the Pennsylvania Turnpike, so the highway run south is direct, but it is also the main commuter route into the city. Pitt Party Bus picks the route on the night, by I-79 or by Route 19 depending on traffic, and no route beats leaving early. The booking is by the hour from pickup to drop-off, so the drive in and the drive home both count. Tell us the time your group has to be in Pittsburgh when you call, and we will set the Cranberry pickup to match.",
+    },
+    {
+      question: "Is Cranberry inside your normal service area?",
+      answer:
+        "Yes. Cranberry Township is part of the North Hills corridor, which is inside the standard Pitt Party Bus service area along with Wexford, Pine, McCandless and Allison Park, and there is no per-mile charge for reaching it. What changes a Cranberry quote is what changes any Pittsburgh quote: the vehicle, the date and the number of hours. Being farther north means more of the night is spent on the road, so a group that wants three or four hours in the city usually books five or six in total. Call (412) 385-3877 with the date, the headcount and every address, including where the night ends, and we will quote that exact trip in writing before you book.",
+    },
+    {
+      question: "Do you run prom transportation for Seneca Valley students?",
+      answer:
+        "Yes. Seneca Valley Senior High School on Seneca School Road serves Cranberry families, and Pitt Party Bus runs every prom and graduation booking in the Pittsburgh area the same way: as a dry vehicle, with no alcohol on board whatever any passenger's age. The chauffeur can end the trip and return the group to the pickup point if that rule is broken, and parents can ask for the policy in writing before paying a deposit. Book six to eight weeks ahead, because prom season runs April through June and many schools share the same few Saturdays. Count every student before you call, since seat counts are firm, and name one parent as the contact for the night so changes go through one adult.",
+    },
+    {
+      question: "Can the bus pick up at a Cranberry hotel or home?",
+      answer:
+        "Yes. Pitt Party Bus picks up at houses across Cranberry Township, Seven Fields and Mars, and at the hotels near the Route 19 and Turnpike interchange, which makes Cranberry a common starting point for out-of-town wedding guests and business groups. A full-size bus handles most residential streets, but newer developments sometimes have tight cul-de-sacs. If the house is on one, tell us when you book, and the chauffeur will meet the group at the nearest through street. For a hotel, give us the name and the entrance you will use. Several pickups are possible, and up to three stops are included, but each one adds time, so one meeting point keeps more of the booking for the night in Pittsburgh.",
+    },
+    {
+      question: "Can you take a Cranberry group to a Penguins or Steelers game?",
+      answer:
+        "Yes. Game days are one of the best uses of a bus from Cranberry, because the drive to the North Shore or to PPG Paints Arena is long enough that nobody wants to be the driver, and event parking is charged per car. Pitt Party Bus picks the group up in Cranberry, drops everyone near the venue, waits during the game and brings everyone home. Passengers twenty-one and over may bring their own drinks for the ride, and we supply ice, cups and cooler space. Traffic heading back north on I-279 and I-79 after a Pittsburgh game is heavy, so build slack into the return leg. Four to five hours covers most games, and an extra hour is cheap insurance for overtime.",
+    },
+  ],
+  monroeville: [
+    {
+      question: "How long is the ride from Monroeville to Downtown Pittsburgh?",
+      answer:
+        "About twenty-five minutes on the Parkway East when it is moving, and much longer when the Squirrel Hill Tunnel backs up, which it does at rush hour and on busy weekend nights. That tunnel is the single biggest variable on any Monroeville booking into Pittsburgh. Pitt Party Bus watches traffic and chooses the route on the night, but the reliable fix is leaving earlier for anything with a fixed start, such as a concert at PPG Paints Arena or a dinner reservation. The booking is by the hour from pickup to drop-off, so a little buffer costs a fraction of the night. Tell us when your group has to arrive, and we will set the Monroeville pickup to match.",
+    },
+    {
+      question: "Do you run prom transportation for Gateway High School?",
+      answer:
+        "Yes. Gateway High School is on Gateway Campus Boulevard in Monroeville, and Pitt Party Bus runs every prom and graduation booking in the Pittsburgh area as a dry vehicle: no alcohol on board, whatever any passenger's age. The chauffeur can end the trip and return the group to the pickup point if that rule is broken, and parents can ask for the policy in writing before paying a deposit. Book six to eight weeks ahead, because prom season runs April through June and schools across the region share the same few Saturdays. Many groups meet at one home for photos and board there, which keeps the route short and leaves more of the booking for the dance itself.",
+    },
+    {
+      question: "Can the bus pick up at Monroeville Mall or the convention center?",
+      answer:
+        "Yes, with a little planning. Monroeville Mall and the Monroeville Convention Center sit next to each other off Route 22, with large lots that make them easy meeting points for a group coming from several directions. Those lots belong to the properties, so check with them before using one as a gathering spot, and tell Pitt Party Bus which entrance you will be at so the chauffeur can find the group quickly. For conventions and expos, the bus can run a group between the convention center and a hotel, a dinner in Pittsburgh or the airport. Home pickups across Monroeville, Plum and Murrysville work too. Give us every address in order when you book, because each stop uses time.",
+    },
+    {
+      question: "Can a Monroeville group take a party bus to a concert or game?",
+      answer:
+        "Yes. The Parkway East runs from Monroeville toward Downtown and the arena, which makes a party bus a simple way to get a group to a Penguins game or a concert at PPG Paints Arena without paying for several parking spots. Pitt Party Bus picks up in Monroeville, drops everyone near the venue, waits during the event and drives the group home. Passengers twenty-one and over may bring their own drinks, and we supply ice, cups and cooler space. If anyone is under twenty-one, the vehicle runs dry. Shows on the North Shore and in Oakland work the same way. Four to five hours covers most Pittsburgh events, with slack for the crowd leaving and the tunnel on the way back.",
+    },
+    {
+      question: "Which vehicle suits a Monroeville group?",
+      answer:
+        "Count everyone who will ride and choose the vehicle rated for that number, because Pitt Party Bus seat counts are firm. A group of ten to fourteen fits a 12 or 14 passenger Ford mini party bus or the Denali SUV Limo, each with a three-hour minimum. Prom groups, bachelorette parties and office outings from fourteen up to thirty fit the party buses, which seat 22 to 30 with a four-hour minimum. For a shuttle between a hotel and the Monroeville Convention Center, the 14 and 23 passenger shuttles do repeated loops more comfortably. If the headcount is near a limit, size up, so a late addition still has a seat. Every Pittsburgh vehicle is listed with photos on our fleet page.",
+    },
+  ],
+  "bethel-park": [
+    {
+      question: "How long is the ride from Bethel Park to Downtown Pittsburgh?",
+      answer:
+        "Around twenty-five to thirty minutes when traffic is light, and longer when the Liberty Tunnel backs up at rush hour or after a big event. From Bethel Park, the route north runs on Route 19 or through Castle Shannon toward the tunnel, and Pitt Party Bus can route through the West End when the tunnel is stacked. The dependable fix is leaving earlier for anything with a fixed start, such as a show, a game or a dinner reservation. The booking runs by the hour from pickup to drop-off, so the buffer costs a fraction of the night. Tell us the time your group has to be in Pittsburgh when you call, and we will set the Bethel Park pickup to fit.",
+    },
+    {
+      question: "Do you run prom transportation for Bethel Park High School?",
+      answer:
+        "Yes. Bethel Park High School is on Church Road, and Pitt Party Bus runs every prom and graduation booking in the Pittsburgh area as a dry vehicle: no alcohol on board, whatever any passenger's age. The chauffeur can end the trip and return the group to the pickup point if the rule is broken, and parents can ask for the policy in writing before paying a deposit. South Hills proms fall on a small number of Saturdays in April and May, so book six to eight weeks ahead and call as soon as the school announces its date. Count every student before you call, because seat counts are firm, and name one parent as the contact for the night.",
+    },
+    {
+      question: "Can a party bus get to an event at South Park?",
+      answer:
+        "Usually, yes. South Park is the large Allegheny County park next to Bethel Park, with its entrance area on Buffalo Drive, and groups use it for reunions, picnics and parties. Park roads are narrower than the main highways, so before the day, ask the park or the shelter you reserved where a full-size bus can stop and turn around, and pass that on when you book with Pitt Party Bus. If only smaller vehicles fit, a 14 passenger Ford mini bus or a shuttle can bring the group in. For a birthday or family event, the bus can collect guests from homes around Bethel Park, run them to the park and take everyone on to dinner or into Pittsburgh afterward.",
+    },
+    {
+      question: "Is Bethel Park inside your normal service area?",
+      answer:
+        "Yes. Bethel Park is one of the South Hills communities inside the standard Pitt Party Bus service area, along with Mt. Lebanon, Upper St. Clair and Peters Township, and there is no per-mile charge for reaching it. What changes a Bethel Park quote is the vehicle, the date and the number of hours, because the booking is by the hour from pickup to drop-off. Groups heading into Pittsburgh spend part of the booking on the drive, so a night out usually books four to five hours in total. Call (412) 385-3877 with the date, the headcount and every address, and we will quote the exact trip in writing. The quote includes the chauffeur, fuel, tolls, insurance and up to three stops.",
+    },
+    {
+      question: "Where can the bus pick up a group in Bethel Park?",
+      answer:
+        "At a home address in most cases. Pitt Party Bus picks up at houses across Bethel Park and the neighboring South Hills communities, and a full-size bus handles most residential streets. Steep driveways and tight cul-de-sacs are the exception, so mention one when you book and the chauffeur will meet the group at the nearest through street. Some groups meet near South Hills Village or the Bethel Park Community Center on Park Avenue because they are easy for everyone to find. Those lots belong to the properties, so check with them first. A single meeting point keeps the route short, which matters because every stop on the way into Pittsburgh uses booked time.",
+    },
+  ],
+  "moon-robinson": [
+    {
+      question: "Can you pick up at Pittsburgh International Airport?",
+      answer:
+        "Yes. Pitt Party Bus runs airport pickups and drop-offs at Pittsburgh International Airport in Moon Township, for wedding guests flying in, business groups heading to a hotel and bachelor or bachelorette parties starting the weekend. Airport pickups are priced in your written quote, so the cost is known before you book. Give us the airline, the flight number and the arrival time so the pickup can be planned around the flight. Tell us how many bags the group has as well as how many people, because luggage takes space, and a group with suitcases may need one size up. For a group arriving on several flights, it is usually simpler to meet at one time than to make repeat runs.",
+    },
+    {
+      question: "How long is the ride from Moon or Robinson to Downtown Pittsburgh?",
+      answer:
+        "From Robinson, about twenty minutes on the Parkway West when it is moving, and from Moon or the airport about half an hour. The Fort Pitt Tunnel is the bottleneck. Inbound traffic stacks up before the tunnel at rush hour and before big events, and once through it, the Fort Pitt Bridge drops you straight into Downtown Pittsburgh. Pitt Party Bus watches traffic and chooses the timing on the night, but the reliable fix is leaving earlier for anything with a fixed start. The booking is by the hour from pickup to drop-off, so a buffer costs a fraction of the night. Tell us when your group has to arrive, and we will set the pickup to match.",
+    },
+    {
+      question: "Do you run prom transportation for Moon Area and Montour students?",
+      answer:
+        "Yes. Moon Area High School is on University Boulevard and Montour High School serves Robinson Township, and Pitt Party Bus runs every prom and graduation booking in the Pittsburgh area as a dry vehicle: no alcohol on board, whatever any passenger's age. The chauffeur can end the trip and return the group to the pickup point if that rule is broken, and parents can ask for the policy in writing before paying a deposit. Book six to eight weeks ahead, because prom season runs April through June and many schools share the same few Saturdays. Many groups meet at one home for photos and board there, which keeps the route short and the night on schedule.",
+    },
+    {
+      question: "Can a party bus take us to an event at the UPMC Events Center?",
+      answer:
+        "Yes. The UPMC Events Center is on the Robert Morris University campus in Moon Township and hosts concerts, Robert Morris basketball and other events. Pitt Party Bus can pick a group up anywhere around Pittsburgh, drop everyone at the venue, wait during the event and drive the group home. Passengers twenty-one and over may bring their own drinks for the ride, and we supply ice, cups and cooler space; if anyone is under twenty-one, the vehicle runs dry. Campus roads and event parking have their own rules, so tell us the event and the date when you book and the chauffeur will plan where to stop. Four to five hours covers most events, including the wait.",
+    },
+    {
+      question: "Can we start a night out at Robinson Town Centre or Settlers Ridge?",
+      answer:
+        "Yes. Robinson Town Centre, The Mall at Robinson and Settlers Ridge all sit along the Parkway West corridor with large lots, which makes them easy meeting points for a group coming from Robinson, Moon, Kennedy and North Fayette. Those lots belong to the properties, so check with them before using one as a gathering spot, and tell Pitt Party Bus the entrance you will use. From there, a typical night heads through the Fort Pitt Tunnel to the South Side, the Strip District or a show in Downtown Pittsburgh, and ends with everyone dropped home. Up to three stops are included and extra stops are priced in your quote. List every stop in order when you book, because each one uses booked time.",
+    },
+  ],
+  sewickley: [
+    {
+      question: "How long is the ride from Sewickley to Downtown Pittsburgh?",
+      answer:
+        "About twenty-five to thirty minutes along Ohio River Boulevard when traffic is light, and longer at rush hour or when there is a game on the North Shore, which sits on the way into Pittsburgh. Pitt Party Bus chooses the route on the night, but the dependable fix is leaving earlier for anything with a fixed start, such as a show, a game or a dinner reservation. The booking is by the hour from pickup to drop-off, so that buffer costs a fraction of the night. For the airport or anything in Moon Township, the Sewickley Bridge takes a group across the Ohio River and makes that trip short. Tell us when your group has to arrive and we will set the pickup to match.",
+    },
+    {
+      question: "Can the bus pick up in Sewickley Village on Beaver Street?",
+      answer:
+        "It can, with some planning. Beaver Street and the blocks around it in Sewickley Village are lined with shops and restaurants, with street parking and narrow side streets, so a full-size bus cannot always wait at the curb. Pitt Party Bus usually meets Sewickley groups heading into Pittsburgh at a home address or at the nearest spot where the group can board without blocking traffic. If the night starts with dinner in the village, give us the restaurant's address and the time you expect to leave, and the chauffeur will pick a safe place to load. For homes on steep or winding roads in Sewickley Heights and Edgeworth, mention it when you book, because a mini bus may fit better than a full-size party bus.",
+    },
+    {
+      question: "Do you run prom transportation for Quaker Valley High School?",
+      answer:
+        "Yes. Quaker Valley High School on Beaver Street in Leetsdale serves Sewickley families, and Pitt Party Bus runs every prom and graduation booking in the Pittsburgh area as a dry vehicle: no alcohol on board, whatever any passenger's age. The chauffeur can end the trip and return the group to the pickup point if that rule is broken, and parents can ask for the policy in writing before paying a deposit. Book six to eight weeks ahead, because prom season runs April through June and many schools share the same few Saturdays. Count every student before you call, since seat counts are firm, and name one parent as the contact for the night so changes go through one adult.",
+    },
+    {
+      question: "Can a party bus handle a Sewickley wedding?",
+      answer:
+        "Yes. The usual plan is for the wedding party to ride together from where they get ready to the ceremony, on to photos and then to the reception, with a separate shuttle running guests between a hotel and the venue if needed. Pitt Party Bus has party buses that seat 22 to 30, a Denali SUV Limo for ten to fourteen, and 14 and 23 passenger shuttles for guest loops. Because some Sewickley venues and homes are on narrow or hilly roads, ask the venue where a full-size bus can stop and turn, and pass that on when you book. Many Pittsburgh couples finish photos at a city spot such as Point State Park before heading back for the reception.",
+    },
+    {
+      question: "Which vehicle suits a Sewickley group?",
+      answer:
+        "Count everyone who will ride and pick the vehicle rated for that number, because Pitt Party Bus seat counts are firm. A dinner group of ten to fourteen fits a 12 or 14 passenger Ford mini party bus or the Denali SUV Limo, each with a three-hour minimum, and the smaller vehicles also handle Sewickley's narrow village streets and hillside roads more easily. Prom groups, wedding parties and bachelorette parties from fourteen up to thirty fit the party buses, which seat 22 to 30 with a four-hour minimum. A couple heading to the airport or a Pittsburgh dinner can take the Lincoln Town Car. If the headcount is close to a limit, size up so a late addition still has a seat.",
+    },
+  ],
 };
 
 export const HOME_FAQS: Faq[] = [

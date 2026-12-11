@@ -17,6 +17,11 @@ import Locations from "./pages/Locations";
 import NorthHills from "./pages/locations/NorthHills";
 import Wexford from "./pages/locations/Wexford";
 import MtLebanon from "./pages/locations/MtLebanon";
+import Cranberry from "./pages/locations/Cranberry";
+import Monroeville from "./pages/locations/Monroeville";
+import BethelPark from "./pages/locations/BethelPark";
+import MoonRobinson from "./pages/locations/MoonRobinson";
+import Sewickley from "./pages/locations/Sewickley";
 import SouthHills from "./pages/locations/SouthHills";
 import Downtown from "./pages/locations/Downtown";
 import SouthSide from "./pages/locations/SouthSide";
@@ -53,6 +58,11 @@ export const eagerComponents: Record<string, ComponentType> = {
   "/locations/north-hills": NorthHills,
   "/locations/wexford": Wexford,
   "/locations/mt-lebanon": MtLebanon,
+  "/locations/cranberry": Cranberry,
+  "/locations/monroeville": Monroeville,
+  "/locations/bethel-park": BethelPark,
+  "/locations/moon-robinson": MoonRobinson,
+  "/locations/sewickley": Sewickley,
   "/locations/south-hills": SouthHills,
   "/locations/downtown": Downtown,
   "/locations/south-side": SouthSide,
