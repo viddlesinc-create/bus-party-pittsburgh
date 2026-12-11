@@ -13,6 +13,8 @@ import About from "./pages/About";
 import Events from "./pages/Events";
 import Locations from "./pages/Locations";
 import NorthHills from "./pages/locations/NorthHills";
+import Wexford from "./pages/locations/Wexford";
+import MtLebanon from "./pages/locations/MtLebanon";
 import SouthHills from "./pages/locations/SouthHills";
 import Downtown from "./pages/locations/Downtown";
 import SouthSide from "./pages/locations/SouthSide";
@@ -45,6 +47,8 @@ export const eagerComponents: Record<string, ComponentType> = {
   "/events": Events,
   "/locations": Locations,
   "/locations/north-hills": NorthHills,
+  "/locations/wexford": Wexford,
+  "/locations/mt-lebanon": MtLebanon,
   "/locations/south-hills": SouthHills,
   "/locations/downtown": Downtown,
   "/locations/south-side": SouthSide,

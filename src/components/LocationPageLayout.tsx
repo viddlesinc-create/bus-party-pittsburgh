@@ -34,7 +34,8 @@ interface LocationPageLayoutProps {
     name: string;
     description: string;
   }>;
-  testimonial: {
+  /** Only a real, attributable quote. New area pages leave this out. */
+  testimonial?: {
     name: string;
     event: string;
     text: string;
@@ -188,11 +189,13 @@ export function LocationPageLayout({
                 <div className="mx-auto mb-4 p-3 bg-hero-gradient rounded-full w-fit">
                   <Users className="h-6 w-6 text-primary-foreground" />
                 </div>
-                <CardTitle className="text-lg">Trusted Locally</CardTitle>
+                <CardTitle className="text-lg">{testimonial ? "Trusted Locally" : "Chauffeur Included"}</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground text-sm">
-                  Hundreds of 5-star reviews from {areaName} residents.
+                  {testimonial
+                    ? `Hundreds of 5-star reviews from ${areaName} residents.`
+                    : `A professional chauffeur drives every ${areaName} booking, door to door.`}
                 </p>
               </CardContent>
             </Card>
@@ -277,6 +280,7 @@ export function LocationPageLayout({
       </section>
 
       {/* Local Testimonial */}
+      {testimonial && (
       <section className="py-16 bg-muted/50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Card className="border-border shadow-luxury">
@@ -297,6 +301,7 @@ export function LocationPageLayout({
           </Card>
         </div>
       </section>
+      )}
 
       {/* Pricing CTA */}
       <section className="py-16 bg-background">

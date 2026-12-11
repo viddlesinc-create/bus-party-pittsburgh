@@ -228,17 +228,8 @@
   to = "/blog/wedding-transportation"
   status = 301
 
-# --- Retired location pages → the area page that now covers them ---
-[[redirects]]
-  from = "/locations/wexford"
-  to = "/locations/north-hills"
-  status = 301
-
-[[redirects]]
-  from = "/locations/mt-lebanon"
-  to = "/locations/south-hills"
-  status = 301
-
+# --- Location pages: /locations/wexford and /locations/mt-lebanon were
+# retired here once, then restored as real pages in Dec 2026. ---
 # ---------------------------------------------------------------------------
 # Deliberately NOT redirected (4 of the 38):
 #

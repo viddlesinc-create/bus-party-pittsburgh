@@ -191,6 +191,60 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
         "Most South Hills bookings with Pitt Party Bus land between four and six hours, and the price is set by the vehicle and those hours, with fuel, tolls, insurance and the chauffeur included in the rate. A wedding party of twenty usually needs a mid-size bus for around five hours; a smaller family group often fits the Denali SUV limo for four. There is no per-mile charge for Mt Lebanon, Upper St Clair, Peters Township or Bethel Park, so the distance into Pittsburgh does not change the price — only the hours and the vehicle do. Gratuity of eighteen to twenty percent is customary and not included. Tell us your date, group size and stops and we will send an exact written quote.",
     },
   ],
+  wexford: [
+    {
+      question: "How long is the ride from Wexford to Downtown Pittsburgh?",
+      answer:
+        "About thirty minutes when the roads are clear, and up to an hour when I-79 or I-279 is backed up. That spread is what to plan around for any Wexford booking with a fixed start time, such as a concert, a game or a dinner reservation. Pitt Party Bus routes Wexford groups into Pittsburgh by I-79 or by Perry Highway to I-279 depending on traffic that evening, but no route beats leaving early on a Friday or Saturday. Because the booking is by the hour, the drive in and the drive home both count toward your time, so a five-hour booking for a Downtown night out from Wexford usually leaves three to four hours at the destination. Tell us your must-arrive time when you call and we will set the pickup to match.",
+    },
+    {
+      question: "Where can a party bus pick up a group in Wexford?",
+      answer:
+        "At a home address in most cases. Pitt Party Bus picks up at houses across Wexford, Pine and McCandless, and a full-size bus handles most residential streets. Tight cul-de-sacs and steep driveways are the exception, so if the house is on one, tell us when you book and the chauffeur will meet the group at the nearest through street. Some Wexford groups meet in a shopping center lot along Perry Highway or Wexford Bayne Road instead, which is simple for everyone to find, but get the property's permission first, because those lots belong to the shopping center and not to the public. A single meeting point also keeps the route short, which matters because every extra stop on the way to Pittsburgh uses booked time.",
+    },
+    {
+      question: "Do you run prom transportation for North Allegheny students?",
+      answer:
+        "Yes. North Allegheny Senior High School sits on Perry Highway in Wexford, and Pitt Party Bus runs every prom and graduation booking in the Pittsburgh area the same way: as a dry vehicle, with no alcohol on board whatever any passenger's age. The chauffeur can end the trip and return the group to the pickup point if that rule is broken, and parents can ask for the policy in writing before paying a deposit. Book six to eight weeks ahead, because prom season runs April through June and many schools share the same few Saturdays. Count every student who will ride before you call, since seat counts are firm, and name one parent as the contact for the night so pickup changes go through one adult.",
+    },
+    {
+      question: "Can a party bus get to a wedding or party at North Park?",
+      answer:
+        "Usually, yes. North Park is a large county park next to Wexford, and North Park Lodge on North Ridge Drive in Allison Park hosts weddings, reunions and parties. Park roads are narrower than the highways, so before the day, ask the venue where a full-size bus can stop to unload and turn around, and pass that on when you book with Pitt Party Bus. If the answer is that only smaller vehicles fit, a 14 passenger Ford mini bus or a shuttle can run the group in from a nearby lot. For a wedding, the wedding party typically rides together from where they get ready, and guests can use a shuttle between the hotel and the park. Send both addresses and we will tell you how the Pittsburgh-area route works.",
+    },
+    {
+      question: "Is Wexford inside your normal service area?",
+      answer:
+        "Yes. Wexford is part of the North Hills, which sits inside the standard Pitt Party Bus service area along with Cranberry, Pine, McCandless, Ross and Allison Park. What changes a Wexford quote is the same as anywhere in Pittsburgh: the vehicle, the date and the number of hours, because the booking is by the hour from pickup to drop-off. The practical effect of being north of the city is drive time. A night that starts in Wexford and ends Downtown or on the South Side spends more of its hours on the road than one that starts in the city, so groups often book an extra hour. Call (412) 385-3877 with the date, the headcount and every address, and we will quote that exact trip.",
+    },
+  ],
+  "mt-lebanon": [
+    {
+      question: "How long is the ride from Mt. Lebanon to Downtown Pittsburgh?",
+      answer:
+        "Around twenty minutes through the Liberty Tunnel when traffic is light, and half an hour or more longer when the tunnel backs up, which it does at rush hour and after big events. Pitt Party Bus routes Mt. Lebanon groups through the West End or Banksville when the tunnel is stacked, but the dependable fix is leaving earlier for anything with a fixed start, such as a show, a game or a dinner reservation. Because the booking is by the hour from pickup to drop-off, that buffer costs a fraction of the night, and it is the difference between arriving relaxed and arriving late. Tell us the time your group must be in Pittsburgh when you call, and we will set the Mt. Lebanon pickup to fit.",
+    },
+    {
+      question: "Can the bus pick up in Uptown Mt. Lebanon on Washington Road?",
+      answer:
+        "It can, with a little planning. The Uptown business district along Washington Road is busy, with street parking and traffic most evenings, so a full-size bus cannot always wait at the curb. Pitt Party Bus usually meets Mt. Lebanon groups at a home address or on a quieter side street close to Washington Road, where the group can board without holding up traffic. If you are starting the night with dinner Uptown, give us the restaurant's address and the time you expect to leave, and the chauffeur will pick the nearest safe spot to load. The same applies at the Galleria of Mt. Lebanon: name the entrance you will use so the group and the bus find each other quickly before heading into Pittsburgh.",
+    },
+    {
+      question: "Do you run prom transportation for Mt. Lebanon High School?",
+      answer:
+        "Yes. Mt. Lebanon High School is on Cochran Road, and Pitt Party Bus runs every prom and graduation booking in the Pittsburgh area as a dry vehicle: no alcohol on board, whatever any passenger's age. The chauffeur can end the trip and return the group to the pickup point if that rule is broken, and parents can ask for the policy in writing before paying a deposit. South Hills proms tend to fall on a small number of Saturdays in April and May, so book six to eight weeks ahead and call as soon as the school announces its date. Many groups meet at one home for photos and board there, which keeps the route short and leaves more of the booking for the night itself.",
+    },
+    {
+      question: "Can we start a night out in Mt. Lebanon and finish in the city?",
+      answer:
+        "Yes. A group can have dinner in Mt. Lebanon, then ride into Pittsburgh for the South Side, the Strip District or a show Downtown, and get dropped back home at the end. On an adult booking where everyone is twenty-one or over, Pitt Party Bus supplies ice, cups and cooler space and you bring your own drinks; we do not sell alcohol, and the chauffeur checks IDs before the vehicle moves. List every stop in order when you book, because each one uses booked time, and remember that the trip back through the Liberty Tunnel late at night is quick but the trip in at seven on a Saturday may not be. Four to five hours covers most nights like this.",
+    },
+    {
+      question: "Which vehicle suits a Mt. Lebanon group?",
+      answer:
+        "Count everyone who will ride and pick the vehicle rated for that number, because Pitt Party Bus seat counts are firm. A dinner group of ten to fourteen fits a 12 or 14 passenger Ford mini party bus or the Denali SUV Limo, each with a three-hour minimum. Birthday groups, bachelorette parties and prom groups from fourteen up to thirty fit the party buses, which run from 22 to 30 passengers with a four-hour minimum. A couple heading to a Pittsburgh dinner or the airport can take the Lincoln Town Car. If the headcount is close to a vehicle's limit, size up rather than down, so a late addition does not leave someone without a seat. Every vehicle is listed with photos on our fleet page.",
+    },
+  ],
 };
 
 export const HOME_FAQS: Faq[] = [

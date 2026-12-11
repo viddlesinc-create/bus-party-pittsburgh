@@ -13,6 +13,8 @@ const Events = lazy(() => import("./pages/Events"));
 const LimoBusRental = lazy(() => import("./pages/LimoBusRental"));
 const Locations = lazy(() => import("./pages/Locations"));
 const NorthHills = lazy(() => import("./pages/locations/NorthHills"));
+const Wexford = lazy(() => import("./pages/locations/Wexford"));
+const MtLebanon = lazy(() => import("./pages/locations/MtLebanon"));
 const SouthHills = lazy(() => import("./pages/locations/SouthHills"));
 const Downtown = lazy(() => import("./pages/locations/Downtown"));
 const SouthSide = lazy(() => import("./pages/locations/SouthSide"));
@@ -72,6 +74,8 @@ export const routes: RouteConfig[] = [
   { path: "/limo-bus-rental", component: LimoBusRental, isLazy: true },
   { path: "/locations", component: Locations, loader: locationsLoader, isLazy: true },
   { path: "/locations/north-hills", component: NorthHills, isLazy: true },
+  { path: "/locations/wexford", component: Wexford, isLazy: true },
+  { path: "/locations/mt-lebanon", component: MtLebanon, isLazy: true },
   { path: "/locations/south-hills", component: SouthHills, isLazy: true },
   { path: "/locations/downtown", component: Downtown, isLazy: true },
   { path: "/locations/south-side", component: SouthSide, isLazy: true },

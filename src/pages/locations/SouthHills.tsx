@@ -68,6 +68,7 @@ const SouthHills = () => {
         text: "Our wedding shuttle from the church in Mt. Lebanon to our reception in Peters Township was flawless. The driver was professional and our guests loved the party bus experience!"
       }}
       nearbyAreas={[
+        { name: "Mt. Lebanon", slug: "mt-lebanon" },
         { name: "Downtown Pittsburgh", slug: "downtown" },
         { name: "North Hills", slug: "north-hills" },
         { name: "Oakland", slug: "oakland" },
