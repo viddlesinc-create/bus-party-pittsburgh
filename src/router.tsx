@@ -10,6 +10,8 @@ import About from "./pages/About";
 
 // Lazy-loaded pages (code splitting for better performance)
 const Events = lazy(() => import("./pages/Events"));
+const WeddingPartyBus = lazy(() => import("./pages/WeddingPartyBus"));
+const PromPartyBus = lazy(() => import("./pages/PromPartyBus"));
 const LimoBusRental = lazy(() => import("./pages/LimoBusRental"));
 const Locations = lazy(() => import("./pages/Locations"));
 const NorthHills = lazy(() => import("./pages/locations/NorthHills"));
@@ -69,6 +71,8 @@ export const routes: RouteConfig[] = [
   { path: "/contact", component: Contact, loader: contactLoader, isLazy: false },
   { path: "/about", component: About, isLazy: false },
   { path: "/events", component: Events, loader: eventsLoader, isLazy: true },
+  { path: "/wedding-party-bus", component: WeddingPartyBus, isLazy: true },
+  { path: "/prom-party-bus", component: PromPartyBus, isLazy: true },
   { path: "/limo-bus-rental", component: LimoBusRental, isLazy: true },
   { path: "/locations", component: Locations, loader: locationsLoader, isLazy: true },
   { path: "/locations/north-hills", component: NorthHills, isLazy: true },

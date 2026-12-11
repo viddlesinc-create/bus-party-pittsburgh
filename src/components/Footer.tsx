@@ -114,12 +114,12 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/events" className="text-primary-foreground/80 hover:text-accent transition-colors">
+                <Link to="/wedding-party-bus" className="text-primary-foreground/80 hover:text-accent transition-colors">
                   Wedding Transportation
                 </Link>
               </li>
               <li>
-                <Link to="/events" className="text-primary-foreground/80 hover:text-accent transition-colors">
+                <Link to="/prom-party-bus" className="text-primary-foreground/80 hover:text-accent transition-colors">
                   Prom & Graduation
                 </Link>
               </li>

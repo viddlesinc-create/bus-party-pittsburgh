@@ -44,7 +44,8 @@ const Events = () => {
         "Champagne setup",
         "Professional coordination"
       ],
-      popular: true
+      popular: true,
+      page: { href: "/wedding-party-bus", label: "Wedding party bus details" }
     },
     {
       icon: GraduationCap,
@@ -56,7 +57,8 @@ const Events = () => {
         "Photo opportunities", 
         "Parent peace of mind",
         "Special prom packages"
-      ]
+      ],
+      page: { href: "/prom-party-bus", label: "Prom party bus details" }
     },
     {
       icon: Users,
@@ -225,6 +227,12 @@ const Events = () => {
                     </ul>
                   </div>
                   
+                  {"page" in event && event.page && (
+                    <Link to={event.page.href} className="block text-sm font-semibold text-primary underline">
+                      {event.page.label}
+                    </Link>
+                  )}
+
                   <div className="pt-4 space-y-2">
                     <Button variant="hero" className="w-full" asChild>
                       <Link to="/contact">
