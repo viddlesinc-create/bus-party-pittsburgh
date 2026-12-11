@@ -127,27 +127,27 @@
 
 [[redirects]]
   from = "/weddings"
-  to = "/events"
+  to = "/wedding-party-bus"
   status = 301
 
 [[redirects]]
   from = "/wedding-bus-rental-pittsburgh"
-  to = "/events"
+  to = "/wedding-party-bus"
   status = 301
 
 [[redirects]]
   from = "/services/wedding-bus-rental-pittsburgh"
-  to = "/events"
+  to = "/wedding-party-bus"
   status = 301
 
 [[redirects]]
   from = "/proms-and-dances"
-  to = "/events"
+  to = "/prom-party-bus"
   status = 301
 
 [[redirects]]
   from = "/services/proms-and-dances"
-  to = "/events"
+  to = "/prom-party-bus"
   status = 301
 
 [[redirects]]

@@ -440,3 +440,61 @@ export const LIMO_BUS_FAQS: Faq[] = [
       "Call Pitt Party Bus at (412) 385-3877 with your date, start and end times, pickup address, every stop in order and your headcount, and we will quote that exact trip. We do not publish prices on the site, because the rate for a limo bus in Pittsburgh moves with the vehicle size, the date and the number of hours, and a Saturday in prom or wedding season is not priced like a Tuesday in February. A starting-from figure would only be accurate for the cheapest possible night. When you compare quotes from other operators, ask the same three questions of each: whether the rate includes fuel, tolls and the chauffeur's gratuity, how many stops are included, and whether you can see the actual vehicle you are being assigned rather than a stock photo. Those answers tell you more than the headline number does.",
   },
 ];
+
+/** /wedding-party-bus. Facts here repeat what /events and /fleet already state. */
+export const WEDDING_FAQS: Faq[] = [
+  {
+    question: "Which vehicle should the wedding party ride in?",
+    answer:
+      "Match the vehicle to the headcount on board, not to the size of the guest list. Most Pittsburgh wedding parties ride in a 22 to 26 passenger party bus, which seats the couple, attendants and a photographer with room left for dresses and bouquets. A smaller party of ten to fourteen fits the Denali SUV Limo or a 14 passenger Ford mini bus, and the couple often takes the Lincoln Town Car for the getaway at the end of the night. Seat counts are firm: Pitt Party Bus will not put more people on a vehicle than it is rated for, so count everyone who rides, including parents or a planner. Tell us the number when you call and we will name the vehicle that fits it, and say plainly if a second one would make the day easier.",
+  },
+  {
+    question: "How do guest shuttles between the hotel and the venue work?",
+    answer:
+      "A guest shuttle runs in loops rather than carrying everyone at once. Pitt Party Bus uses the 23 passenger luxury shuttle or the 14 passenger shuttle for this, picking up at the hotel block, dropping at the ceremony or reception, and going back for the next group. That works well in Pittsburgh when the hotel and venue are close, as they often are Downtown, in Oakland or in the Strip District. When the venue is thirty minutes or more from the hotel, each loop takes most of an hour, and a second vehicle usually serves guests better than a long wait in the lobby. Send us the guest count, both addresses and the times guests need to arrive and leave, and we will tell you how many loops and vehicles the schedule actually takes.",
+  },
+  {
+    question: "Can the bus stop for photos on the way to the reception?",
+    answer:
+      "Yes, and it is one of the main reasons couples book by the hour instead of by the trip. A Pitt Party Bus chauffeur can hold at a photo stop while the photographer works, then carry on to the reception with everyone on board. Popular public spots in Pittsburgh include Grandview Avenue on Mount Washington for the skyline, Point State Park where the three rivers meet, and Schenley Park near Phipps Conservatory. Each stop adds driving time plus however long the photos take, and photos nearly always run longer than planned, so build in a buffer of at least half an hour. Check whether a location needs a photography permit before the day; that is between you and the site, and we will plan the route around whatever you confirm.",
+  },
+  {
+    question: "How far ahead should we book wedding transportation in Pittsburgh?",
+    answer:
+      "Three to six months ahead is the safe window for a Pittsburgh wedding, and earlier still for a Saturday between May and October. That is when wedding season, graduations and summer events all compete for the same vehicles, and Pitt Party Bus books its larger party buses well ahead on those dates. Booking early also gives you time to confirm the timeline with your venue and photographer before you lock in hours. Once the vehicle is held, adjusting pickup times or adding a stop is simple; finding a bus a few weeks before the date often is not. If your date is outside peak season or midweek, a shorter lead time can still work, so call with the date and the headcount and we will tell you what is open.",
+  },
+  {
+    question: "Can wedding guests have drinks on board?",
+    answer:
+      "On a wedding booking where every passenger is twenty-one or over, yes. Pitt Party Bus supplies ice, cups and cooler space, and you bring the drinks; we do not sell alcohol on any Pittsburgh rental. The chauffeur checks IDs before the vehicle moves and may refuse service to anyone visibly intoxicated. If anyone under twenty-one is riding, such as a flower girl, ring bearer or younger cousins, the whole vehicle runs dry, because a chauffeur cannot police individual seats while driving. Many couples solve this by putting younger family members on the guest shuttle or in a separate vehicle. Tell us who is riding in each vehicle when you book, and we will confirm the policy that applies to each one before the day.",
+  },
+];
+
+/** /prom-party-bus. Facts here repeat what /events and /fleet already state. */
+export const PROM_FAQS: Faq[] = [
+  {
+    question: "Can parents get the no-alcohol rule in writing?",
+    answer:
+      "Yes, and Pittsburgh parents ask for it regularly. Every prom and graduation booking with Pitt Party Bus runs as a dry vehicle: no alcohol on board, regardless of any individual passenger's age. The chauffeur has the authority to end the trip and return the group to the pickup point if alcohol appears, and that rule is stated before anyone pays a deposit. Ask for it in writing when you book and we will send it, so every family in the group sees the same terms. It helps to name one parent as the contact for the night, with a phone number the chauffeur can reach. That way pickup changes, late arrivals and the ride home all go through one adult instead of a group chat of students.",
+  },
+  {
+    question: "Which bus fits our prom group?",
+    answer:
+      "Count every student who will ride, then pick the vehicle rated for that number. Pitt Party Bus has 12 and 14 passenger Ford mini party buses for small groups, a Denali SUV Limo that seats ten to fourteen, and party buses that seat from 22 up to 30 for bigger Pittsburgh prom groups. Seat counts are firm, so a group of sixteen needs a 22 passenger bus rather than squeezing into a 14. Groups often change size in the weeks before prom, so book for the number you expect and tell us early if it grows. Moving up a size is far easier six weeks out than the week of the dance, when the larger buses are already committed to other schools on the same night.",
+  },
+  {
+    question: "Can the bus pick up at several houses before the dance?",
+    answer:
+      "Yes. Many Pittsburgh prom groups start with photos at one house and then ride together, but Pitt Party Bus can also collect students from several addresses on the way. Each pickup adds driving time and the wait at the door, and that time counts toward the booking, so a route with five houses across two townships needs more hours than one meeting point. The simplest plan is to gather the group at a single home for photos and board there. If you do need several stops, send the addresses in order when you book and we will tell you how long the route takes. Build in extra time either way, because prom night traffic near the venues and photo spots is heavier than a normal Saturday.",
+  },
+  {
+    question: "How many hours should we book for prom night?",
+    answer:
+      "Four to five hours covers most Pittsburgh proms. That allows for the pickup and photos, the ride to the dance, the chauffeur waiting during the event, and the ride home or to an after-prom location. Pitt Party Bus party buses have a four-hour minimum and the Ford mini buses and Denali SUV Limo have a three-hour minimum, so very short trips still book at the minimum. If your group plans a stop for dinner or photos at Point State Park or Grandview Avenue before the dance, add time for it. Running over can usually be extended at the same hourly rate if the vehicle is free, but prom nights are busy, so it is safer to book the extra hour when you reserve.",
+  },
+  {
+    question: "When should we book a party bus for prom?",
+    answer:
+      "Six to eight weeks before the dance, and sooner if you can. Pittsburgh prom season runs April through June, and schools across the region cluster their proms on a handful of Saturdays, so Pitt Party Bus sells out those specific nights while the surrounding weekends stay open. Proms from North Allegheny and Pine-Richland in the north to Mt. Lebanon and Upper St. Clair in the south all fall inside that window. The practical step is to call as soon as your school announces its prom date, even if the group is not final. A deposit holds the vehicle, and it is much easier to change the headcount or pickup time on a confirmed booking than to find a bus three weeks out.",
+  },
+];
