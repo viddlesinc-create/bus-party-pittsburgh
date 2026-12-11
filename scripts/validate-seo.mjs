@@ -211,7 +211,7 @@ for (const abs of files) {
   }
 
   // "Last updated" on the page types where freshness is a ranking input.
-  const needsFreshness = /^\/(fleet|pricing|events|about|faqs|locations|contact|testimonials)\.html$/.test(file)
+  const needsFreshness = /^\/(fleet|pricing|events|about|faqs|locations|contact|testimonials|limo-bus-rental)\.html$/.test(file)
     || file.startsWith('/locations/');
   if (needsFreshness && !/Last updated:/.test(visible)) {
     fail(file, 'missing a visible "Last updated:" line');

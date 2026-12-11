@@ -407,3 +407,36 @@ export const FAQ_PAGE_FAQS: Faq[] = [
       "Yes — up to three stops are included in a standard Pitt Party Bus booking, and additional stops are priced in your quote, so a longer Pittsburgh route is a known cost rather than a negotiation on the night. Bar crawls, brewery tours and wedding days with several locations are routine work for us. The practical limit is time rather than the fee: each stop consumes fifteen to twenty minutes of a booking once people get off and back on, so a five-stop evening needs more hours than groups typically estimate. Give us the full list of addresses when you book and we will sequence them to minimise driving, which often saves more time than it costs. Changes to the route mid-trip are fine if the schedule allows.",
   },
 ];
+
+/**
+ * /limo-bus-rental. Capacities and rental minimums repeat what /fleet states;
+ * the alcohol and stop policies repeat what EVENTS_FAQS and FAQ_PAGE_FAQS state.
+ * Nothing here adds a figure, rating or claim the rest of the site does not make.
+ */
+export const LIMO_BUS_FAQS: Faq[] = [
+  {
+    question: "What is the difference between a limo bus and a party bus?",
+    answer:
+      "In Pittsburgh the two names usually describe the same kind of vehicle, and Pitt Party Bus uses them interchangeably. Both are buses fitted out like a limousine inside, with seating around the walls, lighting, a sound system and a bar area, driven by a chauffeur. Operators tend to say limo bus when the booking is formal, such as a wedding or a corporate dinner, and party bus when it is a birthday or a bachelor night, but the vehicle is the same. The real difference worth caring about is between a limo bus and a stretch limo or SUV limo. A bus has more headroom, more seats and room to stand, while a limousine is lower, more formal and holds fewer people. For ten or more passengers the bus is usually the better fit. For a couple or a small wedding party, a car is often enough.",
+  },
+  {
+    question: "Which vehicle should a group of ten to fourteen book?",
+    answer:
+      "Three Pitt Party Bus vehicles fit a group of ten to fourteen in Pittsburgh, and the right one depends on the occasion more than the headcount. The Denali SUV limo seats ten to fourteen and suits a formal arrival, such as a wedding party or a prom group that wants photos with the vehicle. The 12 and 14 passenger Ford mini party buses give the same group more headroom and a bus layout, which suits a birthday, a bar night or a long day with several stops. The 14 passenger shuttle is the practical choice when the job is simply moving people between a hotel and a venue. If your number sits right at fourteen, or the group will be wearing winter coats, size up to the 22 passenger party bus rather than packing everyone into the smallest vehicle that technically fits. Tell us the occasion when you call and we will say which we would book ourselves.",
+  },
+  {
+    question: "How many hours do I need to book a limo bus in Pittsburgh?",
+    answer:
+      "The rental minimum depends on the size of the vehicle. At Pitt Party Bus, vehicles for ten to fifteen passengers carry a three hour minimum, and party buses for twenty to thirty passengers carry a four hour minimum. Those are floors rather than recommendations. A Pittsburgh wedding that runs from the hotel to the ceremony, then to photos and on to the reception, usually needs more than the minimum, and so does a bar night with four or five stops, because every stop takes time once people get off and back on. The simplest way to plan is to write out the evening with a time for each stop, add a buffer for things running late, and book to that. An hour added when you book is a known cost. An hour added on the night depends on the vehicle being free for its next booking, which on a busy Saturday it often is not.",
+  },
+  {
+    question: "Can we bring alcohol on a limo bus?",
+    answer:
+      "Yes, on an adult booking where everyone on board is twenty-one or over. Pitt Party Bus supplies ice, cups and cooler space, and passengers bring their own drinks, because we do not sell alcohol on any booking. The chauffeur checks IDs before the vehicle moves and can decline service to anyone visibly intoxicated. Open containers stay on the bus, so nobody carries a drink off at a stop in Pittsburgh. Student and mixed-age bookings are different: proms, graduations and any group with someone under twenty-one run as completely dry vehicles regardless of individual ages, and the chauffeur can end the trip and return the group to the pickup point if alcohol appears. Parents booking prom transportation often ask for that policy in writing before paying a deposit, and we provide it. If you are unsure which policy applies to your group, ask when you call.",
+  },
+  {
+    question: "How do I get a limo bus quote?",
+    answer:
+      "Call Pitt Party Bus at (412) 385-3877 with your date, start and end times, pickup address, every stop in order and your headcount, and we will quote that exact trip. We do not publish prices on the site, because the rate for a limo bus in Pittsburgh moves with the vehicle size, the date and the number of hours, and a Saturday in prom or wedding season is not priced like a Tuesday in February. A starting-from figure would only be accurate for the cheapest possible night. When you compare quotes from other operators, ask the same three questions of each: whether the rate includes fuel, tolls and the chauffeur's gratuity, how many stops are included, and whether you can see the actual vehicle you are being assigned rather than a stock photo. Those answers tell you more than the headline number does.",
+  },
+];

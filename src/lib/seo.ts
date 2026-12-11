@@ -31,6 +31,11 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     description:
       "See every party bus, limo and shuttle in our Pittsburgh fleet, with photos, passenger capacities and amenities. Book the right vehicle for your group today.",
   },
+  "/limo-bus-rental": {
+    title: "Limo Bus Rental Pittsburgh | Limo Buses for 2-30 Guests",
+    description:
+      "Limo bus and limousine rental in Pittsburgh for groups of 2 to 30: party buses, mini buses, a Denali SUV limo and a Town Car. Call (412) 385-3877 to book.",
+  },
   "/events": {
     title: "Event Transportation Pittsburgh | Weddings & Proms",
     description:

@@ -39,10 +39,14 @@ const TabsContent = React.forwardRef<
   React.ElementRef<typeof TabsPrimitive.Content>,
   React.ComponentPropsWithoutRef<typeof TabsPrimitive.Content>
 >(({ className, ...props }, ref) => (
+  // forceMount keeps every tab panel in the prerendered HTML. Without it Radix
+  // renders only the active panel, so the limousine, mini bus and shuttle cards
+  // on /fleet never reached crawlers. Inactive panels are hidden with CSS instead.
   <TabsPrimitive.Content
     ref={ref}
+    forceMount
     className={cn(
-      "mt-2 ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+      "mt-2 data-[state=inactive]:hidden ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
       className
     )}
     {...props}

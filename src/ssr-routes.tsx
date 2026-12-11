@@ -7,6 +7,7 @@ import { ComponentType } from "react";
 
 import Index from "./pages/Index";
 import Fleet from "./pages/Fleet";
+import LimoBusRental from "./pages/LimoBusRental";
 import Contact from "./pages/Contact";
 import About from "./pages/About";
 import Events from "./pages/Events";
@@ -38,6 +39,7 @@ import PartyBusesNearMe from "./pages/blog/PartyBusesNearMe";
 export const eagerComponents: Record<string, ComponentType> = {
   "/": Index,
   "/fleet": Fleet,
+  "/limo-bus-rental": LimoBusRental,
   "/contact": Contact,
   "/about": About,
   "/events": Events,

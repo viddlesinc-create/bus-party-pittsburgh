@@ -418,6 +418,9 @@ const Fleet = () => {
               <div className="text-center mb-8">
                 <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-2">LIMOUSINES</h2>
                 <p className="text-xl text-muted-foreground">Classic luxury transportation</p>
+                <p className="text-muted-foreground mt-2">
+                  Need room for a bigger group? See <Link to="/limo-bus-rental" className="text-accent hover:underline">limo bus rental</Link>.
+                </p>
               </div>
               {fleetCategories.limousines.map((vehicle) => (
                 <VehicleCard key={vehicle.id} vehicle={vehicle} />

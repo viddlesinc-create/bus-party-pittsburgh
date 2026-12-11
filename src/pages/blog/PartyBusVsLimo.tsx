@@ -25,6 +25,8 @@ const PartyBusVsLimo = () => {
         complete <Link to="/fleet" className="text-primary hover:underline">party bus fleet</Link> including{" "}
         <Link to="/fleet" className="text-primary hover:underline">small party bus</Link> options. Check our{" "}
         <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> for current rates.
+        If you want the bus and the limo feel in one vehicle, see our{" "}
+        <Link to="/limo-bus-rental" className="text-primary hover:underline">limo bus rental in Pittsburgh</Link> page.
       </p>
 
       <h2>Party Bus: The Mobile Celebration</h2>

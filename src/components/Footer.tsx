@@ -109,6 +109,11 @@ const Footer = () => {
             <h3 className="text-lg font-semibold mb-4">Popular Services</h3>
             <ul className="space-y-2">
               <li>
+                <Link to="/limo-bus-rental" className="text-primary-foreground/80 hover:text-accent transition-colors">
+                  Limo Bus Rental
+                </Link>
+              </li>
+              <li>
                 <Link to="/events" className="text-primary-foreground/80 hover:text-accent transition-colors">
                   Wedding Transportation
                 </Link>
