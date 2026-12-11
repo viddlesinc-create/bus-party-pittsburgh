@@ -36,8 +36,8 @@ const CorporateEventTransportation = () => {
 
       <h3>Increased Productivity</h3>
       <p>
-        Transform travel time into productive work sessions or team bonding opportunities. Wi-Fi equipped 
-        vehicles allow continued connectivity during transit.
+        Transform travel time into productive work sessions or team bonding opportunities. Everyone rides 
+        together, so a meeting can start before you arrive.
       </p>
 
       <h3>Stress Reduction</h3>
@@ -234,7 +234,7 @@ const CorporateEventTransportation = () => {
         <li>Include agenda or event information packets</li>
         <li>Create curated music playlists</li>
         <li>Offer light refreshments</li>
-        <li>Set up vehicle Wi-Fi for productivity</li>
+        <li>Ask passengers to bring charged devices for work on the way</li>
       </ul>
 
       <h3>Communication Excellence</h3>

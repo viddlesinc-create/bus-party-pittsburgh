@@ -53,7 +53,7 @@ const FAQs = () => {
       faqs: [
         {
           question: "How much does a party bus rental cost in Pittsburgh?",
-          answer: "Pricing varies by vehicle size, date, and duration. Mini buses (8-12 passengers) have the lowest hourly rate and our largest party buses (26-30 passengers) the highest. All rentals have a 3-4 hour minimum. Contact us for an exact quote for your event."
+          answer: "Pricing varies by vehicle size, date, and duration. The 12 and 14 passenger mini party buses have the lowest hourly rate and our largest party buses (28 and 30 passengers) the highest. All rentals have a 3-4 hour minimum. Contact us for an exact quote for your event."
         },
         {
           question: "What's included in the rental price?",
@@ -79,7 +79,7 @@ const FAQs = () => {
         },
         {
           question: "What amenities are included in your party buses?",
-          answer: "Standard amenities include: premium leather seating, LED lighting systems, high-quality sound systems with Bluetooth, climate control, tinted windows, bar areas with ice and cups, and charging stations. Larger buses also feature dance floors and premium entertainment systems."
+          answer: "Standard amenities on our party buses include LED lighting, high-quality sound systems with Bluetooth, climate control and tinted windows. The mini party buses and the Denali SUV limo add leather seating. We supply ice, cups and cooler space for passengers who bring their own drinks."
         },
         {
           question: "Can I see the vehicle before booking?",

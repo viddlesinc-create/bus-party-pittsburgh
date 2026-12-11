@@ -44,15 +44,14 @@ const PartyBusVsLimo = () => {
 
       <h3>Amenities and Features</h3>
       <p>
-        Modern party buses come equipped with entertainment features:
+        Our party buses come equipped for the ride to be part of the night:
       </p>
       <ul>
-        <li>Professional sound systems and DJ equipment</li>
-        <li>LED dance floor lighting</li>
-        <li>Multiple flat-screen TVs</li>
-        <li>Bar areas with coolers</li>
-        <li>Restroom facilities on larger models</li>
-        <li>Premium audio connectivity</li>
+        <li>Premium sound systems, most with Bluetooth</li>
+        <li>LED lighting throughout the cabin</li>
+        <li>Climate control</li>
+        <li>Tinted windows for privacy</li>
+        <li>Ice, cups and cooler space for passengers 21 and over who bring their own drinks</li>
       </ul>
 
       <h3>Best For:</h3>
@@ -80,15 +79,14 @@ const PartyBusVsLimo = () => {
 
       <h3>Amenities and Features</h3>
       <p>
-        Limousines focus on refined luxury:
+        Our Denali SUV limo and Lincoln Town Car focus on refined luxury:
       </p>
       <ul>
         <li>Premium leather seating</li>
-        <li>Sophisticated lighting</li>
-        <li>High-end sound systems</li>
-        <li>Champagne service and glassware</li>
-        <li>Privacy dividers</li>
-        <li>Climate-controlled luxury</li>
+        <li>LED accent lighting in the Denali</li>
+        <li>Sound system with Bluetooth in the Denali</li>
+        <li>Tinted windows and a quiet ride in the Town Car</li>
+        <li>Climate control</li>
       </ul>
 
       <h3>Best For:</h3>
@@ -126,8 +124,8 @@ const PartyBusVsLimo = () => {
 
       <h3>Entertainment Value</h3>
       <p>
-        <strong>Party Bus Wins:</strong> With dance floors, extensive sound systems, and entertainment 
-        features, party buses turn transportation into part of the event itself.
+        <strong>Party Bus Wins:</strong> With room to move, premium sound systems and LED lighting, 
+        party buses turn transportation into part of the event itself.
       </p>
       <p>
         <strong>Limo Wins:</strong> When conversation and intimate gathering matter more than dancing 
@@ -158,7 +156,6 @@ const PartyBusVsLimo = () => {
         <li>You want to dance and move around</li>
         <li>Energy and fun are top priorities</li>
         <li>You're visiting multiple venues</li>
-        <li>Restroom facilities are important</li>
         <li>You want the journey to be part of the party</li>
       </ul>
 

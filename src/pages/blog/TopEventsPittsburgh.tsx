@@ -82,7 +82,7 @@ const TopEventsPittsburgh = () => {
         <li>Professional appearance for business events</li>
         <li>Team bonding during travel</li>
         <li>Reliable, punctual service</li>
-        <li>Productive travel time with Wi-Fi</li>
+        <li>Productive travel time together</li>
       </ul>
 
       <h3>6. Concert and Music Festival Transportation</h3>

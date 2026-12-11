@@ -31,9 +31,9 @@ const PartyBusPricingGuide = () => {
         vehicle size, the date and how many hours you need. Here's how our vehicle sizes break down:
       </p>
       <ul>
-        <li><strong>Small Party Buses (8-15 passengers):</strong> lowest hourly rate, 3-hour minimum</li>
-        <li><strong>Medium Party Buses (16-25 passengers):</strong> mid-range hourly rate, 4-hour minimum</li>
-        <li><strong>Large Party Buses (26-30 passengers):</strong> highest hourly rate, 4-hour minimum</li>
+        <li><strong>Mini Party Buses (12 or 14 passengers):</strong> lowest hourly rate, 3-hour minimum</li>
+        <li><strong>Party Buses (22 to 26 passengers):</strong> mid-range hourly rate, 4-hour minimum</li>
+        <li><strong>Large Party Buses (28 or 30 passengers):</strong> highest hourly rate, 4-hour minimum</li>
       </ul>
 
       <h2>Key Factors That Affect Party Bus Pricing</h2>
@@ -69,14 +69,15 @@ const PartyBusPricingGuide = () => {
 
       <h3>5. Amenities and Features</h3>
       <p>
-        Premium features add to the cost but enhance the experience:
+        Across the industry, premium features add to the cost. When you compare quotes, check which
+        of these each vehicle actually has. On our fleet, every party bus has premium sound and LED
+        lighting, and the mini buses and Denali SUV limo have leather seating:
       </p>
       <ul>
-        <li>State-of-the-art sound systems</li>
-        <li>LED lighting and dance floors</li>
-        <li>Bar areas and coolers</li>
-        <li>Flat-screen TVs and entertainment systems</li>
-        <li>Leather seating and luxury interiors</li>
+        <li>Sound systems and Bluetooth connectivity</li>
+        <li>LED lighting</li>
+        <li>Climate control and tinted windows</li>
+        <li>Leather seating</li>
       </ul>
 
       <h2>Additional Costs to Consider</h2>

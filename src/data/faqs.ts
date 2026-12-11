@@ -386,7 +386,7 @@ export const HOME_FAQS: Faq[] = [
   {
     question: "How much does a party bus cost in Pittsburgh?",
     answer:
-      "It depends on three things, and Pitt Party Bus quotes each booking individually rather than publishing a rate card. The first is vehicle size: a mini party bus for eight to twelve passengers costs less per hour than the largest buses, which carry up to thirty. The second is hours: smaller vehicles carry a three-hour minimum and larger buses a four-hour minimum, and most Pittsburgh evenings run four to six hours. The third is the date, because peak Saturdays, prom season and wedding season book up first. Fuel, tolls, insurance and the chauffeur are included in the rate, and there is no per-mile charge inside our standard service area, so the quote you get is the amount you pay before gratuity. Gratuity of eighteen to twenty percent is customary and is not built in. Call with your date and headcount for an exact figure.",
+      "It depends on three things, and Pitt Party Bus quotes each booking individually rather than publishing a rate card. The first is vehicle size: a 12 or 14 passenger mini party bus costs less per hour than the largest buses, which carry up to thirty. The second is hours: smaller vehicles carry a three-hour minimum and larger buses a four-hour minimum, and most Pittsburgh evenings run four to six hours. The third is the date, because peak Saturdays, prom season and wedding season book up first. Fuel, tolls, insurance and the chauffeur are included in the rate, and there is no per-mile charge inside our standard service area, so the quote you get is the amount you pay before gratuity. Gratuity of eighteen to twenty percent is customary and is not built in. Call with your date and headcount for an exact figure.",
   },
   {
     question: "How far in advance should I book a party bus in Pittsburgh?",
@@ -406,7 +406,7 @@ export const HOME_FAQS: Faq[] = [
   {
     question: "What's included in a party bus rental?",
     answer:
-      "The hourly rate you are quoted covers the professional chauffeur, fuel, tolls and insurance, plus the vehicle's amenities: premium sound with Bluetooth, LED lighting, climate control, tinted windows, and a bar area with ice, cups and cooler space. Red carpet service and bottled water come as standard, and the larger Pitt Party Bus vehicles add dance floor space. Up to three stops are included in a standard Pittsburgh booking. What is not included: gratuity, which is customarily eighteen to twenty percent, and a short list of optional extras — decorations, stops beyond the first three, waiting time past fifteen minutes, and airport pickups are each priced in your quote if you need them. Those are listed in writing rather than discovered at the end of the night, and none of them apply unless you use them.",
+      "The hourly rate you are quoted covers the professional chauffeur, fuel, tolls and insurance, plus the vehicle's amenities: premium sound with Bluetooth, LED lighting, climate control and tinted windows, along with ice, cups and cooler space for passengers who bring their own drinks. Red carpet service and bottled water come as standard on every Pitt Party Bus vehicle. Up to three stops are included in a standard Pittsburgh booking. What is not included: gratuity, which is customarily eighteen to twenty percent, and a short list of optional extras — decorations, stops beyond the first three, waiting time past fifteen minutes, and airport pickups are each priced in your quote if you need them. Those are listed in writing rather than discovered at the end of the night, and none of them apply unless you use them.",
   },
 ];
 
@@ -434,7 +434,7 @@ export const FLEET_FAQS: Faq[] = [
   {
     question: "What is the largest party bus available in Pittsburgh?",
     answer:
-      "The largest vehicle in the Pitt Party Bus fleet is our thirty passenger party bus, which is the biggest we operate in Pittsburgh. It carries twenty-six to thirty passengers with premium leather seating, an LED light show system, a high-end sound system, a full bar with coolers and dedicated dance floor space. It carries a four-hour minimum. If your group is larger than thirty, the practical solution is two vehicles rather than one — commonly a thirty passenger bus paired with a twenty-three passenger luxury shuttle, which is often more practical than it sounds. Give us your total headcount and we will price both options so you can compare.",
+      "The largest vehicle in the Pitt Party Bus fleet is our thirty passenger party bus, which is the biggest we operate in Pittsburgh. It seats up to thirty passengers in an open layout, with a sound system that connects by Bluetooth, LED lighting throughout the cabin, climate control and tinted windows. It carries a four-hour minimum. If your group is larger than thirty, the practical solution is two vehicles rather than one — commonly a thirty passenger bus paired with a twenty-three passenger luxury shuttle, which is often more practical than it sounds. Give us your total headcount and we will price both options so you can compare.",
   },
 ];
 
@@ -457,7 +457,7 @@ export const NEAR_ME_FAQS: Faq[] = [
   {
     question: "What's the minimum rental time for a party bus near Pittsburgh?",
     answer:
-      "Three hours on our smaller vehicles and four hours on the larger buses. Pitt Party Bus applies a three-hour minimum to the mini party buses and party vans, and a four-hour minimum to the executive and largest party buses. Minimums exist because a vehicle and chauffeur committed to your evening cannot take another Pittsburgh booking in the gap, not as an upsell. In practice most groups book longer than the minimum anyway — four to six hours is the common range for a night out, a wedding or a brewery tour. If you genuinely only need a one-way transfer, say so when you call: a private car or shuttle is often a better fit than a party bus at minimum.",
+      "Three hours on our smaller vehicles and four hours on the larger buses. Pitt Party Bus applies a three-hour minimum to the 12 and 14 passenger mini party buses and the Denali SUV limo, and a four-hour minimum to the 22 to 30 passenger party buses. Minimums exist because a vehicle and chauffeur committed to your evening cannot take another Pittsburgh booking in the gap, not as an upsell. In practice most groups book longer than the minimum anyway — four to six hours is the common range for a night out, a wedding or a brewery tour. If you genuinely only need a one-way transfer, say so when you call: a private car or shuttle is often a better fit than a party bus at minimum.",
   },
 ];
 
@@ -465,7 +465,7 @@ export const PRICING_FAQS: Faq[] = [
   {
     question: "How much is a party bus for 5 hours?",
     answer:
-      "It depends on which vehicle you need, so Pitt Party Bus quotes five-hour bookings individually rather than quoting a flat figure. Five hours is one of the most common booking lengths in Pittsburgh: long enough for a wedding with photos, a prom with dinner beforehand, or a night out with three or four stops. The vehicle is what moves the total. A mini party bus for eight to twelve passengers sits at the lower end, a party van for thirteen to fifteen and an executive bus for twenty to twenty-five sit in the middle, and our largest buses, for up to thirty passengers, sit at the top. Every quote includes the professional chauffeur, fuel, tolls and insurance, and up to three stops. What is not included is gratuity, customarily eighteen to twenty percent, and optional extras such as decorations or additional stops. Call with your date and headcount for an exact five-hour quote.",
+      "It depends on which vehicle you need, so Pitt Party Bus quotes five-hour bookings individually rather than quoting a flat figure. Five hours is one of the most common booking lengths in Pittsburgh: long enough for a wedding with photos, a prom with dinner beforehand, or a night out with three or four stops. The vehicle is what moves the total. A 12 or 14 passenger mini party bus sits at the lower end, the Denali SUV limo and the 22 to 26 passenger party buses sit in the middle, and our largest buses, for twenty-eight and thirty passengers, sit at the top. Every quote includes the professional chauffeur, fuel, tolls and insurance, and up to three stops. What is not included is gratuity, customarily eighteen to twenty percent, and optional extras such as decorations or additional stops. Call with your date and headcount for an exact five-hour quote.",
   },
   {
     question: "How much does it cost to rent a party bus?",
@@ -475,7 +475,7 @@ export const PRICING_FAQS: Faq[] = [
   {
     question: "What is the average party bus cost per hour?",
     answer:
-      "Pitt Party Bus does not publish a single hourly figure, because the rate depends on which vehicle you book and when. In Pittsburgh the main driver is vehicle size: a mini party bus for a smaller group sits at the lower end, a mid-size bus carrying fourteen to twenty-five passengers with a premium sound system, LED lighting, a bar setup and a professional chauffeur sits in the middle, and our largest bus with a dance floor sits at the top. When you compare hourly quotes from any operator, check what is included: fuel, tolls, insurance and gratuity are the items most often left out of a headline number and added later. Our quoted rate includes the first three. Weekends and peak dates are in demand, so book early. Call with your date and group size for an exact hourly quote.",
+      "Pitt Party Bus does not publish a single hourly figure, because the rate depends on which vehicle you book and when. In Pittsburgh the main driver is vehicle size: a mini party bus for a smaller group sits at the lower end, a mid-size party bus for twenty-two to twenty-six passengers with a premium sound system, LED lighting and a professional chauffeur sits in the middle, and our largest thirty passenger bus sits at the top. When you compare hourly quotes from any operator, check what is included: fuel, tolls, insurance and gratuity are the items most often left out of a headline number and added later. Our quoted rate includes the first three. Weekends and peak dates are in demand, so book early. Call with your date and group size for an exact hourly quote.",
   },
   {
     question: "How much to tip a party bus driver?",
@@ -490,7 +490,7 @@ export const PRICING_FAQS: Faq[] = [
   {
     question: "What's the minimum rental time for a party bus?",
     answer:
-      "Three hours on the mini party buses and party vans, four hours on the executive and largest party buses. Pitt Party Bus applies the same minimums to every Pittsburgh booking. The minimum exists because a vehicle and chauffeur committed to your evening cannot take another booking around it, not as a way of inflating the total. In practice it rarely binds: most groups book four to six hours because that is what a wedding, a prom or a proper night out actually takes once you account for photos running long or a dinner reservation slipping. If you only need a one-way transfer, ask about a private car or shuttle instead.",
+      "Three hours on the mini party buses and the Denali SUV limo, four hours on the 22 to 30 passenger party buses. Pitt Party Bus applies the same minimums to every Pittsburgh booking. The minimum exists because a vehicle and chauffeur committed to your evening cannot take another booking around it, not as a way of inflating the total. In practice it rarely binds: most groups book four to six hours because that is what a wedding, a prom or a proper night out actually takes once you account for photos running long or a dinner reservation slipping. If you only need a one-way transfer, ask about a private car or shuttle instead.",
   },
 ];
 
@@ -518,12 +518,12 @@ export const FAQ_PAGE_FAQS: Faq[] = [
   {
     question: "How much does a party bus rental cost in Pittsburgh?",
     answer:
-      "Pitt Party Bus quotes every Pittsburgh rental individually, with a three-hour minimum on the smaller vehicles and four hours on the larger buses. There are four vehicle sizes: a mini party bus for eight to twelve passengers, a party van for thirteen to fifteen, an executive bus for twenty to twenty-five, and our largest buses for up to thirty. The smaller the vehicle, the lower the hourly rate, so the most useful thing you can do before calling is pin down your real headcount. Vehicle size and hours drive the price, not distance, because there is no per-mile charge inside our standard service area. Fuel, tolls, insurance and the chauffeur are included. Gratuity of eighteen to twenty percent is customary and is not included in the quoted rate. Call or send your date and stops for a written quote.",
+      "Pitt Party Bus quotes every Pittsburgh rental individually, with a three-hour minimum on the smaller vehicles and four hours on the larger buses. The main sizes are the 12 and 14 passenger Ford mini party buses, the Denali SUV limo for up to fourteen, party buses for twenty-two, twenty-four and twenty-six passengers, and our largest buses for twenty-eight and thirty. The smaller the vehicle, the lower the hourly rate, so the most useful thing you can do before calling is pin down your real headcount. Vehicle size and hours drive the price, not distance, because there is no per-mile charge inside our standard service area. Fuel, tolls, insurance and the chauffeur are included. Gratuity of eighteen to twenty percent is customary and is not included in the quoted rate. Call or send your date and stops for a written quote.",
   },
   {
     question: "What's included in the rental price?",
     answer:
-      "The quoted hourly rate covers the professional chauffeur, fuel, tolls and insurance, plus the vehicle's amenities: premium sound with Bluetooth, LED lighting, climate control, tinted windows and a bar area with ice, cups and cooler space. Red carpet service and bottled water are standard on every Pitt Party Bus rental in Pittsburgh, and up to three stops are included. Larger buses add dance floor space. Excluded are gratuity, customarily eighteen to twenty percent, and a short list of optional extras — decorations, additional stops beyond three, waiting time past fifteen minutes, and airport pickups. Those are quoted up front on request rather than appearing at the end of the night, and none of them apply unless you actually use them.",
+      "The quoted hourly rate covers the professional chauffeur, fuel, tolls and insurance, plus the vehicle's amenities: premium sound with Bluetooth, LED lighting, climate control and tinted windows, along with ice, cups and cooler space for passengers who bring their own drinks. Red carpet service and bottled water are standard on every Pitt Party Bus rental in Pittsburgh, and up to three stops are included. Excluded are gratuity, customarily eighteen to twenty percent, and a short list of optional extras — decorations, additional stops beyond three, waiting time past fifteen minutes, and airport pickups. Those are quoted up front on request rather than appearing at the end of the night, and none of them apply unless you actually use them.",
   },
   {
     question: "Are there any hidden fees I should know about?",
@@ -538,12 +538,12 @@ export const FAQ_PAGE_FAQS: Faq[] = [
   {
     question: "What types of vehicles do you have?",
     answer:
-      "Pitt Party Bus operates thirteen vehicles in Pittsburgh, seating two to thirty passengers. Party buses come at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers. Ford mini party buses seat twelve and fourteen. For formal arrivals we run a Denali SUV limo taking ten to fourteen and a Lincoln Town Car for two to six. Luxury shuttles at fourteen and twenty-three passengers handle guest transport and corporate loops, where repeated runs matter more than a dance floor. Ford Expedition and Lincoln Continental private cars cover executive and airport transfers. Every vehicle carries premium sound, LED lighting and climate control. The full list with photos and capacities is on our fleet page, and you are welcome to view any vehicle before booking.",
+      "Pitt Party Bus operates thirteen vehicles in Pittsburgh, seating two to thirty passengers. Party buses come at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers. Ford mini party buses seat twelve and fourteen. For formal arrivals we run a Denali SUV limo taking ten to fourteen and a Lincoln Town Car for two to six. Luxury shuttles at fourteen and twenty-three passengers handle guest transport and corporate loops, where repeated runs matter more than party lighting. Ford Expedition and Lincoln Continental private cars cover executive and airport transfers. Every vehicle carries premium sound, LED lighting and climate control. The full list with photos and capacities is on our fleet page, and you are welcome to view any vehicle before booking.",
   },
   {
     question: "What amenities are included in your party buses?",
     answer:
-      "Standard across the Pitt Party Bus fleet in Pittsburgh: premium leather seating, LED lighting systems, high-quality sound with Bluetooth, climate control, tinted windows, a bar area with ice and cups, and charging points. Our larger buses add dedicated dance floor space and upgraded entertainment systems. Red carpet service and complimentary bottled water come with every rental regardless of vehicle. What we supply for drinks is the infrastructure rather than the drinks themselves — ice, cups, napkins and cooler space — because we do not sell alcohol on any booking. Amenities vary slightly by vehicle, so if a particular feature matters to your event, name it when you call and we will tell you which vehicles have it rather than promising in general terms.",
+      "Standard across the Pitt Party Bus party buses in Pittsburgh: LED lighting, a high-quality sound system, most with Bluetooth, climate control and tinted windows. The mini party buses and the Denali SUV limo add leather seating, and the thirty passenger bus has the most open layout. Red carpet service and complimentary bottled water come with every rental regardless of vehicle. What we supply for drinks is the infrastructure rather than the drinks themselves — ice, cups, napkins and cooler space — because we do not sell alcohol on any booking. Amenities vary slightly by vehicle, so if a particular feature matters to your event, name it when you call and we will tell you which vehicles have it rather than promising in general terms.",
   },
   {
     question: "Can I see the vehicle before booking?",
@@ -606,7 +606,7 @@ export const LIMO_BUS_FAQS: Faq[] = [
   {
     question: "What is the difference between a limo bus and a party bus?",
     answer:
-      "In Pittsburgh the two names usually describe the same kind of vehicle, and Pitt Party Bus uses them interchangeably. Both are buses fitted out like a limousine inside, with seating around the walls, lighting, a sound system and a bar area, driven by a chauffeur. Operators tend to say limo bus when the booking is formal, such as a wedding or a corporate dinner, and party bus when it is a birthday or a bachelor night, but the vehicle is the same. The real difference worth caring about is between a limo bus and a stretch limo or SUV limo. A bus has more headroom, more seats and room to stand, while a limousine is lower, more formal and holds fewer people. For ten or more passengers the bus is usually the better fit. For a couple or a small wedding party, a car is often enough.",
+      "In Pittsburgh the two names usually describe the same kind of vehicle, and Pitt Party Bus uses them interchangeably. Both are buses fitted out like a limousine inside, with seating around the walls, lighting and a sound system, driven by a chauffeur. Operators tend to say limo bus when the booking is formal, such as a wedding or a corporate dinner, and party bus when it is a birthday or a bachelor night, but the vehicle is the same. The real difference worth caring about is between a limo bus and a stretch limo or SUV limo. A bus has more headroom, more seats and room to stand, while a limousine is lower, more formal and holds fewer people. For ten or more passengers the bus is usually the better fit. For a couple or a small wedding party, a car is often enough.",
   },
   {
     question: "Which vehicle should a group of ten to fourteen book?",
@@ -712,7 +712,7 @@ export const BACHELOR_FAQS: Faq[] = [
   {
     question: "Which party bus fits a bachelor or bachelorette group?",
     answer:
-      "Count everyone who will ride, then choose the vehicle rated for that number. Pitt Party Bus has 12 and 14 passenger Ford mini party buses and a Denali SUV Limo for ten to fourteen people, and party buses that seat 22, 24, 26, 28 and 30 for larger Pittsburgh groups. Seat counts are firm, so a group of sixteen books a 22 passenger bus. Most bachelor and bachelorette parties in the region pick a 22 to 30 passenger bus, because the larger buses add dance floor space and room to move between stops. If the group is close to a size limit, go one size up. People add a plus-one or a cousin in the last few weeks far more often than they drop out.",
+      "Count everyone who will ride, then choose the vehicle rated for that number. Pitt Party Bus has 12 and 14 passenger Ford mini party buses and a Denali SUV Limo for ten to fourteen people, and party buses that seat 22, 24, 26, 28 and 30 for larger Pittsburgh groups. Seat counts are firm, so a group of sixteen books a 22 passenger bus. Most bachelor and bachelorette parties in the region pick a 22 to 30 passenger bus, because the larger buses add room to move between stops. If the group is close to a size limit, go one size up. People add a plus-one or a cousin in the last few weeks far more often than they drop out.",
   },
 ];
 
@@ -740,7 +740,7 @@ export const BIRTHDAY_FAQS: Faq[] = [
   {
     question: "Which vehicle fits our birthday group?",
     answer:
-      "Count every guest who will ride, then pick the vehicle rated for that number. For small Pittsburgh birthday groups, Pitt Party Bus has 12 and 14 passenger Ford mini party buses and a Denali SUV Limo that seats ten to fourteen. Larger groups book party buses that seat 22, 24, 26, 28 and 30, which add dance floor space. Seat counts are firm, so a group of sixteen books a 22 passenger bus rather than squeezing into a 14. Two to four weeks ahead is usually enough to get the size you want, although prom and wedding weekends in spring and summer fill earlier. If your guest list is still growing, book for the number you expect and tell us early if it changes.",
+      "Count every guest who will ride, then pick the vehicle rated for that number. For small Pittsburgh birthday groups, Pitt Party Bus has 12 and 14 passenger Ford mini party buses and a Denali SUV Limo that seats ten to fourteen. Larger groups book party buses that seat 22, 24, 26, 28 and 30, which add room to move around. Seat counts are firm, so a group of sixteen books a 22 passenger bus rather than squeezing into a 14. Two to four weeks ahead is usually enough to get the size you want, although prom and wedding weekends in spring and summer fill earlier. If your guest list is still growing, book for the number you expect and tell us early if it changes.",
   },
 ];
 

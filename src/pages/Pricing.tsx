@@ -32,54 +32,54 @@ import {
 const Pricing = () => {
   const pricingTiers = [
     {
-      name: "Mini Party Bus (8-12)",
+      name: "Ford Mini Party Bus (12 or 14)",
       minimumHours: 3,
       popular: false,
       features: [
         "Professional chauffeur",
-        "Basic sound system", 
-        "LED accent lighting",
-        "Cooler space",
+        "Sound system",
+        "LED lighting",
+        "Leather seating",
         "Insurance included"
       ],
       bestFor: "Small groups, short trips"
     },
     {
-      name: "Party Van (13-15)",
+      name: "Denali SUV Limo (up to 14)",
       minimumHours: 3,
       popular: false,
       features: [
         "Professional chauffeur",
-        "Premium sound system",
-        "LED lighting",
-        "Bar setup available",
+        "Sound system with Bluetooth",
+        "LED accent lighting",
+        "Premium leather seating",
         "Climate control"
       ],
-      bestFor: "Medium groups, local events"
+      bestFor: "Formal arrivals, smaller groups"
     },
     {
-      name: "Executive Party Bus (20-25)",
+      name: "Party Bus (22, 24 or 26)",
       minimumHours: 4,
       popular: true,
       features: [
         "Professional chauffeur",
-        "Premium entertainment",
-        "Full bar setup",
-        "Dance floor space",
-        "VIP treatment"
+        "Premium sound system",
+        "LED lighting",
+        "Climate control",
+        "Tinted windows"
       ],
       bestFor: "Weddings, corporate events"
     },
     {
-      name: "Large Party Bus (26-30)",
+      name: "Large Party Bus (28 or 30)",
       minimumHours: 4,
       popular: false,
       features: [
         "Professional chauffeur",
-        "State-of-the-art sound",
-        "Full bar & ice",
-        "Largest Interior Space",
-        "Premium amenities"
+        "Sound system with Bluetooth",
+        "LED lighting",
+        "Largest interior space",
+        "Climate control"
       ],
       bestFor: "Large groups, special celebrations"
     }
@@ -210,11 +210,11 @@ const Pricing = () => {
                         <SelectValue placeholder="Select group size" />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="8-12">8-12 passengers</SelectItem>
-                        <SelectItem value="13-15">13-15 passengers</SelectItem>
-                        <SelectItem value="16-20">16-20 passengers</SelectItem>
-                        <SelectItem value="21-25">21-25 passengers</SelectItem>
-                        <SelectItem value="26-30">26-30 passengers</SelectItem>
+                        <SelectItem value="2-6">2-6 passengers</SelectItem>
+                        <SelectItem value="7-14">7-14 passengers</SelectItem>
+                        <SelectItem value="15-23">15-23 passengers</SelectItem>
+                        <SelectItem value="24-26">24-26 passengers</SelectItem>
+                        <SelectItem value="27-30">27-30 passengers</SelectItem>
                       </SelectContent>
                     </Select>
                   </div>

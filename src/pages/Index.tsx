@@ -20,8 +20,6 @@ import {
   Trophy,
   Car,
   Music,
-  Wifi,
-  GlassWater,
   Camera,
   CheckCircle,
   GraduationCap,
@@ -68,9 +66,7 @@ const Index = () => {
 
   const amenities = [
     { icon: Music, name: "Premium Sound System" },
-    { icon: Wifi, name: "Free WiFi" },
-    { icon: GlassWater, name: "Full Bar Setup" },
-    { icon: Camera, name: "LED Light Shows" },
+    { icon: Camera, name: "LED Lighting" },
     { icon: Star, name: "Luxury Seating" },
     { icon: CheckCircle, name: "Climate Control" }
   ];
@@ -208,7 +204,7 @@ const Index = () => {
                 <source type="image/webp" srcSet={interiorImageWebP} />
                 <img
                   src={interiorImageJpg}
-                  alt="Luxury party bus interior featuring LED lights, premium sound system, and leather seating"
+                  alt="Luxury party bus interior featuring LED lights, premium sound system, and lounge seating"
                   className="rounded-lg shadow-luxury w-full h-auto"
                   width="800"
                   height="600"
@@ -233,19 +229,19 @@ const Index = () => {
               <ul className="space-y-4 mb-8">
                 <li className="flex items-center space-x-3">
                   <CheckCircle className="h-5 w-5 text-accent" />
-                  <span>Premium leather seating for ultimate comfort</span>
+                  <span>Comfortable seating for the whole group</span>
                 </li>
                 <li className="flex items-center space-x-3">
                   <CheckCircle className="h-5 w-5 text-accent" />
-                  <span>State-of-the-art sound system with Bluetooth</span>
+                  <span>Premium sound system with Bluetooth</span>
                 </li>
                 <li className="flex items-center space-x-3">
                   <CheckCircle className="h-5 w-5 text-accent" />
-                  <span>LED lighting with customizable colors</span>
+                  <span>LED lighting throughout the cabin</span>
                 </li>
                 <li className="flex items-center space-x-3">
                   <CheckCircle className="h-5 w-5 text-accent" />
-                  <span>Full bar setup with ice and glassware</span>
+                  <span>Climate control and tinted windows</span>
                 </li>
               </ul>
               
@@ -496,8 +492,8 @@ const Index = () => {
           <div className="grid md:grid-cols-4 gap-6 mb-12">
             <Card className="border-border shadow-card-custom text-center">
               <CardHeader>
-                <CardTitle className="text-2xl text-accent">8-12 Guests</CardTitle>
-                <CardDescription>Mini Party Bus</CardDescription>
+                <CardTitle className="text-2xl text-accent">12-14 Guests</CardTitle>
+                <CardDescription>Ford Mini Party Bus</CardDescription>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">Perfect for small groups</p>
@@ -506,18 +502,18 @@ const Index = () => {
             
             <Card className="border-border shadow-card-custom text-center">
               <CardHeader>
-                <CardTitle className="text-2xl text-accent">13-15 Guests</CardTitle>
-                <CardDescription>Party Van</CardDescription>
+                <CardTitle className="text-2xl text-accent">Up to 14 Guests</CardTitle>
+                <CardDescription>Denali SUV Limo</CardDescription>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground">Great for medium events</p>
+                <p className="text-sm text-muted-foreground">Great for formal arrivals</p>
               </CardContent>
             </Card>
             
             <Card className="border-border shadow-card-custom text-center">
               <CardHeader>
-                <CardTitle className="text-2xl text-accent">20-25 Guests</CardTitle>
-                <CardDescription>Executive Bus</CardDescription>
+                <CardTitle className="text-2xl text-accent">22-26 Guests</CardTitle>
+                <CardDescription>Party Bus</CardDescription>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">Ideal for weddings</p>
@@ -526,8 +522,8 @@ const Index = () => {
             
             <Card className="border-border shadow-card-custom text-center">
               <CardHeader>
-                <CardTitle className="text-2xl text-accent">26-30 Guests</CardTitle>
-                <CardDescription>Large Bus</CardDescription>
+                <CardTitle className="text-2xl text-accent">28-30 Guests</CardTitle>
+                <CardDescription>Largest Party Buses</CardDescription>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">Ultimate party experience</p>

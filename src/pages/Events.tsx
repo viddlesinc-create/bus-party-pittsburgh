@@ -41,7 +41,7 @@ const Events = () => {
         "Bridal party transportation",
         "Guest shuttle service", 
         "Red carpet service",
-        "Champagne setup",
+        "Champagne toast (bring your own, 21+)",
         "Professional coordination"
       ],
       popular: true,
@@ -66,7 +66,7 @@ const Events = () => {
       description: "Party in style with our luxury buses designed for the ultimate pre-wedding celebration.",
       features: [
         "Party atmosphere",
-        "Bar setups available",
+        "Bring your own drinks (21+)",
         "Multiple stop coordination",
         "Late-night availability",
         "Group entertainment"

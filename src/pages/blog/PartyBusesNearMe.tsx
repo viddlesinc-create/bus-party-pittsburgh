@@ -110,7 +110,7 @@ const PartyBusesNearMe = () => {
         fleets in the region. Our <Link to="/fleet" className="text-primary hover:underline">party bus fleet</Link> includes:
       </p>
 
-      <h3>Small Party Buses (8-14 Passengers)</h3>
+      <h3>Mini Party Buses (12 and 14 Passengers)</h3>
       <p>
         Perfect for intimate celebrations, wine tours, or small group outings. Our{" "}
         <Link to="/fleet" className="text-primary hover:underline">small party bus</Link> options are ideal when 
@@ -123,7 +123,7 @@ const PartyBusesNearMe = () => {
         <li>Comfortable seating and climate control</li>
       </ul>
 
-      <h3>Medium Party Buses (20-26 Passengers)</h3>
+      <h3>Party Buses (22 to 26 Passengers)</h3>
       <p>
         The most popular choice for weddings, bachelor/bachelorette parties, and corporate events. 
         These buses offer the perfect balance of space and amenities.
@@ -132,18 +132,18 @@ const PartyBusesNearMe = () => {
         <li>22 Passenger Party Bus</li>
         <li>24 Passenger Party Bus</li>
         <li>26 Passenger Party Bus</li>
-        <li>Full bar setup and dance floor space</li>
+        <li>LED lighting and premium sound</li>
       </ul>
 
       <h3>Large Party Buses (28-30 Passengers)</h3>
       <p>
-        For big celebrations and large groups, our luxury coaches provide maximum space and the ultimate 
+        For big celebrations and large groups, our largest party buses provide maximum space and the ultimate 
         party atmosphere.
       </p>
       <ul>
         <li>28 Passenger Party Bus</li>
         <li>30 Passenger Party Bus</li>
-        <li>Premium entertainment systems</li>
+        <li>Sound systems with Bluetooth</li>
         <li>Spacious interiors for dancing and socializing</li>
       </ul>
 
@@ -155,10 +155,10 @@ const PartyBusesNearMe = () => {
 
       <h3>Pittsburgh Party Bus Options and Minimums</h3>
       <ul>
-        <li><strong>Mini Party Bus (8-12):</strong> 3-hour minimum</li>
-        <li><strong>Party Van (13-15):</strong> 3-hour minimum</li>
-        <li><strong>Executive Party Bus (20-25):</strong> 4-hour minimum</li>
-        <li><strong>Largest Party Buses (26-30):</strong> 4-hour minimum</li>
+        <li><strong>Ford Mini Party Bus (12 or 14):</strong> 3-hour minimum</li>
+        <li><strong>Denali SUV Limo (up to 14):</strong> 3-hour minimum</li>
+        <li><strong>Party Bus (22 to 26):</strong> 4-hour minimum</li>
+        <li><strong>Largest Party Buses (28 and 30):</strong> 4-hour minimum</li>
       </ul>
       <p>
         Rates are quoted per booking and depend on the vehicle, the date and the hours you need.

@@ -79,82 +79,79 @@ const Fleet = () => {
   // Get SSR data if available (for meta tags during SSR)
   const { data: ssrData } = useLoaderData<FleetData>();
   
+  // Capacities and features match the operator's own vehicle pages at
+  // redcarpet.limo (checked Dec 11 2026). Re-check there before adding a feature.
   const fleetCategories = {
     partyBuses: [
       {
         id: 1,
         name: "30 Passenger Party Bus",
-        capacity: "26-30 Passengers",
+        capacity: "Up to 30 Passengers",
         images: [partyBus30Ext, partyBus30Int],
         features: [
-          "Premium leather seating",
-          "LED light show system",
-          "High-end sound system",
-          "Full bar with coolers",
-          "Dance floor area",
-          "Climate control"
+          "Seating for up to 30 passengers",
+          "Sound system with Bluetooth connectivity",
+          "LED ambient lighting throughout the cabin",
+          "Climate-controlled interior",
+          "Tinted windows for privacy",
+          "Open layout"
         ],
-        description: "Our largest party bus, perfect for big celebrations and events. Features luxurious amenities and plenty of space to party."
+        description: "Our largest party bus, with an open layout for big celebrations and events."
       },
       {
         id: 2,
         name: "28 Passenger Party Bus",
-        capacity: "24-28 Passengers",
+        capacity: "Up to 28 Passengers",
         images: [partyBus28Ext, partyBus28Int],
         features: [
-          "Luxury leather seating",
-          "Color-changing LED lights",
-          "Premium audio system",
-          "Bar area with ice",
-          "Flat screen TVs",
-          "Bluetooth connectivity"
+          "Seating for up to 28 passengers",
+          "High-quality sound system with multiple audio options",
+          "Custom LED lighting",
+          "Smooth suspension",
+          "Professional chauffeur"
         ],
-        description: "Premium party bus ideal for weddings, proms, and corporate events. Top-of-the-line entertainment system."
+        description: "A large party bus that suits weddings, proms, and corporate events."
       },
       {
         id: 3,
         name: "26 Passenger Party Bus",
-        capacity: "20-26 Passengers",
+        capacity: "Up to 26 Passengers",
         images: [partyBus26Ext, partyBus26Int],
         features: [
-          "Comfortable leather seating",
-          "Dynamic LED lighting",
-          "Quality sound system",
-          "Bar setup",
-          "Entertainment center",
-          "A/C & heating"
+          "Seating for up to 26 passengers",
+          "Premium sound system",
+          "LED interior lighting",
+          "Climate-controlled cabin",
+          "Privacy-tinted windows"
         ],
         description: "Great mid-size option for birthday parties, bachelor/bachelorette parties, and special occasions."
       },
       {
         id: 4,
         name: "24 Passenger Party Bus",
-        capacity: "18-24 Passengers",
+        capacity: "Up to 24 Passengers",
         images: [partyBus24Ext, partyBus24Int],
         features: [
-          "Plush seating",
-          "LED accent lighting",
-          "Premium speakers",
-          "Cooler space",
-          "Phone charging ports",
-          "Climate controlled"
+          "Seating for up to 24 passengers",
+          "Sound system with Bluetooth",
+          "LED lighting accents",
+          "Professionally maintained inside and out"
         ],
         description: "Perfect size for medium groups wanting a party atmosphere. Ideal for nights out and celebrations."
       },
       {
         id: 5,
         name: "22 Passenger Party Bus",
-        capacity: "14-22 Passengers",
+        capacity: "Up to 22 Passengers",
         images: [partyBus22Ext, partyBus22Int],
         features: [
-          "Comfortable seating",
-          "Colorful LED lights",
-          "Sound system",
-          "Bar area",
-          "Entertainment options",
-          "Easy access"
+          "Seating for up to 22 passengers",
+          "High-quality sound system",
+          "Ambient LED lighting",
+          "Climate-controlled interior",
+          "Professional chauffeur"
         ],
-        description: "Intimate party bus setting perfect for smaller celebrations while still providing the full party experience."
+        description: "Our smallest full-size party bus, for smaller celebrations that still want a party bus."
       }
     ],
     miniPartyBuses: [
@@ -164,12 +161,11 @@ const Fleet = () => {
         capacity: "12 Passengers",
         images: [miniPartyBus12Ext, miniPartyBus12Int],
         features: [
-          "Intimate seating arrangement",
-          "LED lighting",
-          "Quality audio",
-          "Bar setup",
-          "Comfortable interior",
-          "Perfect for small groups"
+          "Leather seating with ample legroom",
+          "High-quality audio system",
+          "Ambient LED lighting",
+          "Smooth suspension",
+          "Professional chauffeur"
         ],
         description: "Compact party bus perfect for intimate celebrations and small group outings."
       },
@@ -179,28 +175,26 @@ const Fleet = () => {
         capacity: "14 Passengers",
         images: [miniPartyBus14Ext, miniPartyBus14Int],
         features: [
-          "Modern interior",
-          "LED lighting system",
-          "Premium sound",
-          "Cooler access",
-          "Charging ports",
-          "Climate control"
+          "Leather wrap-around seating",
+          "LED mood lighting",
+          "Premium sound system with Bluetooth",
+          "Climate-controlled interior",
+          "Tinted windows"
         ],
-        description: "Ideal for small parties, wine tours, and intimate gatherings. All the amenities in a compact package."
+        description: "Ideal for small parties, wine tours, and intimate gatherings."
       }
     ],
     limousines: [
       {
         id: 8,
         name: "Lincoln Town Car",
-        capacity: "2-6 Passengers",
+        capacity: "Up to 6 Passengers",
         images: [limoLincolnExt, limoLincolnInt],
         features: [
-          "Luxury leather seats",
-          "Privacy partition",
-          "Premium sound",
-          "Bar service",
-          "Mood lighting",
+          "Leather seating",
+          "Smooth, quiet ride",
+          "Tinted windows",
+          "Dual-zone climate control",
           "Professional chauffeur"
         ],
         description: "Classic elegance for airport transfers, weddings, and special occasions."
@@ -208,15 +202,14 @@ const Fleet = () => {
       {
         id: 9,
         name: "Denali SUV Limo",
-        capacity: "10-14 Passengers",
+        capacity: "Up to 14 Passengers",
         images: [limoDenaliExt, limoDenaliInt],
         features: [
-          "Executive seating",
-          "Entertainment system",
-          "Full bar setup",
-          "LED lighting",
-          "Premium audio",
-          "Spacious interior"
+          "Premium leather seating",
+          "LED accent lighting",
+          "Sound system with Bluetooth",
+          "Climate-controlled cabin",
+          "Professional chauffeur"
         ],
         description: "Luxury SUV limousine perfect for executive travel and VIP occasions."
       }
@@ -228,12 +221,10 @@ const Fleet = () => {
         capacity: "Up to 23 Passengers",
         images: [shuttle23Ext, shuttle23Int],
         features: [
-          "Comfortable seating",
-          "Climate control",
-          "Large luggage space",
-          "PA system",
-          "Professional driver",
-          "Corporate travel ready"
+          "Seating with generous legroom",
+          "Climate-controlled interior",
+          "Large windows",
+          "Professional chauffeur"
         ],
         description: "Perfect for airport shuttles, corporate events, and group transportation. Ask about split packages!"
       },
@@ -243,12 +234,10 @@ const Fleet = () => {
         capacity: "Up to 14 Passengers",
         images: [shuttle14Ext],
         features: [
-          "Comfortable seats",
-          "A/C & heating",
-          "Luggage capacity",
-          "Reliable service",
-          "Professional driver",
-          "Flexible scheduling"
+          "Comfortable interior for short or long trips",
+          "Climate-controlled cabin",
+          "Easy entry and exit",
+          "Professional chauffeur"
         ],
         description: "Ideal for smaller group transportation, airport transfers, and corporate shuttle needs."
       }
@@ -260,12 +249,10 @@ const Fleet = () => {
         capacity: "Up to 6 Passengers",
         images: [expeditionExt, expeditionInt],
         features: [
-          "Luxury SUV comfort",
-          "Spacious interior",
-          "Leather seating",
-          "Climate control",
-          "Entertainment system",
-          "Professional service"
+          "Large interior with room for luggage",
+          "Climate-controlled cabin",
+          "Smooth ride with modern safety systems",
+          "Professional chauffeur"
         ],
         description: "Executive SUV service for airport transfers, corporate travel, and private transportation."
       },
@@ -275,12 +262,10 @@ const Fleet = () => {
         capacity: "Up to 3 Passengers",
         images: [continentalExt, continentalInt],
         features: [
-          "Executive sedan",
-          "Premium comfort",
-          "Quiet ride",
-          "Professional driver",
-          "Business ready",
-          "Airport service"
+          "Premium leather seats",
+          "Quiet, steady ride",
+          "Adjustable climate control",
+          "Professional chauffeur"
         ],
         description: "Elegant sedan service for business executives, airport transportation, and professional needs."
       }
@@ -341,7 +326,7 @@ const Fleet = () => {
     <div className="min-h-screen bg-background">
       <MetaTags 
         title="Party Bus Fleet Pittsburgh | 12 to 30 Passenger Buses"
-        description="View our Pittsburgh party bus fleet. 10, 12, 15, 20, 22, 24, 26, 28, 30 passenger party buses. Limousines and shuttles. Photos, features & amenities."
+        description="See our Pittsburgh fleet: 22 to 30 passenger party buses, 12 and 14 passenger mini buses, a Denali SUV limo, shuttles and private cars, with photos."
         canonical="/fleet"
       />
       <StructuredData data={serviceSchema({
@@ -366,8 +351,8 @@ const Fleet = () => {
             Pittsburgh Party Bus Fleet — 2 to 30 Passenger Vehicles
           </h1>
           <p className="text-xl text-primary-foreground/90 max-w-3xl mx-auto mb-8">
-            Looking for a party bus rental in Pittsburgh? Explore our diverse fleet from small party buses (8-14 passengers) 
-            to large party buses (20-30 guests). Perfect for any <Link to="/events" className="text-white hover:underline font-semibold">event</Link>. 
+            Looking for a party bus rental in Pittsburgh? Explore our fleet, from 12 and 14 passenger mini party buses 
+            to party buses for 22 to 30 guests. Perfect for any <Link to="/events" className="text-white hover:underline font-semibold">event</Link>. 
             All vehicles serve the entire <Link to="/locations" className="text-white hover:underline font-semibold">Pittsburgh area</Link> with 
             <Link to="/pricing" className="text-white hover:underline font-semibold">quotes built for your date</Link>. 
             Read our <Link to="/blog/party-bus-vs-limo" className="text-white hover:underline font-semibold">party bus vs limo guide</Link> to 
@@ -470,7 +455,7 @@ const Fleet = () => {
                 <div className="mx-auto mb-2 p-3 bg-white/20 rounded-full w-fit">
                   <Users className="h-6 w-6 text-primary-foreground" />
                 </div>
-                <CardTitle className="text-primary-foreground">10-12 Passenger Party Buses</CardTitle>
+                <CardTitle className="text-primary-foreground">12 Passenger Mini Party Bus</CardTitle>
               </CardHeader>
               <CardContent className="pt-6">
                 <div className="flex items-center justify-between mb-4">
@@ -478,7 +463,7 @@ const Fleet = () => {
                   <span className="text-2xl font-bold text-accent">3-hour min</span>
                 </div>
                 <p className="text-muted-foreground mb-4">
-                  Perfect for small groups, intimate celebrations, wine tours, and birthday parties. Our mini party buses offer all the amenities in a compact package.
+                  Perfect for small groups, intimate celebrations, wine tours, and birthday parties.
                 </p>
                 <ul className="space-y-2 mb-6">
                   <li className="flex items-center text-sm">
@@ -491,11 +476,11 @@ const Fleet = () => {
                   </li>
                   <li className="flex items-center text-sm">
                     <CheckCircle className="h-4 w-4 mr-2 text-accent" />
-                    Bar setup included
+                    Leather seating
                   </li>
                 </ul>
                 <Button variant="hero" className="w-full" asChild>
-                  <Link to="/contact">Get Quote for 10-12 Passengers</Link>
+                  <Link to="/contact">Get Quote for 12 Passengers</Link>
                 </Button>
               </CardContent>
             </Card>
@@ -506,7 +491,7 @@ const Fleet = () => {
                 <div className="mx-auto mb-2 p-3 bg-white/20 rounded-full w-fit">
                   <Users className="h-6 w-6 text-primary-foreground" />
                 </div>
-                <CardTitle className="text-primary-foreground">14-15 Passenger Party Buses</CardTitle>
+                <CardTitle className="text-primary-foreground">14 Passenger Mini Party Bus</CardTitle>
               </CardHeader>
               <CardContent className="pt-6">
                 <div className="flex items-center justify-between mb-4">
@@ -523,7 +508,7 @@ const Fleet = () => {
                   </li>
                   <li className="flex items-center text-sm">
                     <CheckCircle className="h-4 w-4 mr-2 text-accent" />
-                    Premium audio system
+                    Premium sound with Bluetooth
                   </li>
                   <li className="flex items-center text-sm">
                     <CheckCircle className="h-4 w-4 mr-2 text-accent" />
@@ -531,7 +516,7 @@ const Fleet = () => {
                   </li>
                 </ul>
                 <Button variant="hero" className="w-full" asChild>
-                  <Link to="/contact">Get Quote for 14-15 Passengers</Link>
+                  <Link to="/contact">Get Quote for 14 Passengers</Link>
                 </Button>
               </CardContent>
             </Card>
@@ -542,7 +527,7 @@ const Fleet = () => {
                 <div className="mx-auto mb-2 p-3 bg-white/20 rounded-full w-fit">
                   <Users className="h-6 w-6 text-primary-foreground" />
                 </div>
-                <CardTitle className="text-primary-foreground">20-22 Passenger Party Buses</CardTitle>
+                <CardTitle className="text-primary-foreground">22 &amp; 24 Passenger Party Buses</CardTitle>
               </CardHeader>
               <CardContent className="pt-6">
                 <div className="flex items-center justify-between mb-4">
@@ -550,7 +535,7 @@ const Fleet = () => {
                   <span className="text-2xl font-bold text-accent">4-hour min</span>
                 </div>
                 <p className="text-muted-foreground mb-4">
-                  Our most popular size for weddings, corporate events, and larger celebrations. Room to dance and mingle with full party amenities.
+                  Our most popular size for weddings, corporate events, and larger celebrations.
                 </p>
                 <ul className="space-y-2 mb-6">
                   <li className="flex items-center text-sm">
@@ -559,15 +544,15 @@ const Fleet = () => {
                   </li>
                   <li className="flex items-center text-sm">
                     <CheckCircle className="h-4 w-4 mr-2 text-accent" />
-                    Dance floor area
+                    LED lighting
                   </li>
                   <li className="flex items-center text-sm">
                     <CheckCircle className="h-4 w-4 mr-2 text-accent" />
-                    Full bar with ice
+                    Sound system with Bluetooth
                   </li>
                 </ul>
                 <Button variant="hero" className="w-full" asChild>
-                  <Link to="/contact">Get Quote for 20-22 Passengers</Link>
+                  <Link to="/contact">Get Quote for 22-24 Passengers</Link>
                 </Button>
               </CardContent>
             </Card>
@@ -578,7 +563,7 @@ const Fleet = () => {
                 <div className="mx-auto mb-2 p-3 bg-white/20 rounded-full w-fit">
                   <Users className="h-6 w-6 text-primary-foreground" />
                 </div>
-                <CardTitle className="text-primary-foreground">24-26 Passenger Party Buses</CardTitle>
+                <CardTitle className="text-primary-foreground">26 &amp; 28 Passenger Party Buses</CardTitle>
               </CardHeader>
               <CardContent className="pt-6">
                 <div className="flex items-center justify-between mb-4">
@@ -586,7 +571,7 @@ const Fleet = () => {
                   <span className="text-2xl font-bold text-accent">4-hour min</span>
                 </div>
                 <p className="text-muted-foreground mb-4">
-                  Perfect for larger wedding parties, birthday celebrations, and group outings. Premium features with ample space for everyone.
+                  Perfect for larger wedding parties, birthday celebrations, and group outings.
                 </p>
                 <ul className="space-y-2 mb-6">
                   <li className="flex items-center text-sm">
@@ -595,15 +580,15 @@ const Fleet = () => {
                   </li>
                   <li className="flex items-center text-sm">
                     <CheckCircle className="h-4 w-4 mr-2 text-accent" />
-                    Entertainment center
+                    Premium sound system
                   </li>
                   <li className="flex items-center text-sm">
                     <CheckCircle className="h-4 w-4 mr-2 text-accent" />
-                    LED light shows
+                    Custom LED lighting
                   </li>
                 </ul>
                 <Button variant="hero" className="w-full" asChild>
-                  <Link to="/contact">Get Quote for 24-26 Passengers</Link>
+                  <Link to="/contact">Get Quote for 26-28 Passengers</Link>
                 </Button>
               </CardContent>
             </Card>
@@ -615,7 +600,7 @@ const Fleet = () => {
                 <div className="mx-auto mb-2 p-3 bg-white/20 rounded-full w-fit mt-4">
                   <Users className="h-6 w-6 text-accent-foreground" />
                 </div>
-                <CardTitle className="text-accent-foreground">28-30+ Passenger Party Buses</CardTitle>
+                <CardTitle className="text-accent-foreground">30 Passenger Party Bus</CardTitle>
               </CardHeader>
               <CardContent className="pt-6">
                 <div className="flex items-center justify-between mb-4">
@@ -623,7 +608,7 @@ const Fleet = () => {
                   <span className="text-2xl font-bold text-accent">4-hour min</span>
                 </div>
                 <p className="text-muted-foreground mb-4">
-                  Our largest luxury party buses for big celebrations. Ideal for large weddings, corporate groups, and major events in Pittsburgh.
+                  Our largest party bus, for big celebrations. Ideal for large weddings, corporate groups, and major events in Pittsburgh.
                 </p>
                 <ul className="space-y-2 mb-6">
                   <li className="flex items-center text-sm">
@@ -632,15 +617,15 @@ const Fleet = () => {
                   </li>
                   <li className="flex items-center text-sm">
                     <CheckCircle className="h-4 w-4 mr-2 text-accent" />
-                    State-of-the-art sound
+                    Sound system with Bluetooth
                   </li>
                   <li className="flex items-center text-sm">
                     <CheckCircle className="h-4 w-4 mr-2 text-accent" />
-                    Multiple flat screen TVs
+                    Open layout
                   </li>
                 </ul>
                 <Button variant="accent" className="w-full shadow-glow" asChild>
-                  <Link to="/contact">Get Quote for 28-30+ Passengers</Link>
+                  <Link to="/contact">Get Quote for 30 Passengers</Link>
                 </Button>
               </CardContent>
             </Card>
@@ -656,19 +641,19 @@ const Fleet = () => {
               <CardContent>
                 <div className="space-y-3">
                   <div className="flex justify-between items-center py-2 border-b border-border">
-                    <span className="font-medium">10-12 passengers</span>
+                    <span className="font-medium">12 or 14 passenger mini bus</span>
                     <span className="text-accent font-bold">3-hour minimum</span>
                   </div>
                   <div className="flex justify-between items-center py-2 border-b border-border">
-                    <span className="font-medium">14-15 passengers</span>
+                    <span className="font-medium">Denali SUV limo</span>
                     <span className="text-accent font-bold">3-hour minimum</span>
                   </div>
                   <div className="flex justify-between items-center py-2 border-b border-border">
-                    <span className="font-medium">20-26 passengers</span>
+                    <span className="font-medium">22 to 26 passenger party bus</span>
                     <span className="text-accent font-bold">4-hour minimum</span>
                   </div>
                   <div className="flex justify-between items-center py-2">
-                    <span className="font-medium">28-30 passengers</span>
+                    <span className="font-medium">28 or 30 passenger party bus</span>
                     <span className="text-accent font-bold">4-hour minimum</span>
                   </div>
                 </div>
@@ -716,7 +701,7 @@ const Fleet = () => {
                   <li>Premium sound systems</li>
                   <li>Climate control</li>
                   <li>Bluetooth connectivity</li>
-                  <li>Entertainment centers</li>
+                  <li>Tinted windows</li>
                 </ul>
               </CardContent>
             </Card>

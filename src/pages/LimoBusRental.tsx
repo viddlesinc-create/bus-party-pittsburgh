@@ -112,7 +112,7 @@ const LimoBusRental = () => {
           <h2 className="text-3xl font-bold text-foreground">What is a limo bus?</h2>
           <p className="text-muted-foreground">
             A limo bus is a bus fitted out like a limousine inside: seating around the walls instead of rows,
-            lighting, a sound system and a bar area, with a chauffeur up front. It carries more people than a
+            lighting and a sound system, with a chauffeur up front. It carries more people than a
             stretch limo and lets everyone face each other, which is why groups of ten or more usually book
             one instead of two or three cars.
           </p>

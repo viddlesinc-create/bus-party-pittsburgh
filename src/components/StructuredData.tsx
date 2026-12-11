@@ -159,7 +159,7 @@ export const organizationSchema = {
         "itemOffered": {
           "@type": "Service",
           "name": "Party Bus Rental",
-          "description": "Luxury party buses for groups of 12-30 passengers with premium sound systems, LED lighting, and full bar setup",
+          "description": "Party buses for groups of 22 to 30 passengers with premium sound systems, LED lighting and climate control",
           "url": "https://pittpartybus.com/fleet"
         }
       },
@@ -168,7 +168,7 @@ export const organizationSchema = {
         "itemOffered": {
           "@type": "Service",
           "name": "Small Party Bus Rental",
-          "description": "Mini party buses for 8-14 passengers, perfect for small groups",
+          "description": "12 and 14 passenger Ford mini party buses for small groups",
           "url": "https://pittpartybus.com/fleet"
         }
       },
@@ -282,8 +282,6 @@ export const organizationSchema = {
   "amenityFeature": [
     { "@type": "LocationFeatureSpecification", "name": "Premium Sound System", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "LED Lighting", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Bar Setup", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "WiFi", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Climate Control", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Professional Chauffeur", "value": true }
   ],

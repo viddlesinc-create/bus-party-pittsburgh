@@ -91,7 +91,7 @@ const About = () => {
             <p className="text-xl leading-relaxed text-foreground mb-6">
               <strong>{BUSINESS_INFO.name} is a party bus and limousine rental company in
               Pittsburgh, PA, founded in {BUSINESS_INFO.foundingYear}.</strong> We rent
-              chauffeured party buses, stretch limousines, luxury shuttles and private
+              chauffeured party buses, mini party buses, an SUV limo, luxury shuttles and private
               cars for weddings, proms, bachelor and bachelorette parties, corporate
               events, concerts and Steelers, Penguins and Pirates games, across
               Pittsburgh and the surrounding Allegheny County area.
