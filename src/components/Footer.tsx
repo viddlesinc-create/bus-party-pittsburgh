@@ -2,6 +2,7 @@ import { Phone, Mail, MapPin, Twitter } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { BUSINESS_INFO } from "@/lib/business-info";
+import { LOCATION_PAGES } from "@/data/location-pages";
 
 const Footer = () => {
   return (
@@ -225,6 +226,24 @@ const Footer = () => {
             </div>
           </div>
         </div>
+
+        {/* Service areas: links every /locations page from every page, so new
+            area pages are not left with one or two internal links in. */}
+        <nav aria-label="Service areas" className="border-t border-primary-foreground/20 mt-8 pt-6">
+          <h3 className="text-lg font-semibold mb-3">Service Areas</h3>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            {LOCATION_PAGES.map((page) => (
+              <li key={page.slug}>
+                <Link
+                  to={`/locations/${page.slug}`}
+                  className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
+                >
+                  {page.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <div className="border-t border-primary-foreground/20 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
