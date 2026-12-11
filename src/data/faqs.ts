@@ -538,7 +538,7 @@ export const FAQ_PAGE_FAQS: Faq[] = [
   {
     question: "What types of vehicles do you have?",
     answer:
-      "Pitt Party Bus operates thirteen vehicles in Pittsburgh, seating two to thirty passengers. Party buses come at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers. Ford mini party buses seat twelve and fourteen. For formal arrivals we run a Denali SUV limo taking ten to fourteen and a Lincoln Town Car for two to six. Luxury shuttles at fourteen and twenty-three passengers handle guest transport and corporate loops, where repeated runs matter more than a dance floor. Ford Expedition and Lincoln Continental private cars cover executive and airport transfers. Every vehicle carries premium sound, LED lighting and climate control. The full list with photos, capacities and hourly rates is on our fleet page, and you are welcome to view any vehicle before booking.",
+      "Pitt Party Bus operates thirteen vehicles in Pittsburgh, seating two to thirty passengers. Party buses come at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers. Ford mini party buses seat twelve and fourteen. For formal arrivals we run a Denali SUV limo taking ten to fourteen and a Lincoln Town Car for two to six. Luxury shuttles at fourteen and twenty-three passengers handle guest transport and corporate loops, where repeated runs matter more than a dance floor. Ford Expedition and Lincoln Continental private cars cover executive and airport transfers. Every vehicle carries premium sound, LED lighting and climate control. The full list with photos and capacities is on our fleet page, and you are welcome to view any vehicle before booking.",
   },
   {
     question: "What amenities are included in your party buses?",
