@@ -26,7 +26,7 @@ const Locations = () => {
       name: "Downtown Pittsburgh",
       slug: "downtown",
       description: "The heart of the Steel City with iconic landmarks, restaurants, and nightlife venues.",
-      landmarks: ["Heinz Field", "PNC Park", "Strip District", "Market Square"],
+      landmarks: ["Acrisure Stadium", "PNC Park", "Strip District", "Market Square"],
       popular: true,
       events: ["Corporate Events", "Concerts", "Sports Games", "Nightlife Tours"],
       distance: "0 miles from our location"

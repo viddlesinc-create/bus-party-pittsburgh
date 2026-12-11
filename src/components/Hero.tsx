@@ -152,7 +152,7 @@ const Hero = () => {
               </div>
               <div className="flex items-center">
                 <Users className="h-5 w-5 mr-2 text-accent" />
-                <span>Groups of 8-40</span>
+                <span>Groups of 2-30</span>
               </div>
             </div>
           </div>

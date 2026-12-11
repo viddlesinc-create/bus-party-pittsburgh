@@ -179,6 +179,12 @@ for (const abs of files) {
         if (!visible.includes(q.name.slice(0, 45))) {
           fail(file, `FAQ question is in the markup but not visible on the page: "${q.name}"`);
         }
+        // The answer must be in the served HTML too. A collapsed accordion that
+        // unmounts its panel ships the question with an empty answer region.
+        const answerStart = decode(text).replace(/\s+/g, ' ').trim().slice(0, 45);
+        if (answerStart && !visible.includes(answerStart)) {
+          fail(file, `FAQ answer is in the markup but missing from the served HTML: "${q.name}"`);
+        }
       }
     }
   }
