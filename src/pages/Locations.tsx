@@ -80,6 +80,22 @@ const Locations = () => {
       distance: "10-20 miles south"
     },
     {
+      name: "Wexford",
+      slug: "wexford",
+      description: "North Hills community along Perry Highway, next to North Park.",
+      landmarks: ["North Allegheny Senior High", "Wexford Plaza", "North Park"],
+      events: ["High School Proms", "Wedding Transportation", "Night Out Events"],
+      distance: "12-15 miles north"
+    },
+    {
+      name: "Mt. Lebanon",
+      slug: "mt-lebanon",
+      description: "South Hills township with the Uptown business district along Washington Road.",
+      landmarks: ["Mt. Lebanon High School", "Uptown Mt. Lebanon", "Galleria of Mt. Lebanon"],
+      events: ["High School Proms", "Wedding Transportation", "Night Out Events"],
+      distance: "5-8 miles south"
+    },
+    {
       name: "East End",
       slug: "east-end",
       description: "Including Squirrel Hill, Point Breeze, and Regent Square neighborhoods.",
@@ -184,7 +200,7 @@ const Locations = () => {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {serviceAreas.map((area, index) => {
-              const hasDetailPage = ['downtown', 'oakland', 'south-side', 'north-hills', 'south-hills'].includes(area.slug);
+              const hasDetailPage = ['downtown', 'oakland', 'south-side', 'north-hills', 'south-hills', 'wexford', 'mt-lebanon'].includes(area.slug);
               
               return (
                 <Card key={index} className="border-border shadow-card-custom hover:shadow-party transition-all duration-300 relative">
