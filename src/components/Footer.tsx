@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin, Facebook, Instagram, Twitter } from "lucide-react";
+import { Phone, Mail, MapPin, Twitter } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { BUSINESS_INFO } from "@/lib/business-info";
@@ -25,17 +25,7 @@ const Footer = () => {
             </p>
             <div className="flex space-x-3">
               <Button variant="ghost" size="sm" className="text-primary-foreground hover:text-accent" asChild>
-                <a href={BUSINESS_INFO.social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Visit Pitt Party Bus on Facebook" itemProp="sameAs">
-                  <Facebook className="h-5 w-5" />
-                </a>
-              </Button>
-              <Button variant="ghost" size="sm" className="text-primary-foreground hover:text-accent" asChild>
-                <a href={BUSINESS_INFO.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Visit Pitt Party Bus on Instagram" itemProp="sameAs">
-                  <Instagram className="h-5 w-5" />
-                </a>
-              </Button>
-              <Button variant="ghost" size="sm" className="text-primary-foreground hover:text-accent" asChild>
-                <a href={BUSINESS_INFO.social.twitter} target="_blank" rel="noopener noreferrer" aria-label="Visit Pitt Party Bus on Twitter" itemProp="sameAs">
+                <a href={BUSINESS_INFO.social.x} target="_blank" rel="noopener noreferrer" aria-label="Visit Pitt Party Bus on X" itemProp="sameAs">
                   <Twitter className="h-5 w-5" />
                 </a>
               </Button>
@@ -124,7 +114,7 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/events" className="text-primary-foreground/80 hover:text-accent transition-colors">
+                <Link to="/bachelor-party-bus" className="text-primary-foreground/80 hover:text-accent transition-colors">
                   Bachelor/Bachelorette Parties
                 </Link>
               </li>
@@ -134,12 +124,17 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/events" className="text-primary-foreground/80 hover:text-accent transition-colors">
-                  Concert & Sports Events
+                <Link to="/concert-party-bus-rental" className="text-primary-foreground/80 hover:text-accent transition-colors">
+                  Concert Party Bus
                 </Link>
               </li>
               <li>
-                <Link to="/events" className="text-primary-foreground/80 hover:text-accent transition-colors">
+                <Link to="/game-day-party-bus" className="text-primary-foreground/80 hover:text-accent transition-colors">
+                  Game Day Party Bus
+                </Link>
+              </li>
+              <li>
+                <Link to="/birthday-party-bus" className="text-primary-foreground/80 hover:text-accent transition-colors">
                   Birthday Parties
                 </Link>
               </li>

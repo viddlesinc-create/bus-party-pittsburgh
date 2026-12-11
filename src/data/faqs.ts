@@ -552,3 +552,115 @@ export const PROM_FAQS: Faq[] = [
       "Six to eight weeks before the dance, and sooner if you can. Pittsburgh prom season runs April through June, and schools across the region cluster their proms on a handful of Saturdays, so Pitt Party Bus sells out those specific nights while the surrounding weekends stay open. Proms from North Allegheny and Pine-Richland in the north to Mt. Lebanon and Upper St. Clair in the south all fall inside that window. The practical step is to call as soon as your school announces its prom date, even if the group is not final. A deposit holds the vehicle, and it is much easier to change the headcount or pickup time on a confirmed booking than to find a bus three weeks out.",
   },
 ];
+
+export const BACHELOR_FAQS: Faq[] = [
+  {
+    question: "Can we bring our own drinks on a bachelor or bachelorette party bus?",
+    answer:
+      "Yes, if everyone drinking is twenty-one or over. Pitt Party Bus runs adult bookings in Pittsburgh as bring-your-own: passengers twenty-one and over may bring their own alcohol, and we supply ice, cups and cooler space. We do not sell alcohol on any booking. The chauffeur checks IDs and can refuse service to anyone who is visibly intoxicated, which keeps the night going for everyone else. If anyone in the group is under twenty-one, the whole vehicle runs dry, because a chauffeur cannot police individual seats while driving. Open containers stay on the bus, so drinks do not come off at a bar stop. Plan on drinking between stops rather than carrying anything into the next venue, and the night stays simple.",
+  },
+  {
+    question: "How many stops can we make on a bachelorette bar crawl?",
+    answer:
+      "Up to three stops are included in a standard Pitt Party Bus booking, and extra stops are priced in your written quote, so a longer Pittsburgh crawl is a known cost rather than a surprise. The real limit is time. Each stop takes fifteen to twenty minutes once a group gets off, regroups and gets back on, so a five-stop night needs more hours than most groups expect. A common route works through one or two neighborhoods, such as East Carson Street on the South Side, the Strip District or Lawrenceville, instead of zigzagging across the city. Send us the addresses in order when you book and we will tell you how long the route takes. Changing the plan mid-trip is fine when the schedule allows.",
+  },
+  {
+    question: "How many hours do bachelor and bachelorette parties usually book?",
+    answer:
+      "Five to six hours is typical for a Pittsburgh bachelor or bachelorette party with Pitt Party Bus. That covers the pickup, a dinner stop, two or three bars or a show, and the ride back to the hotel or rental at the end of the night. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum, so a short trip still books at the minimum. If the group might want to stay out later, book the extra hour up front. Extensions on the night are charged at the same hourly rate, but they depend on the vehicle being free afterward, and Saturday nights in wedding season are the busiest we see.",
+  },
+  {
+    question: "How far ahead should we book a bachelorette party bus?",
+    answer:
+      "Four to eight weeks ahead works for most Pittsburgh bachelor and bachelorette parties. Saturdays from May through October overlap with wedding season, when Pitt Party Bus has many of the larger buses committed to weddings, so the sooner you hold the date the more vehicle sizes you can choose from. Fridays and off-season weekends are easier, and two to four weeks is usually comfortable for those. The practical step is to call as soon as the date is set, even if the guest list is not final. A deposit holds the vehicle, and it is far easier to change the headcount or the pickup time on a confirmed booking than to look for a 30 passenger bus the week before.",
+  },
+  {
+    question: "Which party bus fits a bachelor or bachelorette group?",
+    answer:
+      "Count everyone who will ride, then choose the vehicle rated for that number. Pitt Party Bus has 12 and 14 passenger Ford mini party buses and a Denali SUV Limo for ten to fourteen people, and party buses that seat 22, 24, 26, 28 and 30 for larger Pittsburgh groups. Seat counts are firm, so a group of sixteen books a 22 passenger bus. Most bachelor and bachelorette parties in the region pick a 22 to 30 passenger bus, because the larger buses add dance floor space and room to move between stops. If the group is close to a size limit, go one size up. People add a plus-one or a cousin in the last few weeks far more often than they drop out.",
+  },
+];
+
+export const BIRTHDAY_FAQS: Faq[] = [
+  {
+    question: "Can we book a party bus for a sweet sixteen?",
+    answer:
+      "Yes. Pitt Party Bus runs sweet sixteen and other teen birthday bookings in Pittsburgh as a dry vehicle, with no alcohol on board for anyone, and parents can ask for that rule in writing before paying a deposit. The chauffeur can end the trip and return the group to the pickup point if the rule is broken, which parents tend to find reassuring rather than strict. Name one parent as the contact for the night, with a phone number the chauffeur can reach, so pickup changes and the ride home go through one adult. A typical sweet sixteen route is photos at a spot like Grandview Avenue on Mount Washington, dinner, a party venue, then everyone home at the time parents agreed.",
+  },
+  {
+    question: "Can adults bring their own drinks for a birthday night out?",
+    answer:
+      "Yes, when every passenger drinking is twenty-one or over. On adult birthday bookings in Pittsburgh, Pitt Party Bus allows passengers twenty-one and over to bring their own alcohol, and we supply ice, cups and cooler space. We do not sell alcohol, and the chauffeur checks IDs and can refuse service to anyone visibly intoxicated. If the group includes anyone under twenty-one, the whole vehicle runs dry, because a chauffeur cannot supervise individual seats while driving. Open containers stay on the bus, so drinks do not come off at a restaurant or bar stop. Mixed family birthdays with teens on board work well as dry trips, with the drinking saved for the venue at the end of the route.",
+  },
+  {
+    question: "Can you decorate the bus for a birthday?",
+    answer:
+      "Decorations can be added to a Pitt Party Bus booking, and they are priced in your written quote before you book, so there is no surprise charge at the end of the night. Tell us the theme, the colors or the name and age to feature when you call. Every vehicle already has LED lighting and premium sound with Bluetooth, so the birthday playlist runs from someone's phone. Many Pittsburgh groups keep it simple and bring their own banner or balloons to add at pickup. If you plan to do that, mention it so the chauffeur can arrive a few minutes early. Glitter and confetti are best left off the bus, because they stay in the upholstery and a cleaning charge can apply.",
+  },
+  {
+    question: "How many hours should we book for a birthday party bus?",
+    answer:
+      "Four to five hours covers most Pittsburgh birthday bookings with Pitt Party Bus. That allows time for pickups, a dinner stop, a party venue or a couple of bars, and the ride home. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum, so a short trip still books at the minimum. Up to three stops are included, and extra stops are priced in your quote. If the night might run late, book the extra hour when you reserve. Extensions on the night are charged at the same hourly rate, but they depend on the vehicle being free afterward, and Friday and Saturday nights are the busiest of the week.",
+  },
+  {
+    question: "Which vehicle fits our birthday group?",
+    answer:
+      "Count every guest who will ride, then pick the vehicle rated for that number. For small Pittsburgh birthday groups, Pitt Party Bus has 12 and 14 passenger Ford mini party buses and a Denali SUV Limo that seats ten to fourteen. Larger groups book party buses that seat 22, 24, 26, 28 and 30, which add dance floor space. Seat counts are firm, so a group of sixteen books a 22 passenger bus rather than squeezing into a 14. Two to four weeks ahead is usually enough to get the size you want, although prom and wedding weekends in spring and summer fill earlier. If your guest list is still growing, book for the number you expect and tell us early if it changes.",
+  },
+];
+
+export const GAME_DAY_FAQS: Faq[] = [
+  {
+    question: "Can a party bus take our group to a Steelers game at Acrisure Stadium?",
+    answer:
+      "Yes. Pitt Party Bus takes groups from homes, offices and hotels across the Pittsburgh area to Acrisure Stadium on the North Shore for Steelers and Pitt football games. The group rides together, nobody has to find stadium parking or stay sober to drive home, and the bus brings everyone back after the final whistle. Passengers twenty-one and over may bring their own drinks for the ride, and we supply ice, cups and cooler space. Game days on the North Shore bring heavy traffic before kickoff and after the game, so leave more time than a normal trip and agree a pickup point with the chauffeur before you get off. Stadium lot rules for buses are set by the venue, so ask us when you book.",
+  },
+  {
+    question: "Do you run party buses to Penguins and Pirates games?",
+    answer:
+      "Yes. Pitt Party Bus runs group trips to PPG Paints Arena in the Lower Hill for Penguins games and to PNC Park on the North Shore for Pirates games, as well as Pitt basketball at the Petersen Events Center in Oakland. The booking works the same way for each venue in Pittsburgh: one pickup point or a few in order, the ride in, the chauffeur waiting during the game, and the ride home. Hockey and baseball start times are fixed, so the timing to plan around is the arrival. Pick a pickup time that gets the group there before puck drop or first pitch, with room for traffic and security lines. Weeknight games book more easily than Saturdays, which compete with weddings and nights out.",
+  },
+  {
+    question: "Can we drink on the bus on the way to the game?",
+    answer:
+      "Passengers twenty-one and over may bring their own alcohol on a Pitt Party Bus game-day booking, and we supply ice, cups and cooler space, so the pregame can happen on the ride in. We do not sell alcohol on any booking, and the chauffeur checks IDs and can refuse service to anyone who is visibly intoxicated. If anyone in the group is under twenty-one, such as a family trip with kids, the whole vehicle runs dry. Open containers stay on the bus and do not come off at the stadium, which matters because Pittsburgh venues run their own entry rules and security checks. Plan to finish drinks before you arrive, and the walk from the drop-off to the gate goes smoothly.",
+  },
+  {
+    question: "How many hours should we book for a game-day party bus?",
+    answer:
+      "Four to five hours covers most Pittsburgh game days with Pitt Party Bus, and the booking runs from pickup until the group is dropped back home, so it includes the chauffeur waiting while you watch. Football games and Pirates games often run long, and leaving a stadium with a sellout crowd takes time, so build slack into the return leg rather than booking to the minute. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum. If the game could go to overtime or extra innings, book the extra hour up front. Extensions are charged at the same hourly rate, but they depend on the vehicle being free later that night.",
+  },
+  {
+    question: "Which vehicle should we book for a game-day group?",
+    answer:
+      "Count everyone who will ride, then choose the vehicle rated for that number. Pitt Party Bus has 12 and 14 passenger Ford mini party buses and a Denali SUV Limo for ten to fourteen people, which suit a small group of friends heading to a Penguins or Pirates game. Office outings and fan groups usually book party buses that seat 22, 24, 26, 28 or 30. Seat counts are firm, so a group of sixteen books a 22 passenger bus. Two to four weeks ahead is usually enough for a regular-season game in Pittsburgh, but a Steelers home game or a playoff date fills faster, so call as soon as you have tickets and a headcount.",
+  },
+];
+
+export const CONCERT_FAQS: Faq[] = [
+  {
+    question: "Do you run party buses to concerts at The Pavilion at Star Lake?",
+    answer:
+      "Yes. Pitt Party Bus takes groups from across the Pittsburgh area to The Pavilion at Star Lake, the outdoor amphitheater in Burgettstown, Washington County, west of the city. Star Lake is a longer drive than the venues in town, and the drive out and back counts toward the booking hours, so tell us it is Star Lake when you call and we will quote the right length. Leaving after a big show takes time at any large venue, and the group does not have to sit in a parking lot waiting for traffic to clear while a designated driver stays sober. Passengers twenty-one and over may bring their own drinks for the ride, and we supply ice, cups and cooler space.",
+  },
+  {
+    question: "Which Pittsburgh concert venues do you go to?",
+    answer:
+      "Pitt Party Bus takes groups to every major concert venue in the Pittsburgh area. In the city that includes PPG Paints Arena in the Lower Hill, Acrisure Stadium for the big stadium tours, Stage AE on the North Shore, and the Petersen Events Center in Oakland. Outside the city, groups book us for The Pavilion at Star Lake in Burgettstown and the UPMC Events Center on the Robert Morris University campus in Moon Township. Downtown theater shows at the Benedum Center, Heinz Hall and the Byham Theater work the same way. Tell us the venue and the show time when you call, and we will work back from the doors to a pickup time that leaves room for traffic.",
+  },
+  {
+    question: "How many hours should we book for a concert party bus?",
+    answer:
+      "Four to five hours covers most Pittsburgh concerts in town with Pitt Party Bus, and the booking runs from pickup until the group is dropped home, including the time the chauffeur waits during the show. A concert at Star Lake usually needs more, because of the drive out to Burgettstown and back. Openers, encores and the crowd leaving all take longer than the ticket suggests, so build slack into the return leg rather than booking to the last song. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum. Extensions on the night are charged at the same hourly rate, if the vehicle is free afterward.",
+  },
+  {
+    question: "Can we drink on the bus before the concert?",
+    answer:
+      "Passengers twenty-one and over may bring their own alcohol on a Pitt Party Bus concert booking, and we supply ice, cups and cooler space, so the pregame happens on the ride. We do not sell alcohol, and the chauffeur checks IDs and can refuse service to anyone who is visibly intoxicated. If anyone in the group is under twenty-one, the whole vehicle runs dry, which suits parents sending a teen group to a show. Open containers stay on the bus and do not go into the venue, and Pittsburgh venues run their own bag and entry rules, so check the venue's policy before the night. No smoking or vaping is allowed on board, but the chauffeur can plan a short stop if you ask when you book.",
+  },
+  {
+    question: "Where does the bus drop us off and pick us up at a concert?",
+    answer:
+      "The chauffeur drops the group as close to the entrance as the venue and traffic allow, and you agree a pickup point and a way to reach the chauffeur before anyone gets off. That plan matters more than the drop-off, because phones die and crowds spill out of every exit at once when a Pittsburgh show ends. Pick a landmark everyone can find, and name one person in the group to call the chauffeur. Each venue sets its own rules for where buses can stop and wait, so Pitt Party Bus works within those on the night. Tell us the venue and the show date when you book, and the chauffeur will plan the drop-off and pickup before the group arrives.",
+  },
+];

@@ -107,22 +107,22 @@
 
 [[redirects]]
   from = "/concerts"
-  to = "/events"
+  to = "/concert-party-bus-rental"
   status = 301
 
 [[redirects]]
   from = "/services/concerts"
-  to = "/events"
+  to = "/concert-party-bus-rental"
   status = 301
 
 [[redirects]]
   from = "/sporting-events"
-  to = "/events"
+  to = "/game-day-party-bus"
   status = 301
 
 [[redirects]]
   from = "/services/sporting-events"
-  to = "/events"
+  to = "/game-day-party-bus"
   status = 301
 
 [[redirects]]
@@ -152,38 +152,38 @@
 
 [[redirects]]
   from = "/birthday-party"
-  to = "/events"
+  to = "/birthday-party-bus"
   status = 301
 
 [[redirects]]
   from = "/services/birthday-party"
-  to = "/events"
+  to = "/birthday-party-bus"
   status = 301
 
 [[redirects]]
   from = "/bachelor-party"
-  to = "/events"
+  to = "/bachelor-party-bus"
   status = 301
 
 [[redirects]]
   from = "/bachelor-party-limo-pittsburgh"
-  to = "/events"
+  to = "/bachelor-party-bus"
   status = 301
 
 [[redirects]]
   from = "/services/bachelor-party-limo-pittsburgh"
-  to = "/events"
+  to = "/bachelor-party-bus"
   status = 301
 
 # Misspelled in the original site ("bachlorette"); kept verbatim so the rule matches.
 [[redirects]]
   from = "/bachlorette-party"
-  to = "/events"
+  to = "/bachelor-party-bus"
   status = 301
 
 [[redirects]]
   from = "/services/bachlorette-party"
-  to = "/events"
+  to = "/bachelor-party-bus"
   status = 301
 
 [[redirects]]

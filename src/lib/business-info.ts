@@ -32,10 +32,11 @@ export const BUSINESS_INFO = {
   website: "https://pittpartybus.com",
   
   // Social media
+  // Only profiles confirmed to exist (checked Dec 11 2026). Facebook and
+  // Instagram pages under "pittpartybus" could not be found, so they are not
+  // listed; add them back only once a real page exists.
   social: {
-    facebook: "https://www.facebook.com/pittpartybus",
-    instagram: "https://www.instagram.com/pittpartybus",
-    twitter: "https://twitter.com/pittpartybus",
+    x: "https://x.com/PittPartyBus",
     yelp: "https://www.yelp.com/biz/pitt-party-bus-pittsburgh",
   },
   
@@ -111,12 +112,9 @@ export const getSchemaAddress = () => ({
   addressCountry: BUSINESS_INFO.address.country,
 });
 
-// Every profile we actually link from the footer, for schema `sameAs`.
-// Twitter/X was linked in the footer but missing from sameAs.
+// Every confirmed profile, for schema `sameAs`.
 export const getSameAs = () => [
-  BUSINESS_INFO.social.facebook,
-  BUSINESS_INFO.social.instagram,
-  BUSINESS_INFO.social.twitter,
+  BUSINESS_INFO.social.x,
   BUSINESS_INFO.social.yelp,
 ];
 
