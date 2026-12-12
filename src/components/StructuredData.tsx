@@ -69,7 +69,6 @@ export const organizationSchema = {
       "closes": "23:59"
     }
   ],
-  "priceRange": BUSINESS_INFO.priceRange,
   "areaServed": [
     {
       "@type": "City",
@@ -267,7 +266,6 @@ export const organizationSchema = {
     "Pittsburgh Transportation",
     "Group Transportation Pittsburgh",
     "Luxury Bus Rental",
-    "Party Bus Pricing",
     "Event Transportation"
   ],
   "slogan": "Pittsburgh's Premier Party Bus & Limo Service",
@@ -327,7 +325,6 @@ export const localBusinessSchema = {
   "email": BUSINESS_INFO.email,
   "address": getSchemaAddress(),
   "geo": getSchemaGeo(),
-  "priceRange": BUSINESS_INFO.priceRange,
   "image": absoluteUrl(BRAND_ASSETS.image.url),
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",

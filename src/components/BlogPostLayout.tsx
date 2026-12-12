@@ -77,7 +77,7 @@ const BlogPostLayout = ({
     : [
         {
           title: "How Much Does a Party Bus Cost in Pittsburgh?",
-          excerpt: "Complete guide to party bus pricing in Pittsburgh with cost factors and money-saving tips.",
+          excerpt: "How party bus quotes work in Pittsburgh, what decides your quote and what to have ready.",
           slug: "party-bus-pricing-guide",
           image: pricingGuideImg,
           date: "March 15, 2024",
@@ -221,8 +221,8 @@ const BlogPostLayout = ({
             </Link>
             <Link to="/pricing" className="group">
               <div className="p-6 border border-border rounded-lg hover:border-primary hover:shadow-card-custom transition-all">
-                <h3 className="font-bold text-lg mb-2 group-hover:text-primary">Party Bus Pricing →</h3>
-                <p className="text-sm text-muted-foreground">Transparent rates and instant quotes</p>
+                <h3 className="font-bold text-lg mb-2 group-hover:text-primary">Get a Free Quote →</h3>
+                <p className="text-sm text-muted-foreground">Written quotes for your date and group</p>
               </div>
             </Link>
             <Link to="/events" className="group">

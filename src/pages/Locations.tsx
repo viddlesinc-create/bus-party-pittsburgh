@@ -233,7 +233,7 @@ const Locations = () => {
               our <Link to="/fleet" className="text-accent hover:underline font-semibold">fleet</Link> reaches every corner of the Pittsburgh metro area.
             </p>
             <p className="text-lg text-muted-foreground">
-              Check our <Link to="/pricing" className="text-accent hover:underline font-semibold">transparent pricing</Link> and 
+              <Link to="/pricing" className="text-accent hover:underline font-semibold">Request a free quote</Link> and 
               read our <Link to="/blog/top-events-pittsburgh" className="text-accent hover:underline font-semibold">guide to top Pittsburgh events</Link> to 
               plan your perfect outing.
             </p>

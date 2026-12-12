@@ -17,7 +17,6 @@ const Footer = () => {
           >
             <meta itemProp="name" content={BUSINESS_INFO.name} />
             <meta itemProp="url" content={BUSINESS_INFO.website} />
-            <meta itemProp="priceRange" content={BUSINESS_INFO.priceRange} />
             <div className="bg-accent text-accent-foreground px-3 py-2 rounded-lg font-bold text-xl mb-4 inline-block">
               {BUSINESS_INFO.name}
             </div>
@@ -59,7 +58,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link to="/pricing" className="text-primary-foreground/80 hover:text-accent transition-colors">
-                  Pricing & Estimates
+                  Get a Free Quote
                 </Link>
               </li>
               <li>
@@ -153,7 +152,7 @@ const Footer = () => {
             <ul className="space-y-2">
               <li>
                 <Link to="/blog/party-bus-pricing-guide" className="text-primary-foreground/80 hover:text-accent transition-colors">
-                  Party Bus Pricing Guide
+                  How Party Bus Quotes Work
                 </Link>
               </li>
               <li>

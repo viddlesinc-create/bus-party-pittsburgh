@@ -482,10 +482,9 @@ const Index = () => {
               Quoted for Your Date, Group and Route
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
-              Every booking is quoted individually, because the rate depends on the vehicle, the date and how many
-              hours you need. See <Link to="/pricing" className="text-accent hover:underline font-semibold">what sets party bus pricing</Link>, or read
-              our <Link to="/blog/party-bus-pricing-guide" className="text-accent hover:underline font-semibold">complete pricing guide</Link> to 
-              understand what factors affect your rental cost.
+              Every booking is quoted individually, in writing, for your vehicle, date and hours. We do not publish
+              prices. <Link to="/pricing" className="text-accent hover:underline font-semibold">Request a free party bus quote</Link>, or read
+              our <Link to="/blog/party-bus-pricing-guide" className="text-accent hover:underline font-semibold">guide to how quotes work</Link>.
             </p>
           </div>
           
@@ -561,10 +560,10 @@ const Index = () => {
             </div>
             <div className="text-center mt-8">
               <Button variant="hero" size="lg" asChild>
-                <Link to="/pricing">How Pricing Works</Link>
+                <Link to="/pricing">Get a Free Quote</Link>
               </Button>
               <p className="text-sm text-muted-foreground mt-4">
-                Or get an <Link to="/blog/accurate-party-bus-estimate" className="text-accent hover:underline">accurate instant estimate online</Link>
+                Or read <Link to="/blog/accurate-party-bus-estimate" className="text-accent hover:underline">how to get an accurate quote</Link>
               </p>
             </div>
           </div>
@@ -624,7 +623,7 @@ const Index = () => {
             </h2>
             <p className="text-xl text-muted-foreground">
               Get quick answers to frequently asked questions about our <Link to="/fleet" className="text-accent hover:underline">fleet</Link>, 
-              {" "}<Link to="/pricing" className="text-accent hover:underline">pricing</Link>, and rental policies.
+              {" "}<Link to="/pricing" className="text-accent hover:underline">quotes</Link>, and rental policies.
             </p>
           </div>
           
@@ -667,12 +666,12 @@ const Index = () => {
             
             <Card className="border-border shadow-card-custom">
               <CardHeader>
-                <CardTitle className="text-lg">What's included in the rental price?</CardTitle>
+                <CardTitle className="text-lg">What's included in every booking?</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
                   Every rental includes a professional chauffeur, fuel, insurance, basic amenities (ice, cups, napkins), and red carpet service. 
-                  See <Link to="/pricing" className="text-accent hover:underline font-semibold">how pricing works</Link> for details.
+                  <Link to="/pricing" className="text-accent hover:underline font-semibold">Request a free quote</Link> for your date.
                 </p>
               </CardContent>
             </Card>
@@ -718,7 +717,7 @@ const Index = () => {
           </div>
           
           <div className="mt-8 text-primary-foreground/80">
-            <p className="text-sm">Available 24/7 • Free Quotes • No Hidden Fees</p>
+            <p className="text-sm">Available 24/7 • Free Quotes • Written Before You Book</p>
           </div>
         </div>
       </section>

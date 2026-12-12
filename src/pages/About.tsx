@@ -106,11 +106,10 @@ const About = () => {
             </p>
 
             <p className="text-muted-foreground leading-relaxed">
-              We quote by the hour, with the rate set by vehicle size and date and
-              confirmed in writing before you book, and a rental minimum that varies
-              by vehicle. There
-              are no per-mile surcharges inside our standard service area, and fuel,
-              tolls and the chauffeur are included in the hourly rate.
+              Every booking is quoted individually for the vehicle, the date and the
+              hours, and confirmed in writing before you book, with a rental minimum
+              that varies by vehicle. Fuel, tolls and the chauffeur are part of every
+              booking.
             </p>
           </div>
         </section>
@@ -213,7 +212,7 @@ const About = () => {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl font-bold mb-4">Get a quote</h2>
             <p className="text-muted-foreground mb-6">
-              Tell us the date, the group size and the stops, and we&rsquo;ll price it.
+              Tell us the date, the group size and the stops, and we&rsquo;ll quote it.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mb-8">
               <Button size="lg" asChild>

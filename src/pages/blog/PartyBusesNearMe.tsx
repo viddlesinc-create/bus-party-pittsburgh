@@ -147,10 +147,10 @@ const PartyBusesNearMe = () => {
         <li>Spacious interiors for dancing and socializing</li>
       </ul>
 
-      <h2>Party Bus Rental Pricing in Pittsburgh</h2>
+      <h2>How Party Bus Quotes Work in Pittsburgh</h2>
       <p>
-        Understanding <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> helps 
-        you budget for your event. When searching for party buses near me, here's what to expect:
+        Every booking is quoted individually, and we do not publish prices. When searching for party
+        buses near me, here's what to expect, and you can <Link to="/pricing" className="text-primary hover:underline">request a free party bus quote</Link> any time:
       </p>
 
       <h3>Pittsburgh Party Bus Options and Minimums</h3>
@@ -161,32 +161,31 @@ const PartyBusesNearMe = () => {
         <li><strong>Largest Party Buses (28 and 30):</strong> 4-hour minimum</li>
       </ul>
       <p>
-        Rates are quoted per booking and depend on the vehicle, the date and the hours you need.
+        Your quote depends on the vehicle, the date and the hours you need.
         Call for an exact quote for your event.
       </p>
 
       <h3>What's Included</h3>
       <p>
         All our party bus rentals include professional chauffeur, fuel, insurance, ice, cups, napkins, 
-        and red carpet service. View our complete{" "}
-        <Link to="/pricing" className="text-primary hover:underline">party bus rental rates in Pittsburgh</Link> for 
-        detailed pricing information.
+        and red carpet service. See{" "}
+        <Link to="/pricing" className="text-primary hover:underline">what we need for your quote</Link>.
       </p>
 
-      <h3>Factors Affecting Price</h3>
+      <h3>What Decides Your Quote</h3>
       <p>
         Several factors affect your final quote when booking party buses near you in Pittsburgh:
       </p>
       <ul>
         <li>Vehicle size and type</li>
-        <li>Rental duration (longer rentals get better per-hour rates)</li>
-        <li>Day of week (weekends typically cost more)</li>
+        <li>Rental duration</li>
+        <li>Day of week (weekends book up first)</li>
         <li>Season (prom season and wedding season are peak times)</li>
         <li>Distance traveled</li>
       </ul>
 
       <p>
-        Read our complete <Link to="/blog/party-bus-pricing-guide" className="text-primary hover:underline">party bus pricing guide</Link> for 
+        Read our complete <Link to="/blog/party-bus-pricing-guide" className="text-primary hover:underline">guide to how party bus quotes work</Link> for 
         tips on planning your booking.
       </p>
 
@@ -285,9 +284,9 @@ const PartyBusesNearMe = () => {
 
       <h3>Ask About Inclusions</h3>
       <p>
-        Understand what's included in the price. We provide transparent{" "}
-        <Link to="/pricing" className="text-primary hover:underline">party bus rental pricing</Link> with 
-        no hidden fees.
+        Understand what's included before you book. Every{" "}
+        <Link to="/pricing" className="text-primary hover:underline">written party bus quote</Link> lists
+        what is included.
       </p>
 
       <h2>Frequently Asked Questions: Party Bus Near Me Pittsburgh</h2>

@@ -23,7 +23,7 @@ const CorporateEventTransportation = () => {
       <p>
         Explore our <Link to="/events" className="text-primary hover:underline">event transportation in Pittsburgh</Link> services 
         and browse our <Link to="/fleet" className="text-primary hover:underline">party bus fleet</Link> for corporate options. 
-        View <Link to="/pricing" className="text-primary hover:underline">party bus rental rates in Pittsburgh</Link> for transparent pricing.
+        <Link to="/pricing" className="text-primary hover:underline">Request a free corporate party bus quote</Link> for your event.
       </p>
 
       <h2>Benefits of Professional Corporate Transportation</h2>
@@ -114,7 +114,7 @@ const CorporateEventTransportation = () => {
       <p><strong>Best for:</strong> 15-25 people, conference shuttles, team outings</p>
       <ul>
         <li>Efficient for larger groups</li>
-        <li>Cost-effective per-person pricing</li>
+        <li>Keeps the whole group together</li>
         <li>Professional appearance</li>
         <li>Luggage capacity for conferences</li>
       </ul>
@@ -170,7 +170,7 @@ const CorporateEventTransportation = () => {
       <h3>For Downtown Events</h3>
       <ul>
         <li>Schedule pickup to avoid rush hour (3:30-6:00 PM)</li>
-        <li>Consider parking costs saved with group transportation</li>
+        <li>Skip downtown parking with group transportation</li>
         <li>Plan for traffic around sporting events</li>
         <li>Allow extra time during convention season</li>
       </ul>
@@ -191,27 +191,25 @@ const CorporateEventTransportation = () => {
         <li>Allow extra time for post-game traffic</li>
       </ul>
 
-      <h2>Cost Management and Budgeting</h2>
+      <h2>Getting a Corporate Quote</h2>
 
-      <h3>Understanding Corporate Transportation Costs</h3>
+      <h3>How Corporate Bookings Are Quoted</h3>
       <p>
-        Review our <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> for 
-        current rates and packages.
+        Every booking is quoted individually.{" "}
+        <Link to="/pricing" className="text-primary hover:underline">Request a free written quote</Link> for your event.
       </p>
       <ul>
-        <li><strong>Hourly rates:</strong> Quoted per booking, depending on vehicle size and date</li>
+        <li><strong>Vehicle and date:</strong> Matched to your headcount and schedule</li>
         <li><strong>Minimum rental periods:</strong> Typically 3-4 hours</li>
-        <li><strong>Gratuity:</strong> Usually 15-20% (sometimes included)</li>
-        <li><strong>Fuel surcharges:</strong> May apply for distant destinations</li>
+        <li><strong>Long-distance trips:</strong> Quoted separately</li>
       </ul>
 
-      <h3>Maximizing Value</h3>
+      <h3>Planning Efficiently</h3>
       <ul>
         <li>Book multiple events together so one schedule covers them all</li>
         <li>Choose off-peak times when possible</li>
         <li>Accurately estimate time needed to avoid overtime</li>
         <li>Consider annual contracts for frequent use</li>
-        <li>Factor in parking costs saved</li>
       </ul>
 
       <h2>Tax Considerations</h2>
@@ -273,7 +271,6 @@ const CorporateEventTransportation = () => {
         <li>Gather employee feedback</li>
         <li>Monitor on-time performance</li>
         <li>Assess overall satisfaction</li>
-        <li>Evaluate cost-effectiveness</li>
         <li>Document any issues for future planning</li>
       </ul>
 
@@ -283,7 +280,6 @@ const CorporateEventTransportation = () => {
       </p>
       <ul>
         <li>Consistent quality service</li>
-        <li>Preferred client pricing</li>
         <li>Priority booking</li>
         <li>Flexible terms for changing needs</li>
         <li>Dedicated account management</li>
@@ -291,7 +287,7 @@ const CorporateEventTransportation = () => {
 
       <h2>Final Recommendations</h2>
       <p>
-        Professional corporate transportation is an investment in your company's image, employee satisfaction, 
+        Professional corporate transportation supports your company's image, employee satisfaction, 
         and event success. By planning thoroughly and partnering with experienced Pittsburgh transportation 
         providers, you create memorable experiences that reflect positively on your organization.
       </p>

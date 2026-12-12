@@ -17,10 +17,10 @@ export function LatestArticles() {
   const latestPosts = [
     {
       title: "How Much Does a Party Bus Cost in Pittsburgh?",
-      excerpt: "Everything you need to know about party bus rental pricing in Pittsburgh, including factors that affect cost.",
+      excerpt: "How party bus quotes work in Pittsburgh: what decides your quote and what every booking includes.",
       image: pricingGuideImg,
       imageWebP: pricingGuideImgWebP,
-      category: "Pricing Guide",
+      category: "Booking Guide",
       date: "March 15, 2024",
       readTime: "8 min",
       slug: "party-bus-pricing-guide"

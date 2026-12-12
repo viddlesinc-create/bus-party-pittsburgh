@@ -41,12 +41,12 @@ export interface BlogPostData {
 const BLOG_POSTS: Record<string, BlogPostMeta> = {
   'party-bus-pricing-guide': {
     slug: 'party-bus-pricing-guide',
-    title: 'How Much Does a Party Bus Cost in Pittsburgh? Complete 2024 Guide',
-    description: 'Everything you need to know about party bus rental pricing in Pittsburgh, including hourly rates, package deals, and money-saving tips for your celebration.',
+    title: 'How Much Does a Party Bus Cost in Pittsburgh? How Quotes Work',
+    description: 'How party bus quotes work in Pittsburgh: what decides your quote, what every booking includes and what to have ready when you call.',
     image: '/blog-party-bus-pricing-guide.jpg',
     date: 'March 15, 2024',
     author: 'Pittsburgh Party Bus Team',
-    category: 'Pricing Guide',
+    category: 'Booking Guide',
     readTime: '8 min read',
   },
   'top-events-pittsburgh': {
@@ -132,7 +132,7 @@ const BLOG_POSTS: Record<string, BlogPostMeta> = {
   'accurate-party-bus-estimate': {
     slug: 'accurate-party-bus-estimate',
     title: 'How to Get an Accurate Party Bus Estimate Online',
-    description: 'Learn what information to provide when requesting party bus quotes to get the most accurate pricing estimates for your Pittsburgh event.',
+    description: 'Learn what information to provide when requesting party bus quotes to get the most accurate quote for your Pittsburgh event.',
     image: '/blog-online-party-bus-estimate.jpg',
     date: 'February 20, 2024',
     author: 'Pittsburgh Party Bus Team',
@@ -167,7 +167,7 @@ export const blogListLoader: LoaderFunction<BlogData> = async () => {
     totalPosts: allPosts.length,
     categories: [
       'All Posts',
-      'Pricing Guide',
+      'Booking Guide',
       'Event Planning',
       'Vehicle Guide',
       'Wedding Tips',

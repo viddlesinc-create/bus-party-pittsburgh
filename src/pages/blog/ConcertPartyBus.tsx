@@ -22,7 +22,7 @@ const ConcertPartyBus = () => {
       </p>
       <p>
         Explore our <Link to="/events" className="text-primary hover:underline">event transportation in Pittsburgh</Link> options 
-        and check <Link to="/pricing" className="text-primary hover:underline">party bus rental rates in Pittsburgh</Link> for group pricing.
+        and <Link to="/pricing" className="text-primary hover:underline">request a free concert party bus quote</Link> for your show.
       </p>
 
       <h2>The Party Bus Concert Advantage</h2>
@@ -240,12 +240,11 @@ const ConcertPartyBus = () => {
 
       <h2>Group Dynamics and Planning</h2>
 
-      <h3>Splitting Costs</h3>
+      <h3>One Vehicle for the Group</h3>
       <p>
-        <Link to="/pricing" className="text-primary hover:underline">Party bus rental rates</Link> are quoted per
-        booking and split evenly among 15-25 people, so compare your share against the parking, rideshares and
-        designated-driver hassle of everyone driving separately. View our complete <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> for 
-        detailed information.
+        A party bus carries 15-25 people together, which removes the parking, rideshares and
+        designated-driver hassle of everyone driving separately. <Link to="/pricing" className="text-primary hover:underline">Request a free quote</Link> for 
+        your concert date.
       </p>
 
       <h3>Coordinating Your Group</h3>

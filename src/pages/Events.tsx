@@ -165,7 +165,7 @@ const Events = () => {
             Looking for reliable event transportation in Pittsburgh? From intimate celebrations to grand occasions, 
             we provide luxury party bus rentals that make every event special. Our <Link to="/fleet" className="text-white hover:underline font-semibold">diverse fleet</Link> includes 
             vehicles perfect for any group size, and our professional service ensures your event runs smoothly. 
-            Learn about <Link to="/pricing" className="text-white hover:underline font-semibold">competitive pricing</Link> or 
+            <Link to="/pricing" className="text-white hover:underline font-semibold">Request a free quote</Link> or 
             read <Link to="/blog" className="text-white hover:underline font-semibold">planning tips</Link> on our blog.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -197,7 +197,7 @@ const Events = () => {
               professional chauffeurs and <Link to="/fleet" className="text-accent hover:underline font-semibold">luxury vehicles</Link>.
             </p>
             <p className="text-lg text-muted-foreground">
-              Get <Link to="/pricing" className="text-accent hover:underline font-semibold">instant pricing</Link> or 
+              Get a <Link to="/pricing" className="text-accent hover:underline font-semibold">free written quote</Link> or 
               read our <Link to="/blog" className="text-accent hover:underline font-semibold">event planning guides</Link> for expert tips.
             </p>
           </div>
@@ -280,7 +280,7 @@ const Events = () => {
               {
                 step: "1",
                 title: "Get Quote",
-                description: "Tell us about your event and get instant pricing",
+                description: "Tell us about your event and get a free written quote",
                 icon: Phone
               },
               {
@@ -449,8 +449,8 @@ const Events = () => {
             icon: Car
           },
           {
-            title: "Get Pricing",
-            description: "Transparent pricing and instant quotes for your Pittsburgh event transportation.",
+            title: "Get a Quote",
+            description: "Free written quotes for your Pittsburgh event transportation.",
             href: "/pricing",
             icon: DollarSign
           },

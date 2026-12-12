@@ -44,8 +44,8 @@ export const EXPERIENCE: Record<string, ExperienceContent> = {
   },
   pricing: {
     lessons: [
-      "The quotes that go wrong are the ones missing a detail at booking. Stops, timing and headcount are what move the number, so we would rather ask three more questions up front than revise a price later.",
-      "Booking the minimum to save money usually costs more. Groups that book three hours and extend to five pay the same hourly rate, but they spend the evening watching the clock.",
+      "The quotes that go wrong are the ones missing a detail at booking. Stops, timing and headcount are what shape the quote, so we would rather ask three more questions up front than revise it later.",
+      "Booking just the minimum usually backfires. Groups that book three hours and need five spend the evening watching the clock, and an extension on the night depends on the vehicle being free.",
     ],
   },
   events: {

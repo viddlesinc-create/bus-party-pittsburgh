@@ -630,7 +630,7 @@ const Fleet = () => {
               </CardContent>
             </Card>
 
-            {/* Pricing Summary Card */}
+            {/* Rental minimums card */}
             <Card className="border-border shadow-luxury bg-muted/30">
               <CardHeader className="text-center">
                 <div className="mx-auto mb-2 p-3 bg-hero-gradient rounded-full w-fit">
@@ -658,7 +658,7 @@ const Fleet = () => {
                   </div>
                 </div>
                 <Button variant="outline" className="w-full mt-6" asChild>
-                  <Link to="/pricing">How Pricing Works</Link>
+                  <Link to="/pricing">Get a Free Quote</Link>
                 </Button>
               </CardContent>
             </Card>
@@ -745,7 +745,7 @@ const Fleet = () => {
                   <CardTitle className="text-lg group-hover:text-primary transition-colors">Party Bus vs Limo: Which is Right for You?</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-muted-foreground text-sm">Compare party buses and limousines to find the perfect vehicle for your Pittsburgh event. Learn about capacity, amenities, and pricing differences.</p>
+                  <p className="text-muted-foreground text-sm">Compare party buses and limousines to find the perfect vehicle for your Pittsburgh event. Learn about capacity, amenities, and experience differences.</p>
                 </CardContent>
               </Card>
             </Link>
@@ -762,10 +762,10 @@ const Fleet = () => {
             <Link to="/blog/party-bus-pricing-guide" className="group">
               <Card className="h-full border-border shadow-card-custom hover:shadow-party transition-all duration-300">
                 <CardHeader>
-                  <CardTitle className="text-lg group-hover:text-primary transition-colors">Party Bus Pricing Guide</CardTitle>
+                  <CardTitle className="text-lg group-hover:text-primary transition-colors">How Party Bus Quotes Work</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-muted-foreground text-sm">Understand party bus rental costs in Pittsburgh. Learn what factors affect pricing.</p>
+                  <p className="text-muted-foreground text-sm">What decides a party bus quote in Pittsburgh and what every booking includes.</p>
                 </CardContent>
               </Card>
             </Link>
@@ -788,7 +788,7 @@ const Fleet = () => {
           <div className="grid md:grid-cols-4 gap-6">
             <Link to="/pricing" className="group">
               <div className="p-6 border border-border rounded-lg hover:border-primary hover:shadow-card-custom transition-all text-center">
-                <h3 className="font-bold text-lg mb-2 group-hover:text-primary">View Pricing →</h3>
+                <h3 className="font-bold text-lg mb-2 group-hover:text-primary">Get a Quote →</h3>
                 <p className="text-sm text-muted-foreground">How your quote is built</p>
               </div>
             </Link>

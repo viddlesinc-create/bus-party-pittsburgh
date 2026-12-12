@@ -12,7 +12,7 @@ const Navigation = () => {
     { name: "Fleet", href: "/fleet" },
     { name: "Events", href: "/events" },
     { name: "Locations", href: "/locations" },
-    { name: "Pricing", href: "/pricing" },
+    { name: "Get a Quote", href: "/pricing" },
     { name: "FAQs", href: "/faqs" },
     { name: "Blog", href: "/blog" },
     { name: "About", href: "/about" },
