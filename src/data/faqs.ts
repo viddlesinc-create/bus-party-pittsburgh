@@ -373,7 +373,7 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Can a party bus handle a Sewickley wedding?",
       answer:
-        "Yes. The usual plan is for the wedding party to ride together from where they get ready to the ceremony, on to photos and then to the reception, with a separate shuttle running guests between a hotel and the venue if needed. Pitt Party Bus has party buses that seat 22 to 30, a Denali SUV Limo for ten to fourteen, and 14 and 23 passenger shuttles for guest loops. Because some Sewickley venues and homes are on narrow or hilly roads, ask the venue where a full-size bus can stop and turn, and pass that on when you book. Many Pittsburgh couples finish photos at a city spot such as Point State Park before heading back for the reception.",
+        "Yes. The usual plan is for the wedding party to ride together from where they get ready to the ceremony, on to photos and then to the reception, with a separate shuttle running guests between a hotel and the venue if needed. Pitt Party Bus has party buses that seat 22 to 30, a Denali SUV Limo for up to fourteen, and 14 and 23 passenger shuttles for guest loops. Because some Sewickley venues and homes are on narrow or hilly roads, ask the venue where a full-size bus can stop and turn, and pass that on when you book. Many Pittsburgh couples finish photos at a city spot such as Point State Park before heading back for the reception.",
     },
     {
       question: "Which vehicle suits a Sewickley group?",
@@ -415,7 +415,7 @@ export const FLEET_FAQS: Faq[] = [
   {
     question: "How many passengers fit in a party bus?",
     answer:
-      "Across the Pitt Party Bus fleet, anywhere from two to thirty passengers. We operate thirteen vehicles in Pittsburgh: party buses at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers, Ford mini party buses at twelve and fourteen, a Denali SUV limo taking ten to fourteen, a Lincoln Town Car for two to six, luxury shuttles at fourteen and twenty-three, and Ford Expedition and Lincoln Continental private cars for smaller groups. The stated capacity is a seated capacity, so it assumes people sitting rather than standing. A useful rule when choosing: a vehicle at its nominal capacity in January, with everybody carrying a winter coat, feels considerably tighter than the same vehicle in June. If your headcount sits right on a boundary, take the larger vehicle.",
+      "Across the Pitt Party Bus fleet, anywhere from two to thirty passengers. We operate thirteen vehicles in Pittsburgh: party buses at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers, Ford mini party buses at twelve and fourteen, a Denali SUV limo for up to fourteen, a Lincoln Town Car for up to six, luxury shuttles at fourteen and twenty-three, and Ford Expedition and Lincoln Continental private cars for smaller groups. The stated capacity is a seated capacity, so it assumes people sitting rather than standing. A useful rule when choosing: a vehicle at its nominal capacity in January, with everybody carrying a winter coat, feels considerably tighter than the same vehicle in June. If your headcount sits right on a boundary, take the larger vehicle.",
   },
   {
     question: "What size party bus do I need for 10 people?",
@@ -534,7 +534,7 @@ export const FAQ_PAGE_FAQS: Faq[] = [
   {
     question: "What types of vehicles do you have?",
     answer:
-      "Pitt Party Bus operates thirteen vehicles in Pittsburgh, seating two to thirty passengers. Party buses come at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers. Ford mini party buses seat twelve and fourteen. For formal arrivals we run a Denali SUV limo taking ten to fourteen and a Lincoln Town Car for two to six. Luxury shuttles at fourteen and twenty-three passengers handle guest transport and corporate loops, where repeated runs matter more than party lighting. Ford Expedition and Lincoln Continental private cars cover executive and airport transfers. Every vehicle carries premium sound, LED lighting and climate control. The full list with photos and capacities is on our fleet page, and you are welcome to view any vehicle before booking.",
+      "Pitt Party Bus operates thirteen vehicles in Pittsburgh, seating two to thirty passengers. Party buses come at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers. Ford mini party buses seat twelve and fourteen. For formal arrivals we run a Denali SUV limo for up to fourteen and a Lincoln Town Car for up to six. Luxury shuttles at fourteen and twenty-three passengers handle guest transport and corporate loops, where repeated runs matter more than party lighting. Ford Expedition and Lincoln Continental private cars cover executive and airport transfers. Every vehicle carries premium sound, LED lighting and climate control. The full list with photos and capacities is on our fleet page, and you are welcome to view any vehicle before booking.",
   },
   {
     question: "What amenities are included in your party buses?",
