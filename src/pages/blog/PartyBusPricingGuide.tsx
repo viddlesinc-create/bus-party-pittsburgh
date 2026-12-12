@@ -2,181 +2,134 @@ import { Link } from "react-router-dom";
 import BlogPostLayout from "@/components/BlogPostLayout";
 import pricingGuideImg from "@/assets/blog-party-bus-pricing-guide.jpg";
 
+/*
+ * No prices of any kind on this site (owner's rule, Dec 2026): no dollar
+ * figures, hourly rates, rate comparisons between vehicles, tip percentages,
+ * surcharges or discounts. This post explains how a quote is put together and
+ * sends readers to call. The URL is kept because the post already ranks.
+ */
 const PartyBusPricingGuide = () => {
   return (
     <BlogPostLayout
-      title="How Much Does a Party Bus Cost in Pittsburgh? Complete Pricing Guide"
-      excerpt="Wondering how much a party bus costs in Pittsburgh? Learn what affects pricing, what is included, and how to plan a booking that fits your budget."
-      category="Pricing Guide"
+      title="How Much Does a Party Bus Cost in Pittsburgh? How Quotes Work"
+      excerpt="Why Pitt Party Bus quotes every Pittsburgh booking individually, what decides your quote, what every booking includes and what to have ready when you call."
+      category="Booking Guide"
       date="March 15, 2024"
-      readTime="8 min read"
+      readTime="6 min read"
       author="Pittsburgh Party Bus Team"
       image={pricingGuideImg}
     >
       <h2>How Much Does a Party Bus Cost in Pittsburgh?</h2>
       <p>
-        How much does a party bus cost in Pittsburgh? This is one of the most common questions we receive from customers 
-        planning celebrations in the Steel City. If you're looking for a <Link to="/" className="text-primary hover:underline">Pittsburgh party bus rental</Link>, 
-        understanding pricing is key. Party bus rental prices can vary significantly based on several factors, 
-        and this guide explains what drives the number so you can budget effectively for your celebration.
+        It is one of the most common questions we hear from groups planning a night out in the Steel City, and the
+        honest answer is that it depends on your trip. Pitt Party Bus does not publish prices on this site. Every{" "}
+        <Link to="/" className="text-primary hover:underline">Pittsburgh party bus rental</Link> is quoted
+        individually, in writing, for the exact date, vehicle and hours you need. This guide explains what goes into
+        that quote so you can plan your night and call with everything ready.
       </p>
       <p>
-        Ready to get started? <Link to="/pricing" className="text-primary hover:underline">See our party bus pricing in Pittsburgh</Link> for 
-        how your quote is built, or call for an exact figure.
+        Ready now? <Link to="/pricing" className="text-primary hover:underline">Request a free party bus quote</Link>{" "}
+        or call (412) 385-3877.
       </p>
 
-      <h2>How Party Bus Rental Prices Work in Pittsburgh</h2>
+      <h2>Why We Quote Every Booking Individually</h2>
       <p>
-        In Pittsburgh, we quote every party bus booking individually, because the hourly rate depends on the
-        vehicle size, the date and how many hours you need. Here's how our vehicle sizes break down:
+        A Saturday in prom season and a Tuesday in February are different bookings, and so are a 12 passenger mini
+        party bus and a 30 passenger bus. A single published figure would be wrong for most of the people reading it.
+        A quote built on your actual date, route and headcount is the only accurate one, so that is what we give.
       </p>
+
+      <h2>What Decides Your Quote</h2>
+
+      <h3>1. The Vehicle</h3>
+      <p>
+        Your real headcount decides the vehicle. Our <Link to="/fleet" className="text-primary hover:underline">fleet</Link>{" "}
+        runs from 12 and 14 passenger Ford mini party buses and a Denali SUV limo for up to 14, to party buses for 22,
+        24, 26, 28 and 30 passengers. Count everyone who will ride before you call, and we will recommend the vehicle
+        that fits rather than the biggest one available.
+      </p>
+
+      <h3>2. The Hours</h3>
+      <p>
+        The mini party buses and the Denali carry a 3-hour minimum and the party buses a 4-hour minimum. Most
+        weddings, proms and nights out take four to six hours once photos, dinner and a couple of stops are counted,
+        so plan on the time your event really takes rather than the minimum.
+      </p>
+
+      <h3>3. The Date</h3>
+      <p>
+        Friday and Saturday nights, prom season (April to June), wedding season (May to October) and New Year's Eve
+        book up first. Weekday and off-season dates have the most vehicle availability, so tell us if your date can move.
+      </p>
+
+      <h3>4. The Route</h3>
+      <p>
+        Your pickup address, every stop in order and where the night ends all shape the booking, because the time on
+        the road is part of it. Up to three stops are included in a standard booking.
+      </p>
+
+      <h2>What Every Booking Includes</h2>
       <ul>
-        <li><strong>Small Party Buses (8-15 passengers):</strong> lowest hourly rate, 3-hour minimum</li>
-        <li><strong>Medium Party Buses (16-25 passengers):</strong> mid-range hourly rate, 4-hour minimum</li>
-        <li><strong>Large Party Buses (26-30 passengers):</strong> highest hourly rate, 4-hour minimum</li>
+        <li>A professional chauffeur</li>
+        <li>Fuel, tolls and commercial insurance</li>
+        <li>Sound system and LED lighting on every vehicle, with leather seating on the mini buses and Denali</li>
+        <li>Ice, cups and cooler space, plus bottled water</li>
+        <li>Red carpet service</li>
+        <li>Up to three stops</li>
       </ul>
-
-      <h2>Key Factors That Affect Party Bus Pricing</h2>
-      
-      <h3>1. Group Size and Vehicle Capacity</h3>
       <p>
-        The number of passengers directly impacts the price. Larger vehicles cost more to operate and maintain, 
-        resulting in higher hourly rates. However, the per-person cost often decreases with larger groups, making 
-        it more economical for bigger parties.
+        Optional extras, such as decorations or a longer route, are listed in your written quote if you want them, so
+        nothing is added at the end of the night.
       </p>
 
-      <h3>2. Rental Duration</h3>
-      <p>
-        Most party bus companies in Pittsburgh have minimum rental periods, typically 3-4 hours. While hourly rates 
-        remain consistent, your total scales with the hours you book, so plan on the time your event really takes.
-      </p>
-
-      <h3>3. Day of the Week and Time</h3>
-      <p>
-        Friday and Saturday nights are in the highest demand and book up first. Weekday dates usually have more
-        vehicle availability, which gives you more options to choose from.
-      </p>
-
-      <h3>4. Seasonality</h3>
-      <p>
-        Pittsburgh's party bus prices fluctuate throughout the year:
-      </p>
+      <h2>What to Have Ready When You Call</h2>
       <ul>
-        <li><strong>Peak Season (April-October):</strong> Highest demand for weddings, proms, and outdoor events</li>
-        <li><strong>Holiday Season (November-December):</strong> Heavy demand for holiday parties and New Year's Eve</li>
-        <li><strong>Off-Season (January-March):</strong> The most availability and date flexibility</li>
+        <li>Event date, start time and end time</li>
+        <li>Number of passengers</li>
+        <li>Pickup address, every stop and the final drop-off</li>
+        <li>Type of event</li>
+        <li>Any special requests</li>
       </ul>
-
-      <h3>5. Amenities and Features</h3>
       <p>
-        Premium features add to the cost but enhance the experience:
-      </p>
-      <ul>
-        <li>State-of-the-art sound systems</li>
-        <li>LED lighting and dance floors</li>
-        <li>Bar areas and coolers</li>
-        <li>Flat-screen TVs and entertainment systems</li>
-        <li>Leather seating and luxury interiors</li>
-      </ul>
-
-      <h2>Additional Costs to Consider</h2>
-      
-      <h3>Gratuity and Service Charges</h3>
-      <p>
-        Gratuity for the driver is customarily 18-20%; some companies build it in and others do not. Some may add service fees or fuel 
-        surcharges, so always ask for a detailed quote that includes all costs.
+        Our guide to <Link to="/blog/accurate-party-bus-estimate" className="text-primary hover:underline">getting an
+        accurate party bus quote</Link> goes through each of these in more detail.
       </p>
 
-      <h3>Overtime Charges</h3>
-      <p>
-        Running over your scheduled time typically results in prorated hourly charges. These rates may be higher 
-        than your contracted hourly rate, so plan your schedule carefully.
-      </p>
+      <h2>Planning Tips</h2>
 
-      <h3>Cleaning Fees</h3>
-      <p>
-        Excessive mess or damage may result in additional cleaning fees. Most companies 
-        include standard cleaning in the base price.
-      </p>
-
-      <h2>Planning Tips for Party Bus Rentals</h2>
-      
       <h3>Book Early</h3>
       <p>
-        Reserve your party bus 2-3 months in advance for the best vehicle selection, especially for prom
-        weekends and Saturdays in wedding season.
-      </p>
-
-      <h3>Consider Off-Peak Times</h3>
-      <p>
-        Weekday events and Sunday rentals have more availability than prime Friday and Saturday nights.
-      </p>
-
-      <h3>Share Costs with Your Group</h3>
-      <p>
-        Splitting the quote evenly among passengers keeps each person's share simple, and nobody has to drive
-        or coordinate rideshares at the end of the night.
+        Reserve two to three months ahead for prom weekends and Saturdays in wedding season. Two to four weeks is
+        usually enough for other dates.
       </p>
 
       <h3>Right-Size Your Vehicle</h3>
       <p>
-        Book the vehicle that fits your real headcount. A bus one size too large costs more than it needs to,
-        and one size too small means a cramped night.
+        A bus one size too small means a cramped night, and one size too big is more vehicle than you need. Your real
+        headcount is the most useful number you can bring to the call.
       </p>
 
-      <h3>Be Flexible with Your Date</h3>
+      <h3>Book the Hours You Need</h3>
       <p>
-        If your event date is flexible, tell us when you call so we can show you every vehicle available.
+        If you think the night may run long, add the extra hour when you book. It is then confirmed in your quote from
+        the start and you are not watching the clock.
       </p>
 
-      <h2>What's Included in the Base Price?</h2>
-      <p>
-        A typical party bus rental in Pittsburgh includes:
-      </p>
-      <ul>
-        <li>Professional chauffeur service</li>
-        <li>Fuel costs within the service area</li>
-        <li>Standard cleaning</li>
-        <li>Basic vehicle amenities (sound system, lighting)</li>
-        <li>Commercial insurance and licensing</li>
-        <li>Complimentary water and ice</li>
-      </ul>
-
-      <h2>Getting an Accurate Quote</h2>
-      <p>
-        To receive the most accurate pricing estimate for your Pittsburgh party bus rental, be prepared to provide:
-      </p>
-      <ul>
-        <li>Event date and time</li>
-        <li>Number of passengers</li>
-        <li>Pickup and drop-off locations</li>
-        <li>Approximate duration needed</li>
-        <li>Type of event</li>
-        <li>Specific amenities or requests</li>
-      </ul>
-
-      <h2>Is a Party Bus Worth the Cost?</h2>
-      <p>
-        Whether it is worth it depends on your group, but these are the benefits people weigh most:
-      </p>
+      <h2>Why Groups Book a Party Bus</h2>
       <ul>
         <li>No designated driver needed</li>
-        <li>Group stays together throughout the event</li>
-        <li>No parking hassles at venues</li>
-        <li>Entertainment on the road</li>
-        <li>Professional service and peace of mind</li>
-        <li>Memorable experience that elevates your celebration</li>
+        <li>The group stays together all night</li>
+        <li>No parking at venues or stadiums</li>
+        <li>Music and lighting on the road</li>
+        <li>A professional chauffeur who knows Pittsburgh traffic</li>
       </ul>
 
-      <h2>Final Thoughts</h2>
+      <h2>Get Your Quote</h2>
       <p>
-        Party bus rental costs in Pittsburgh are an investment in your celebration's success. By understanding 
-        the pricing factors and planning strategically, you can find a luxury transportation solution that fits 
-        your budget and exceeds your expectations. Ready to book? Check our{" "}
-        <Link to="/events" className="text-primary hover:underline">event transportation in Pittsburgh</Link> options 
-        or view our <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> page 
-        to see how your quote is built. Book early, give us accurate details, and we will send an exact written
-        quote for your event.
+        Call (412) 385-3877 with your date, headcount and stops, or{" "}
+        <Link to="/pricing" className="text-primary hover:underline">request a free quote online</Link>, and we will
+        send a written quote for your exact trip. Still planning? See our{" "}
+        <Link to="/events" className="text-primary hover:underline">event transportation in Pittsburgh</Link> options.
       </p>
     </BlogPostLayout>
   );

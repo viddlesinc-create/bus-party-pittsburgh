@@ -7,9 +7,10 @@
  *   - every answer names "Pitt Party Bus" and "Pittsburgh"
  *   - no duplicate questions within a page
  *
- * No dollar amounts, deposit percentages or discount promises. Bookings are
- * fulfilled by a partner operator whose rates are quoted per booking, so the
- * site describes what drives the price and sends people to call for a quote.
+ * No pricing of any kind (owner's rule, Dec 2026): no dollar amounts, hourly
+ * rates, rate comparisons between vehicles, tip percentages, surcharges,
+ * discounts or fee lists. Every booking is quoted individually, so answers
+ * say what decides a quote and send people to call.
  * validate-seo.mjs fails the build on any dollar figure.
  */
 export interface Faq {
@@ -21,7 +22,7 @@ export const EVENTS_FAQS: Faq[] = [
   {
     question: "How many hours should I book a party bus for a wedding?",
     answer:
-      "Most Pittsburgh weddings book Pitt Party Bus for five to six hours, and the shape of the day decides it rather than the ceremony length. A typical booking covers getting the wedding party from the hotel to the ceremony, holding through photos at a spot like Point State Park or the North Shore, then running guests to the reception. If you want the bus for the send-off as well, add an hour or two at the back end. Because we quote hourly, an extra hour booked up front is a known cost rather than a surprise, and it is far simpler than booking a second vehicle later. Build in a buffer for photos running long, which they usually do. If your ceremony and reception share a venue, four hours often covers it comfortably.",
+      "Most Pittsburgh weddings book Pitt Party Bus for five to six hours, and the shape of the day decides it rather than the ceremony length. A typical booking covers getting the wedding party from the hotel to the ceremony, holding through photos at a spot like Point State Park or the North Shore, then running guests to the reception. If you want the bus for the send-off as well, add an hour or two at the back end. An extra hour booked up front is part of your written quote from the start, and it is far simpler than booking a second vehicle later. Build in a buffer for photos running long, which they usually do. If your ceremony and reception share a venue, four hours often covers it comfortably.",
   },
   {
     question: "Can one party bus handle both the wedding party and guests?",
@@ -41,12 +42,12 @@ export const EVENTS_FAQS: Faq[] = [
   {
     question: "Do you handle corporate events and conference transportation?",
     answer:
-      "Yes, and corporate bookings tend to be the most straightforward work Pitt Party Bus does in Pittsburgh, because the requirements are usually fixed in advance. Common jobs are shuttling attendees between a downtown hotel block and the David L. Lawrence Convention Center, moving a team from the office to a holiday party or a Pirates game, and running airport transfers for visiting executives. Our shuttles seat fourteen and twenty-three passengers, which covers most conference loops without needing a full party bus. Billing works the same as any other rental, quoted hourly by vehicle, and we can invoice a company rather than taking a card at the door. Give us the schedule and the headcount and we will tell you how many vehicles and how many loops it actually takes.",
+      "Yes, and corporate bookings tend to be the most straightforward work Pitt Party Bus does in Pittsburgh, because the requirements are usually fixed in advance. Common jobs are shuttling attendees between a downtown hotel block and the David L. Lawrence Convention Center, moving a team from the office to a holiday party or a Pirates game, and running airport transfers for visiting executives. Our shuttles seat fourteen and twenty-three passengers, which covers most conference loops without needing a full party bus. Quotes work the same as any other rental, built on the vehicle and the hours, and we can invoice a company rather than taking a card at the door. Give us the schedule and the headcount and we will tell you how many vehicles and how many loops it actually takes.",
   },
   {
     question: "What happens if our event runs longer than we booked?",
     answer:
-      "Tell the chauffeur as early in the night as you can and we will usually extend. Pitt Party Bus charges extensions at the same hourly rate as the original booking, so there is no penalty rate for running over in Pittsburgh, but availability is the real constraint: if the vehicle is booked for another group later that evening, we cannot hold it. That is why the timing matters more than the money. A group that mentions at nine o'clock that they might want an extra hour almost always gets it; a group that asks at midnight sometimes cannot. If you already suspect your event will run long, book the extra hour up front. It costs the same either way and removes the risk entirely, which for a wedding or milestone birthday is usually worth it.",
+      "Tell the chauffeur as early in the night as you can and we will usually extend. Availability is the real constraint: if the vehicle is booked for another group later that evening, we cannot hold it. That is why the timing matters so much. A group that mentions at nine o'clock that they might want an extra hour almost always gets it; a group that asks at midnight sometimes cannot. If you already suspect your event will run long, add the extra hour when you book. It is then confirmed in your written quote from the start and removes the risk entirely, which for a wedding or milestone birthday is usually worth it. The chauffeur can tell you on the night how much flexibility the schedule allows.",
   },
 ];
 
@@ -65,12 +66,12 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Is a party bus worth it downtown when everything is walkable?",
       answer:
-        "It depends entirely on the weather and the size of your group. For four people bar-hopping in the Cultural District on a mild evening, walking wins and Pitt Party Bus would tell you so. For fourteen people trying to get from a Downtown Pittsburgh hotel to a South Side restaurant, then to a show, then back across the river in February, one bus is dramatically less miserable than four rideshares booked at surge pricing three separate times. The break-even is usually around ten passengers or three or more stops. Add a Steelers or Penguins game to the night and the calculation shifts further, because parking downtown on an event night is both expensive and slow to leave. Tell us the itinerary and we will give you a straight answer.",
+        "It depends entirely on the weather and the size of your group. For four people bar-hopping in the Cultural District on a mild evening, walking wins and Pitt Party Bus would tell you so. For fourteen people trying to get from a Downtown Pittsburgh hotel to a South Side restaurant, then to a show, then back across the river in February, one bus is dramatically less miserable than four rideshares booked three separate times. The break-even is usually around ten passengers or three or more stops. Add a Steelers or Penguins game to the night and the calculation shifts further, because parking downtown on an event night is both expensive and slow to leave. Tell us the itinerary and we will give you a straight answer.",
     },
     {
       question: "How does game-day traffic affect a Downtown pickup?",
       answer:
-        "It adds time at the end, not the beginning, and planning around that is most of the job. Getting into Downtown Pittsburgh before a Steelers, Penguins or Pirates game is generally fine; getting off the North Shore afterwards is where an hour disappears, because the bridges bottleneck and everyone leaves at once. Pitt Party Bus builds this into the quote by suggesting a pickup point slightly away from the immediate stadium perimeter, which often saves more time than it costs in walking. We also recommend booking the return leg with an hour of slack rather than to the minute. If your group is happy to wait twenty minutes for the crowd to thin, the ride home is quicker and calmer than leaving the moment the whistle goes.",
+        "It adds time at the end, not the beginning, and planning around that is most of the job. Getting into Downtown Pittsburgh before a Steelers, Penguins or Pirates game is generally fine; getting off the North Shore afterwards is where an hour disappears, because the bridges bottleneck and everyone leaves at once. Pitt Party Bus builds this into the quote by suggesting a pickup point slightly away from the immediate stadium perimeter, which often saves more time than the short walk takes. We also recommend booking the return leg with an hour of slack rather than to the minute. If your group is happy to wait twenty minutes for the crowd to thin, the ride home is quicker and calmer than leaving the moment the whistle goes.",
     },
     {
       question: "Can we bring drinks on board for a Downtown night out?",
@@ -80,7 +81,7 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "What does a Downtown party bus rental cost for a night out?",
       answer:
-        "Pitt Party Bus quotes every Downtown booking individually, because the price depends on the vehicle you need and the number of hours rather than on a fixed menu. For Downtown Pittsburgh work the hours matter more than the distance, since you are not covering many miles between the Cultural District, Market Square and the Strip. A common booking is four to five hours on a Saturday evening for a group of around twenty, which usually means a mid-size bus. There is no per-mile surcharge inside our standard service area, and fuel, tolls, insurance and the chauffeur are included in the rate, so the figure in your written quote is the figure you pay before gratuity. Call with your date, headcount and stops and we will quote the exact amount, along with the vehicle that actually fits your group.",
+        "Pitt Party Bus quotes every Downtown booking individually, based on the vehicle you need, the date and the number of hours rather than a fixed menu, and we do not publish prices on the site. For Downtown Pittsburgh work the hours matter more than the distance, since you are not covering many miles between the Cultural District, Market Square and the Strip. A common booking is four to five hours on a Saturday evening for a group of around twenty, which usually means a mid-size bus. Fuel, tolls, insurance and the chauffeur are part of every booking, and everything is set out in your written quote before you commit. Call (412) 385-3877 with your date, headcount and stops and we will quote that exact trip, along with the vehicle that actually fits your group.",
     },
   ],
   oakland: [
@@ -97,7 +98,7 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Can students book a party bus for a formal or fraternity event?",
       answer:
-        "Yes, with the alcohol policy stated clearly up front. Pitt Party Bus runs student bookings in Oakland as dry vehicles, meaning no alcohol on board regardless of individual passengers' ages, and the chauffeur can end the trip if that is broken. Beyond that, student formals work like any other booking: a deposit holds the vehicle, we quote hourly depending on vehicle size, and a group of twenty-five can split a four-hour booking evenly so nobody is chasing rideshares around Pittsburgh at the end of the night. One practical note specific to student groups: nominate a single organizer who holds the booking and talks to the chauffeur. Twenty-five people trying to change the plan mid-trip is how a schedule falls apart.",
+        "Yes, with the alcohol policy stated clearly up front. Pitt Party Bus runs student bookings in Oakland as dry vehicles, meaning no alcohol on board regardless of individual passengers' ages, and the chauffeur can end the trip if that is broken. Beyond that, student formals work like any other booking: a deposit holds the vehicle, the quote depends on the vehicle and the hours, and a group of twenty-five rides together for the whole night so nobody is chasing rideshares around Pittsburgh at the end of it. One practical note specific to student groups: nominate a single organizer who holds the booking and talks to the chauffeur. Twenty-five people trying to change the plan mid-trip is how a schedule falls apart.",
     },
     {
       question: "How long does it take to get from Oakland to Downtown?",
@@ -107,7 +108,7 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "What size vehicle suits a typical Oakland group?",
       answer:
-        "For most Oakland bookings, something in the middle. Graduation family groups usually run eight to fourteen people, which fits a mini party bus or the Denali SUV limo comfortably, while student formals more often need the twenty-two to thirty passenger buses. Pitt Party Bus operates thirteen vehicles seating two to thirty passengers, so the honest answer depends on your headcount, but the common mistake is booking too small to save money and then discovering that fourteen people in a fourteen-passenger vehicle with coats and bags is tight. In Pittsburgh weather, coats are not optional for half the year. If you are between two sizes, take the larger one; the hourly difference is modest and the comfort difference across a four-hour evening is not.",
+        "For most Oakland bookings, something in the middle. Graduation family groups usually run eight to fourteen people, which fits a mini party bus or the Denali SUV limo comfortably, while student formals more often need the twenty-two to thirty passenger buses. Pitt Party Bus operates thirteen vehicles seating two to thirty passengers, so the honest answer depends on your headcount, but the common mistake is booking too small to save money and then discovering that fourteen people in a fourteen-passenger vehicle with coats and bags is tight. In Pittsburgh weather, coats are not optional for half the year. If you are between two sizes, take the larger one; the comfort difference across a four-hour evening is real.",
     },
   ],
   "south-side": [
@@ -119,7 +120,7 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Is a party bus a good option for a South Side bar crawl?",
       answer:
-        "It is close to the ideal use case, provided you plan the route. A South Side crawl in Pittsburgh usually means three or four venues spread along Carson and the surrounding streets, and Pitt Party Bus turns that into one vehicle holding your group, your coats and your drinks between stops rather than four rideshares booked at surge pricing at midnight. The real advantage is the end of the night: everyone leaves together from one place, and nobody drives. The rate is quoted by the hour and depends on the vehicle, so a five-hour Saturday for a group of twenty is easy to split evenly. The one thing to decide in advance is how long you want at each stop, because that sets the total hours.",
+        "It is close to the ideal use case, provided you plan the route. A South Side crawl in Pittsburgh usually means three or four venues spread along Carson and the surrounding streets, and Pitt Party Bus turns that into one vehicle holding your group, your coats and your drinks between stops rather than four rideshares booked at midnight. The real advantage is the end of the night: everyone leaves together from one place, and nobody drives. The quote depends on the vehicle and the hours, and a five-hour Saturday for a group of twenty is one of the most common bookings we run. The one thing to decide in advance is how long you want at each stop, because that sets the total hours.",
     },
     {
       question: "How does parking work near Station Square and Mt Washington?",
@@ -129,24 +130,24 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "What is the latest you will run on a South Side booking?",
       answer:
-        "Late, but it needs to be in the booking rather than decided at one in the morning. Pitt Party Bus operates around the clock, so a South Side night running until bar close is entirely normal work for us in Pittsburgh. The constraint is the same one that applies to every extension: if the vehicle is committed to another group the following morning, we cannot simply keep going. Groups that book through to two or three o'clock up front always get the time; groups that ask on the night sometimes cannot. Because we charge the same hourly rate either way, there is no financial reason to under-book. Decide your realistic end time when you reserve, and add an hour if the group is large.",
+        "Late, but it needs to be in the booking rather than decided at one in the morning. Pitt Party Bus operates around the clock, so a South Side night running until bar close is entirely normal work for us in Pittsburgh. The constraint is the same one that applies to every extension: if the vehicle is committed to another group the following morning, we cannot simply keep going. Groups that book through to two or three o'clock up front always get the time; groups that ask on the night sometimes cannot. Booking the time you really need up front is always the safer choice. Decide your realistic end time when you reserve, and add an hour if the group is large.",
     },
     {
       question: "How many people can I fit for a South Side birthday?",
       answer:
-        "Anywhere from two to thirty, and the South Side is where the larger vehicles earn their keep. Pitt Party Bus runs thirteen vehicles, including twenty-two, twenty-four, twenty-six, twenty-eight and thirty passenger party buses, plus mini buses at twelve and fourteen for smaller groups. For a Pittsburgh birthday crawl the practical guidance is to size for the number who will actually still be with you at the last stop, not the number on the invitation, which is usually smaller. Also account for coats: a bus at nominal capacity in January is noticeably tighter than the same bus in June. If you are between sizes, the larger vehicle costs modestly more per hour and makes a five-hour night considerably more comfortable.",
+        "Anywhere from two to thirty, and the South Side is where the larger vehicles earn their keep. Pitt Party Bus runs thirteen vehicles, including twenty-two, twenty-four, twenty-six, twenty-eight and thirty passenger party buses, plus mini buses at twelve and fourteen for smaller groups. For a Pittsburgh birthday crawl the practical guidance is to size for the number who will actually still be with you at the last stop, not the number on the invitation, which is usually smaller. Also account for coats: a bus at nominal capacity in January is noticeably tighter than the same bus in June. If you are between sizes, the larger vehicle makes a five-hour night considerably more comfortable.",
     },
   ],
   "north-hills": [
     {
       question: "Do you serve Cranberry Township and Wexford?",
       answer:
-        "Yes — Cranberry, Wexford, McCandless, Pine Township, Ross Township and Allison Park are all inside the standard Pitt Party Bus service area, with no per-mile surcharge for reaching them. The North Hills is one of our steadier corridors, largely because it is far enough from Downtown Pittsburgh that driving in and parking is a genuine nuisance, and close enough that a bus makes the trip in half an hour. Typical bookings are wedding parties heading to city venues, groups going to Acrisure Stadium or PNC Park on a game day, and Christmas-season nights out. If your pickup is further north than Cranberry, tell us the address when you ask for a quote and we will confirm whether it is inside the standard area before you commit.",
+        "Yes — Cranberry, Wexford, McCandless, Pine Township, Ross Township and Allison Park are all inside the standard Pitt Party Bus service area. The North Hills is one of our steadier corridors, largely because it is far enough from Downtown Pittsburgh that driving in and parking is a genuine nuisance, and close enough that a bus makes the trip in half an hour. Typical bookings are wedding parties heading to city venues, groups going to Acrisure Stadium or PNC Park on a game day, and Christmas-season nights out. If your pickup is further north than Cranberry, tell us the address when you ask for a quote and we will confirm whether it is inside the standard area before you commit.",
     },
     {
       question: "How long is the drive from the North Hills to Downtown?",
       answer:
-        "Roughly thirty minutes without traffic, and up to an hour when I-79 or 279 is congested. That gap is the single most useful thing to plan around for a North Hills booking. Pitt Party Bus builds the return leg of Pittsburgh game-day and event trips with real slack, because the North Shore empties slowly and the tunnels and bridges compound it. For a wedding, we generally recommend leaving Cranberry or Wexford ninety minutes before the ceremony start rather than the sixty minutes a mapping app suggests, which costs one extra hour of rental and removes the most common cause of a late wedding party. If your event has a hard start time, tell us what it is and we will work backwards from it.",
+        "Roughly thirty minutes without traffic, and up to an hour when I-79 or 279 is congested. That gap is the single most useful thing to plan around for a North Hills booking. Pitt Party Bus builds the return leg of Pittsburgh game-day and event trips with real slack, because the North Shore empties slowly and the tunnels and bridges compound it. For a wedding, we generally recommend leaving Cranberry or Wexford ninety minutes before the ceremony start rather than the sixty minutes a mapping app suggests, which adds one hour to the booking and removes the most common cause of a late wedding party. If your event has a hard start time, tell us what it is and we will work backwards from it.",
     },
     {
       question: "Is a party bus worth it compared with driving and parking?",
@@ -156,24 +157,24 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Can you do multiple pickups across the North Hills?",
       answer:
-        "Yes, and it is common, but each extra stop costs time and time is what you are buying. Pitt Party Bus can collect a group across Cranberry, Wexford and McCandless on the way into Pittsburgh, and for a wedding party spread across the North Hills that is often the right call. The practical limit is about three pickups before the first people on board have been sitting for forty minutes. Beyond that, a single meeting point — usually a shopping centre lot with room to manoeuvre — works better for everyone. Our standard booking includes up to three stops, with additional stops charged at a modest flat fee, so the cost stays predictable. Send us the addresses and we will sequence them sensibly.",
+        "Yes, and it is common, but each extra stop costs time and time is what you are buying. Pitt Party Bus can collect a group across Cranberry, Wexford and McCandless on the way into Pittsburgh, and for a wedding party spread across the North Hills that is often the right call. The practical limit is about three pickups before the first people on board have been sitting for forty minutes. Beyond that, a single meeting point — usually a shopping centre lot with room to manoeuvre — works better for everyone. Our standard booking includes up to three stops, and additional stops are added to your written quote, so the plan is settled before the day. Send us the addresses and we will sequence them sensibly.",
     },
     {
       question: "What vehicles work best for a North Hills wedding?",
       answer:
-        "For the wedding party itself, a mid-size bus in the twenty-two to twenty-six passenger range is the usual answer, because it holds the party plus dresses, suit bags and a photographer without anyone being wedged in. For guest shuttles between a North Hills hotel block and a Pittsburgh venue, our fourteen and twenty-three passenger luxury shuttles do the repeated loops more comfortably and cheaply than a party bus would. Pitt Party Bus operates thirteen vehicles seating two to thirty passengers, so most weddings use either one bus in shifts or a bus plus a shuttle. Give us the wedding party size, the guest count and both addresses and we will tell you which of the two actually costs less for your day.",
+        "For the wedding party itself, a mid-size bus in the twenty-two to twenty-six passenger range is the usual answer, because it holds the party plus dresses, suit bags and a photographer without anyone being wedged in. For guest shuttles between a North Hills hotel block and a Pittsburgh venue, our fourteen and twenty-three passenger luxury shuttles are built for repeated loops in a way a party bus is not. Pitt Party Bus operates thirteen vehicles seating two to thirty passengers, so most weddings use either one bus in shifts or a bus plus a shuttle. Give us the wedding party size, the guest count and both addresses and we will tell you which of the two actually fits your day.",
     },
   ],
   "south-hills": [
     {
       question: "Which South Hills communities do you cover?",
       answer:
-        "Mt Lebanon, Upper St Clair, Peters Township, McMurray, Bethel Park and Canonsburg are all within the standard Pitt Party Bus service area, along with the surrounding communities on that side of Pittsburgh. There is no per-mile surcharge for reaching any of them. The South Hills generates a lot of wedding and prom work for us, partly because the school and country club calendars cluster tightly and partly because the drive into the city through the Liberty Tunnel is exactly the kind of trip nobody wants to make in formal wear in their own car. If your address sits further out than Canonsburg, mention it when you request a quote and we will confirm coverage before you place a deposit.",
+        "Mt Lebanon, Upper St Clair, Peters Township, McMurray, Bethel Park and Canonsburg are all within the standard Pitt Party Bus service area, along with the surrounding communities on that side of Pittsburgh. The South Hills generates a lot of wedding and prom work for us, partly because the school and country club calendars cluster tightly and partly because the drive into the city through the Liberty Tunnel is exactly the kind of trip nobody wants to make in formal wear in their own car. If your address sits further out than Canonsburg, mention it when you request a quote and we will confirm coverage before you place a deposit.",
     },
     {
       question: "How does the Liberty Tunnel affect timing from the South Hills?",
       answer:
-        "It is the single biggest variable on any South Hills booking, and it is worth planning around rather than hoping. The Liberty Tunnel can move a group from Mt Lebanon into Downtown Pittsburgh in about twenty minutes, or it can add half an hour when it backs up, which it does reliably at rush hour and after events. Pitt Party Bus routes around it via the West End or Banksville when we can see it is stacked, but the safest planning approach is simply leaving earlier for anything with a fixed start time. For weddings we generally recommend building in an extra thirty minutes. It costs a fraction of an hour's rental and it is the difference between arriving relaxed and arriving apologising.",
+        "It is the single biggest variable on any South Hills booking, and it is worth planning around rather than hoping. The Liberty Tunnel can move a group from Mt Lebanon into Downtown Pittsburgh in about twenty minutes, or it can add half an hour when it backs up, which it does reliably at rush hour and after events. Pitt Party Bus routes around it via the West End or Banksville when we can see it is stacked, but the safest planning approach is simply leaving earlier for anything with a fixed start time. For weddings we generally recommend building in an extra thirty minutes. It is a small part of the booking and it is the difference between arriving relaxed and arriving apologising.",
     },
     {
       question: "Do you handle South Hills prom transportation?",
@@ -183,12 +184,12 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Can we use a party bus for a South Hills winery or brewery tour?",
       answer:
-        "Yes, and it is one of the better uses of a bus in this part of Pittsburgh, because the stops are spread out and the whole point is that nobody drives. A typical South Hills tour runs four to six hours across three or four stops heading south and west toward Washington County. Pitt Party Bus quotes hourly depending on the vehicle, and our standard booking includes up to three stops with additional stops priced in your quote, so a fourth or fifth venue is a known cost rather than a negotiation on the day. Passengers twenty-one and over may bring drinks for the ride between stops; we supply ice, cups and cooler space.",
+        "Yes, and it is one of the better uses of a bus in this part of Pittsburgh, because the stops are spread out and the whole point is that nobody drives. A typical South Hills tour runs four to six hours across three or four stops heading south and west toward Washington County. Pitt Party Bus quotes each tour on the vehicle and the hours, and our standard booking includes up to three stops with additional stops added to your written quote, so a fourth or fifth venue is planned rather than negotiated on the day. Passengers twenty-one and over may bring drinks for the ride between stops; we supply ice, cups and cooler space.",
     },
     {
       question: "What does a South Hills booking typically cost?",
       answer:
-        "Most South Hills bookings with Pitt Party Bus land between four and six hours, and the price is set by the vehicle and those hours, with fuel, tolls, insurance and the chauffeur included in the rate. A wedding party of twenty usually needs a mid-size bus for around five hours; a smaller family group often fits the Denali SUV limo for four. There is no per-mile charge for Mt Lebanon, Upper St Clair, Peters Township or Bethel Park, so the distance into Pittsburgh does not change the price — only the hours and the vehicle do. Gratuity of eighteen to twenty percent is customary and not included. Tell us your date, group size and stops and we will send an exact written quote.",
+        "Pitt Party Bus quotes every South Hills booking individually, and most land between four and six hours. The quote is built on the vehicle, the date and those hours, with fuel, tolls, insurance and the chauffeur part of every booking. A wedding party of twenty usually needs a mid-size bus for around five hours; a smaller family group often fits the Denali SUV limo for four. The drive in from Mt Lebanon, Upper St Clair, Peters Township or Bethel Park is part of the booking time, so allow for the Liberty Tunnel when you plan the hours. We do not publish prices on the site, because a quote built on your actual date and route is the only accurate one. Tell us your date, group size and stops and we will send an exact written quote.",
     },
   ],
   wexford: [
@@ -222,7 +223,7 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "How long is the ride from Mt. Lebanon to Downtown Pittsburgh?",
       answer:
-        "Around twenty minutes through the Liberty Tunnel when traffic is light, and half an hour or more longer when the tunnel backs up, which it does at rush hour and after big events. Pitt Party Bus routes Mt. Lebanon groups through the West End or Banksville when the tunnel is stacked, but the dependable fix is leaving earlier for anything with a fixed start, such as a show, a game or a dinner reservation. Because the booking is by the hour from pickup to drop-off, that buffer costs a fraction of the night, and it is the difference between arriving relaxed and arriving late. Tell us the time your group must be in Pittsburgh when you call, and we will set the Mt. Lebanon pickup to fit.",
+        "Around twenty minutes through the Liberty Tunnel when traffic is light, and half an hour or more longer when the tunnel backs up, which it does at rush hour and after big events. Pitt Party Bus routes Mt. Lebanon groups through the West End or Banksville when the tunnel is stacked, but the dependable fix is leaving earlier for anything with a fixed start, such as a show, a game or a dinner reservation. The booking runs from pickup to drop-off, so that buffer is a small part of the night, and it is the difference between arriving relaxed and arriving late. Tell us the time your group must be in Pittsburgh when you call, and we will set the Mt. Lebanon pickup to fit.",
     },
     {
       question: "Can the bus pick up in Uptown Mt. Lebanon on Washington Road?",
@@ -254,7 +255,7 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Is Cranberry inside your normal service area?",
       answer:
-        "Yes. Cranberry Township is part of the North Hills corridor, which is inside the standard Pitt Party Bus service area along with Wexford, Pine, McCandless and Allison Park, and there is no per-mile charge for reaching it. What changes a Cranberry quote is what changes any Pittsburgh quote: the vehicle, the date and the number of hours. Being farther north means more of the night is spent on the road, so a group that wants three or four hours in the city usually books five or six in total. Call (412) 385-3877 with the date, the headcount and every address, including where the night ends, and we will quote that exact trip in writing before you book.",
+        "Yes. Cranberry Township is part of the North Hills corridor, which is inside the standard Pitt Party Bus service area along with Wexford, Pine, McCandless and Allison Park. What changes a Cranberry quote is what changes any Pittsburgh quote: the vehicle, the date and the number of hours. Being farther north means more of the night is spent on the road, so a group that wants three or four hours in the city usually books five or six in total. Call (412) 385-3877 with the date, the headcount and every address, including where the night ends, and we will quote that exact trip in writing before you book.",
     },
     {
       question: "Do you run prom transportation for Seneca Valley students?",
@@ -269,14 +270,14 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Can you take a Cranberry group to a Penguins or Steelers game?",
       answer:
-        "Yes. Game days are one of the best uses of a bus from Cranberry, because the drive to the North Shore or to PPG Paints Arena is long enough that nobody wants to be the driver, and event parking is charged per car. Pitt Party Bus picks the group up in Cranberry, drops everyone near the venue, waits during the game and brings everyone home. Passengers twenty-one and over may bring their own drinks for the ride, and we supply ice, cups and cooler space. Traffic heading back north on I-279 and I-79 after a Pittsburgh game is heavy, so build slack into the return leg. Four to five hours covers most games, and an extra hour is cheap insurance for overtime.",
+        "Yes. Game days are one of the best uses of a bus from Cranberry, because the drive to the North Shore or to PPG Paints Arena is long enough that nobody wants to be the driver, and event parking is charged per car. Pitt Party Bus picks the group up in Cranberry, drops everyone near the venue, waits during the game and brings everyone home. Passengers twenty-one and over may bring their own drinks for the ride, and we supply ice, cups and cooler space. Traffic heading back north on I-279 and I-79 after a Pittsburgh game is heavy, so build slack into the return leg. Four to five hours covers most games, and an extra hour is good insurance for overtime.",
     },
   ],
   monroeville: [
     {
       question: "How long is the ride from Monroeville to Downtown Pittsburgh?",
       answer:
-        "About twenty-five minutes on the Parkway East when it is moving, and much longer when the Squirrel Hill Tunnel backs up, which it does at rush hour and on busy weekend nights. That tunnel is the single biggest variable on any Monroeville booking into Pittsburgh. Pitt Party Bus watches traffic and chooses the route on the night, but the reliable fix is leaving earlier for anything with a fixed start, such as a concert at PPG Paints Arena or a dinner reservation. The booking is by the hour from pickup to drop-off, so a little buffer costs a fraction of the night. Tell us when your group has to arrive, and we will set the Monroeville pickup to match.",
+        "About twenty-five minutes on the Parkway East when it is moving, and much longer when the Squirrel Hill Tunnel backs up, which it does at rush hour and on busy weekend nights. That tunnel is the single biggest variable on any Monroeville booking into Pittsburgh. Pitt Party Bus watches traffic and chooses the route on the night, but the reliable fix is leaving earlier for anything with a fixed start, such as a concert at PPG Paints Arena or a dinner reservation. The booking runs from pickup to drop-off, so a little buffer is a small part of the night. Tell us when your group has to arrive, and we will set the Monroeville pickup to match.",
     },
     {
       question: "Do you run prom transportation for Gateway High School?",
@@ -303,7 +304,7 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "How long is the ride from Bethel Park to Downtown Pittsburgh?",
       answer:
-        "Around twenty-five to thirty minutes when traffic is light, and longer when the Liberty Tunnel backs up at rush hour or after a big event. From Bethel Park, the route north runs on Route 19 or through Castle Shannon toward the tunnel, and Pitt Party Bus can route through the West End when the tunnel is stacked. The dependable fix is leaving earlier for anything with a fixed start, such as a show, a game or a dinner reservation. The booking runs by the hour from pickup to drop-off, so the buffer costs a fraction of the night. Tell us the time your group has to be in Pittsburgh when you call, and we will set the Bethel Park pickup to fit.",
+        "Around twenty-five to thirty minutes when traffic is light, and longer when the Liberty Tunnel backs up at rush hour or after a big event. From Bethel Park, the route north runs on Route 19 or through Castle Shannon toward the tunnel, and Pitt Party Bus can route through the West End when the tunnel is stacked. The dependable fix is leaving earlier for anything with a fixed start, such as a show, a game or a dinner reservation. The booking runs from pickup to drop-off, so the buffer is a small part of the night. Tell us the time your group has to be in Pittsburgh when you call, and we will set the Bethel Park pickup to fit.",
     },
     {
       question: "Do you run prom transportation for Bethel Park High School?",
@@ -318,7 +319,7 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Is Bethel Park inside your normal service area?",
       answer:
-        "Yes. Bethel Park is one of the South Hills communities inside the standard Pitt Party Bus service area, along with Mt. Lebanon, Upper St. Clair and Peters Township, and there is no per-mile charge for reaching it. What changes a Bethel Park quote is the vehicle, the date and the number of hours, because the booking is by the hour from pickup to drop-off. Groups heading into Pittsburgh spend part of the booking on the drive, so a night out usually books four to five hours in total. Call (412) 385-3877 with the date, the headcount and every address, and we will quote the exact trip in writing. The quote includes the chauffeur, fuel, tolls, insurance and up to three stops.",
+        "Yes. Bethel Park is one of the South Hills communities inside the standard Pitt Party Bus service area, along with Mt. Lebanon, Upper St. Clair and Peters Township. What changes a Bethel Park quote is the vehicle, the date and the number of hours, because the booking is by the hour from pickup to drop-off. Groups heading into Pittsburgh spend part of the booking on the drive, so a night out usually books four to five hours in total. Call (412) 385-3877 with the date, the headcount and every address, and we will quote the exact trip in writing. The quote includes the chauffeur, fuel, tolls, insurance and up to three stops.",
     },
     {
       question: "Where can the bus pick up a group in Bethel Park?",
@@ -330,12 +331,12 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Can you pick up at Pittsburgh International Airport?",
       answer:
-        "Yes. Pitt Party Bus runs airport pickups and drop-offs at Pittsburgh International Airport in Moon Township, for wedding guests flying in, business groups heading to a hotel and bachelor or bachelorette parties starting the weekend. Airport pickups are priced in your written quote, so the cost is known before you book. Give us the airline, the flight number and the arrival time so the pickup can be planned around the flight. Tell us how many bags the group has as well as how many people, because luggage takes space, and a group with suitcases may need one size up. For a group arriving on several flights, it is usually simpler to meet at one time than to make repeat runs.",
+        "Yes. Pitt Party Bus runs airport pickups and drop-offs at Pittsburgh International Airport in Moon Township, for wedding guests flying in, business groups heading to a hotel and bachelor or bachelorette parties starting the weekend. Airport pickups are set out in your written quote before you book. Give us the airline, the flight number and the arrival time so the pickup can be planned around the flight. Tell us how many bags the group has as well as how many people, because luggage takes space, and a group with suitcases may need one size up. For a group arriving on several flights, it is usually simpler to meet at one time than to make repeat runs.",
     },
     {
       question: "How long is the ride from Moon or Robinson to Downtown Pittsburgh?",
       answer:
-        "From Robinson, about twenty minutes on the Parkway West when it is moving, and from Moon or the airport about half an hour. The Fort Pitt Tunnel is the bottleneck. Inbound traffic stacks up before the tunnel at rush hour and before big events, and once through it, the Fort Pitt Bridge drops you straight into Downtown Pittsburgh. Pitt Party Bus watches traffic and chooses the timing on the night, but the reliable fix is leaving earlier for anything with a fixed start. The booking is by the hour from pickup to drop-off, so a buffer costs a fraction of the night. Tell us when your group has to arrive, and we will set the pickup to match.",
+        "From Robinson, about twenty minutes on the Parkway West when it is moving, and from Moon or the airport about half an hour. The Fort Pitt Tunnel is the bottleneck. Inbound traffic stacks up before the tunnel at rush hour and before big events, and once through it, the Fort Pitt Bridge drops you straight into Downtown Pittsburgh. Pitt Party Bus watches traffic and chooses the timing on the night, but the reliable fix is leaving earlier for anything with a fixed start. The booking runs from pickup to drop-off, so a buffer is a small part of the night. Tell us when your group has to arrive, and we will set the pickup to match.",
     },
     {
       question: "Do you run prom transportation for Moon Area and Montour students?",
@@ -350,14 +351,14 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Can we start a night out at Robinson Town Centre or Settlers Ridge?",
       answer:
-        "Yes. Robinson Town Centre, The Mall at Robinson and Settlers Ridge all sit along the Parkway West corridor with large lots, which makes them easy meeting points for a group coming from Robinson, Moon, Kennedy and North Fayette. Those lots belong to the properties, so check with them before using one as a gathering spot, and tell Pitt Party Bus the entrance you will use. From there, a typical night heads through the Fort Pitt Tunnel to the South Side, the Strip District or a show in Downtown Pittsburgh, and ends with everyone dropped home. Up to three stops are included and extra stops are priced in your quote. List every stop in order when you book, because each one uses booked time.",
+        "Yes. Robinson Town Centre, The Mall at Robinson and Settlers Ridge all sit along the Parkway West corridor with large lots, which makes them easy meeting points for a group coming from Robinson, Moon, Kennedy and North Fayette. Those lots belong to the properties, so check with them before using one as a gathering spot, and tell Pitt Party Bus the entrance you will use. From there, a typical night heads through the Fort Pitt Tunnel to the South Side, the Strip District or a show in Downtown Pittsburgh, and ends with everyone dropped home. Up to three stops are included and extra stops are added to your written quote. List every stop in order when you book, because each one uses booked time.",
     },
   ],
   sewickley: [
     {
       question: "How long is the ride from Sewickley to Downtown Pittsburgh?",
       answer:
-        "About twenty-five to thirty minutes along Ohio River Boulevard when traffic is light, and longer at rush hour or when there is a game on the North Shore, which sits on the way into Pittsburgh. Pitt Party Bus chooses the route on the night, but the dependable fix is leaving earlier for anything with a fixed start, such as a show, a game or a dinner reservation. The booking is by the hour from pickup to drop-off, so that buffer costs a fraction of the night. For the airport or anything in Moon Township, the Sewickley Bridge takes a group across the Ohio River and makes that trip short. Tell us when your group has to arrive and we will set the pickup to match.",
+        "About twenty-five to thirty minutes along Ohio River Boulevard when traffic is light, and longer at rush hour or when there is a game on the North Shore, which sits on the way into Pittsburgh. Pitt Party Bus chooses the route on the night, but the dependable fix is leaving earlier for anything with a fixed start, such as a show, a game or a dinner reservation. The booking runs from pickup to drop-off, so that buffer is a small part of the night. For the airport or anything in Moon Township, the Sewickley Bridge takes a group across the Ohio River and makes that trip short. Tell us when your group has to arrive and we will set the pickup to match.",
     },
     {
       question: "Can the bus pick up in Sewickley Village on Beaver Street?",
@@ -372,7 +373,7 @@ export const LOCATION_FAQS: Record<string, Faq[]> = {
     {
       question: "Can a party bus handle a Sewickley wedding?",
       answer:
-        "Yes. The usual plan is for the wedding party to ride together from where they get ready to the ceremony, on to photos and then to the reception, with a separate shuttle running guests between a hotel and the venue if needed. Pitt Party Bus has party buses that seat 22 to 30, a Denali SUV Limo for ten to fourteen, and 14 and 23 passenger shuttles for guest loops. Because some Sewickley venues and homes are on narrow or hilly roads, ask the venue where a full-size bus can stop and turn, and pass that on when you book. Many Pittsburgh couples finish photos at a city spot such as Point State Park before heading back for the reception.",
+        "Yes. The usual plan is for the wedding party to ride together from where they get ready to the ceremony, on to photos and then to the reception, with a separate shuttle running guests between a hotel and the venue if needed. Pitt Party Bus has party buses that seat 22 to 30, a Denali SUV Limo for up to fourteen, and 14 and 23 passenger shuttles for guest loops. Because some Sewickley venues and homes are on narrow or hilly roads, ask the venue where a full-size bus can stop and turn, and pass that on when you book. Many Pittsburgh couples finish photos at a city spot such as Point State Park before heading back for the reception.",
     },
     {
       question: "Which vehicle suits a Sewickley group?",
@@ -386,7 +387,7 @@ export const HOME_FAQS: Faq[] = [
   {
     question: "How much does a party bus cost in Pittsburgh?",
     answer:
-      "It depends on three things, and Pitt Party Bus quotes each booking individually rather than publishing a rate card. The first is vehicle size: a mini party bus for eight to twelve passengers costs less per hour than the largest buses, which carry up to thirty. The second is hours: smaller vehicles carry a three-hour minimum and larger buses a four-hour minimum, and most Pittsburgh evenings run four to six hours. The third is the date, because peak Saturdays, prom season and wedding season book up first. Fuel, tolls, insurance and the chauffeur are included in the rate, and there is no per-mile charge inside our standard service area, so the quote you get is the amount you pay before gratuity. Gratuity of eighteen to twenty percent is customary and is not built in. Call with your date and headcount for an exact figure.",
+      "Pitt Party Bus quotes each booking individually and does not publish prices on the site, because three things decide every quote. The first is the vehicle: a 12 or 14 passenger mini party bus, the Denali SUV limo, or a party bus for twenty-two to thirty passengers, matched to your real headcount. The second is hours: smaller vehicles carry a three-hour minimum and larger buses a four-hour minimum, and most Pittsburgh evenings run four to six hours. The third is the date, because peak Saturdays, prom season and wedding season book up first. Fuel, tolls, insurance and the chauffeur are part of every booking, and everything is set out in a written quote before you pay anything. Call (412) 385-3877 with your date, headcount and stops and we will quote that exact trip.",
   },
   {
     question: "How far in advance should I book a party bus in Pittsburgh?",
@@ -396,7 +397,7 @@ export const HOME_FAQS: Faq[] = [
   {
     question: "What areas do you serve in Pittsburgh?",
     answer:
-      "Pitt Party Bus serves Pittsburgh and the surrounding Allegheny County area with no per-mile surcharge. That covers the city neighbourhoods — Downtown, Oakland, the South Side, Shadyside, Squirrel Hill, the Strip District, Lawrenceville and the North Shore — as well as the North Hills communities of Cranberry, Wexford, McCandless, Ross Township and Allison Park, and the South Hills communities of Mt Lebanon, Upper St Clair, Peters Township, Bethel Park and Canonsburg. We also run east to Monroeville, Murrysville and Greensburg, and west to Moon Township, Robinson and Sewickley, including Pittsburgh International Airport. Trips beyond that standard area are quoted case by case rather than refused. If you are not sure whether your pickup address is inside the standard area, give it to us when you request a quote and we will confirm before you pay a deposit.",
+      "Pitt Party Bus serves Pittsburgh and the surrounding Allegheny County area. That covers the city neighbourhoods — Downtown, Oakland, the South Side, Shadyside, Squirrel Hill, the Strip District, Lawrenceville and the North Shore — as well as the North Hills communities of Cranberry, Wexford, McCandless, Ross Township and Allison Park, and the South Hills communities of Mt Lebanon, Upper St Clair, Peters Township, Bethel Park and Canonsburg. We also run east to Monroeville, Murrysville and Greensburg, and west to Moon Township, Robinson and Sewickley, including Pittsburgh International Airport. Trips beyond that standard area are quoted case by case rather than refused. If you are not sure whether your pickup address is inside the standard area, give it to us when you request a quote and we will confirm before you pay a deposit.",
   },
   {
     question: "Can we bring alcohol on the party bus?",
@@ -406,7 +407,7 @@ export const HOME_FAQS: Faq[] = [
   {
     question: "What's included in a party bus rental?",
     answer:
-      "The hourly rate you are quoted covers the professional chauffeur, fuel, tolls and insurance, plus the vehicle's amenities: premium sound with Bluetooth, LED lighting, climate control, tinted windows, and a bar area with ice, cups and cooler space. Red carpet service and bottled water come as standard, and the larger Pitt Party Bus vehicles add dance floor space. Up to three stops are included in a standard Pittsburgh booking. What is not included: gratuity, which is customarily eighteen to twenty percent, and a short list of optional extras — decorations, stops beyond the first three, waiting time past fifteen minutes, and airport pickups are each priced in your quote if you need them. Those are listed in writing rather than discovered at the end of the night, and none of them apply unless you use them.",
+      "Every Pitt Party Bus booking includes the professional chauffeur, fuel, tolls and insurance, plus the vehicle's amenities: premium sound with Bluetooth, LED lighting, climate control and tinted windows, along with ice, cups and cooler space for passengers who bring their own drinks. Red carpet service and bottled water come as standard on every Pitt Party Bus vehicle. Up to three stops are included in a standard Pittsburgh booking. Optional extras, such as decorations, stops beyond the first three, extra waiting time and airport pickups, are listed in your written quote if you ask for them, so nothing is added at the end of the night. None of them apply unless you use them. If you are not sure whether something you have planned counts as an extra, ask when you call and we will tell you before you book.",
   },
 ];
 
@@ -414,7 +415,7 @@ export const FLEET_FAQS: Faq[] = [
   {
     question: "How many passengers fit in a party bus?",
     answer:
-      "Across the Pitt Party Bus fleet, anywhere from two to thirty passengers. We operate thirteen vehicles in Pittsburgh: party buses at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers, Ford mini party buses at twelve and fourteen, a Denali SUV limo taking ten to fourteen, a Lincoln Town Car for two to six, luxury shuttles at fourteen and twenty-three, and Ford Expedition and Lincoln Continental private cars for smaller groups. The stated capacity is a seated capacity, so it assumes people sitting rather than standing. A useful rule when choosing: a vehicle at its nominal capacity in January, with everybody carrying a winter coat, feels considerably tighter than the same vehicle in June. If your headcount sits right on a boundary, take the larger vehicle.",
+      "Across the Pitt Party Bus fleet, anywhere from two to thirty passengers. We operate thirteen vehicles in Pittsburgh: party buses at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers, Ford mini party buses at twelve and fourteen, a Denali SUV limo for up to fourteen, a Lincoln Town Car for up to six, luxury shuttles at fourteen and twenty-three, and Ford Expedition and Lincoln Continental private cars for smaller groups. The stated capacity is a seated capacity, so it assumes people sitting rather than standing. A useful rule when choosing: a vehicle at its nominal capacity in January, with everybody carrying a winter coat, feels considerably tighter than the same vehicle in June. If your headcount sits right on a boundary, take the larger vehicle.",
   },
   {
     question: "What size party bus do I need for 10 people?",
@@ -424,7 +425,7 @@ export const FLEET_FAQS: Faq[] = [
   {
     question: "What size party bus do I need for 15 people?",
     answer:
-      "Fifteen is the awkward number, and it is worth getting right. It is one over our fourteen-passenger mini party bus and shuttle, so the honest recommendation from Pitt Party Bus is a twenty-two passenger party bus rather than trying to squeeze into the smaller vehicle. That gives fifteen people in Pittsburgh genuine room for coats, bags and moving around during the trip, which across a four or five hour evening makes a real difference. It also gives you headroom if a couple of extra people join, which happens more often than groups expect. The twenty-two passenger bus carries a four-hour minimum, so ask for a quote on that vehicle rather than pricing the mini bus and being disappointed.",
+      "Fifteen is the awkward number, and it is worth getting right. It is one over our fourteen-passenger mini party bus and shuttle, so the honest recommendation from Pitt Party Bus is a twenty-two passenger party bus rather than trying to squeeze into the smaller vehicle. That gives fifteen people in Pittsburgh genuine room for coats, bags and moving around during the trip, which across a four or five hour evening makes a real difference. It also gives you headroom if a couple of extra people join, which happens more often than groups expect. The twenty-two passenger bus carries a four-hour minimum, so ask for a quote on that vehicle rather than squeezing into the mini bus and being disappointed.",
   },
   {
     question: "What size party bus do I need for 20 people?",
@@ -434,7 +435,7 @@ export const FLEET_FAQS: Faq[] = [
   {
     question: "What is the largest party bus available in Pittsburgh?",
     answer:
-      "The largest vehicle in the Pitt Party Bus fleet is our thirty passenger party bus, which is the biggest we operate in Pittsburgh. It carries twenty-six to thirty passengers with premium leather seating, an LED light show system, a high-end sound system, a full bar with coolers and dedicated dance floor space. It carries a four-hour minimum. If your group is larger than thirty, the practical solution is two vehicles rather than one — commonly a thirty passenger bus paired with a twenty-three passenger luxury shuttle, which is often more practical than it sounds. Give us your total headcount and we will price both options so you can compare.",
+      "The largest vehicle in the Pitt Party Bus fleet is our thirty passenger party bus, which is the biggest we operate in Pittsburgh. It seats up to thirty passengers in an open layout, with a sound system that connects by Bluetooth, LED lighting throughout the cabin, climate control and tinted windows. It carries a four-hour minimum. If your group is larger than thirty, the practical solution is two vehicles rather than one — commonly a thirty passenger bus paired with a twenty-three passenger luxury shuttle, which is often more practical than it sounds. Give us your total headcount and we will quote both options so you can compare.",
   },
 ];
 
@@ -442,7 +443,7 @@ export const NEAR_ME_FAQS: Faq[] = [
   {
     question: "Where can I find a party bus near me in Pittsburgh?",
     answer:
-      "Pitt Party Bus dispatches across Pittsburgh and the surrounding Allegheny County area, so \"near me\" resolves to the same fleet wherever in the region you are searching from. There is no per-mile surcharge inside our standard service area, which means a pickup in Cranberry costs the same hourly rate as one in Downtown Pittsburgh; only the hours you book change the price. When comparing local operators, the questions worth asking are whether the quoted rate includes fuel, tolls and insurance, how many stops are included, and whether the company can show you the actual vehicle rather than a stock photo. We are happy to answer all three. Call with your date, group size and stops and we will quote the real number rather than a starting-from figure.",
+      "Pitt Party Bus dispatches across Pittsburgh and the surrounding Allegheny County area, so \"near me\" resolves to the same fleet wherever in the region you are searching from, whether that is Cranberry, Monroeville, Mt Lebanon or Downtown Pittsburgh. When comparing local operators, the questions worth asking are what the quote includes, such as fuel, tolls and insurance, how many stops are included, and whether the company can show you the actual vehicle rather than a stock photo. We are happy to answer all three. Every booking includes a professional chauffeur, and the vehicles run from 12 and 14 passenger mini party buses up to party buses for thirty. Call with your date, group size and stops and we will quote that exact trip in writing, for the vehicle that fits your group.",
   },
   {
     question: "What Pittsburgh neighborhoods do you serve for party bus rentals?",
@@ -457,7 +458,7 @@ export const NEAR_ME_FAQS: Faq[] = [
   {
     question: "What's the minimum rental time for a party bus near Pittsburgh?",
     answer:
-      "Three hours on our smaller vehicles and four hours on the larger buses. Pitt Party Bus applies a three-hour minimum to the mini party buses and party vans, and a four-hour minimum to the executive and largest party buses. Minimums exist because a vehicle and chauffeur committed to your evening cannot take another Pittsburgh booking in the gap, not as an upsell. In practice most groups book longer than the minimum anyway — four to six hours is the common range for a night out, a wedding or a brewery tour. If you genuinely only need a one-way transfer, say so when you call: a private car or shuttle is often a better fit than a party bus at minimum.",
+      "Three hours on our smaller vehicles and four hours on the larger buses. Pitt Party Bus applies a three-hour minimum to the 12 and 14 passenger mini party buses and the Denali SUV limo, and a four-hour minimum to the 22 to 30 passenger party buses. Minimums exist because a vehicle and chauffeur committed to your evening cannot take another Pittsburgh booking in the gap, not as an upsell. In practice most groups book longer than the minimum anyway — four to six hours is the common range for a night out, a wedding or a brewery tour. If you genuinely only need a one-way transfer, say so when you call: a private car or shuttle is often a better fit than a party bus at minimum.",
   },
 ];
 
@@ -465,32 +466,32 @@ export const PRICING_FAQS: Faq[] = [
   {
     question: "How much is a party bus for 5 hours?",
     answer:
-      "It depends on which vehicle you need, so Pitt Party Bus quotes five-hour bookings individually rather than quoting a flat figure. Five hours is one of the most common booking lengths in Pittsburgh: long enough for a wedding with photos, a prom with dinner beforehand, or a night out with three or four stops. The vehicle is what moves the total. A mini party bus for eight to twelve passengers sits at the lower end, a party van for thirteen to fifteen and an executive bus for twenty to twenty-five sit in the middle, and our largest buses, for up to thirty passengers, sit at the top. Every quote includes the professional chauffeur, fuel, tolls and insurance, and up to three stops. What is not included is gratuity, customarily eighteen to twenty percent, and optional extras such as decorations or additional stops. Call with your date and headcount for an exact five-hour quote.",
+      "It depends on which vehicle you need and the date, so Pitt Party Bus quotes five-hour bookings individually and does not publish prices on the site. Five hours is one of the most common booking lengths in Pittsburgh: long enough for a wedding with photos, a prom with dinner beforehand, or a night out with three or four stops. The choice that matters most is the vehicle, so count your real headcount first: the 12 and 14 passenger mini party buses, the Denali SUV limo for up to fourteen, and party buses for twenty-two to thirty passengers. Every booking includes the professional chauffeur, fuel, tolls and insurance, and up to three stops, and optional extras such as decorations are listed in your written quote if you want them. Call (412) 385-3877 with your date and headcount for an exact five-hour quote.",
   },
   {
     question: "How much does it cost to rent a party bus?",
     answer:
-      "Pitt Party Bus prices every Pittsburgh booking by quote, with a three-hour minimum on the smaller vehicles and four hours on the larger buses. Vehicle size is the main driver of the rate. Distance is not, because there is no per-mile charge inside our standard service area. The other driver is hours: most weddings, proms and nights out take four to six hours once photos, dinner and a couple of stops are counted, so plan on that rather than the minimum. The date matters too, since peak Saturdays and prom weekends are booked first. The quoted rate includes the chauffeur, fuel, tolls, insurance and up to three stops. Gratuity of eighteen to twenty percent is customary and separate. Tell us the date, group size and stops and we will quote the exact figure in writing.",
+      "Pitt Party Bus quotes every Pittsburgh booking individually and does not publish prices, with a three-hour minimum on the smaller vehicles and four hours on the larger buses. Vehicle size is the first thing that shapes the quote, so pin down your real headcount before you call. The second is hours: most weddings, proms and nights out take four to six hours once photos, dinner and a couple of stops are counted, so plan on that rather than the minimum. The date matters too, since peak Saturdays and prom weekends are booked first. Every booking includes the chauffeur, fuel, tolls, insurance and up to three stops. Tell us the date, group size and stops and we will send an exact quote in writing, with everything included listed before you book.",
   },
   {
-    question: "What is the average party bus cost per hour?",
+    question: "Why don't you publish prices on the site?",
     answer:
-      "Pitt Party Bus does not publish a single hourly figure, because the rate depends on which vehicle you book and when. In Pittsburgh the main driver is vehicle size: a mini party bus for a smaller group sits at the lower end, a mid-size bus carrying fourteen to twenty-five passengers with a premium sound system, LED lighting, a bar setup and a professional chauffeur sits in the middle, and our largest bus with a dance floor sits at the top. When you compare hourly quotes from any operator, check what is included: fuel, tolls, insurance and gratuity are the items most often left out of a headline number and added later. Our quoted rate includes the first three. Weekends and peak dates are in demand, so book early. Call with your date and group size for an exact hourly quote.",
+      "Because a published price would be wrong for most of the people reading it. Pitt Party Bus quotes every Pittsburgh booking individually, and the quote depends on the vehicle, the date and the number of hours. A Saturday in prom or wedding season is not the same booking as a Tuesday in February, and a 12 passenger mini party bus is not the same vehicle as a thirty passenger bus. A single figure on the site would fit one kind of night and mislead everyone else, and callers would rightly feel let down when their quote came back different. Instead we quote the exact trip you describe, in writing, with everything included listed before you pay anything. Call (412) 385-3877 with your date, headcount and stops, and we will quote that exact trip.",
   },
   {
-    question: "How much to tip a party bus driver?",
+    question: "What do you need from me for a quote?",
     answer:
-      "Eighteen to twenty percent of the total rental is the standard, and twenty to twenty-five percent is appropriate for genuinely exceptional service — a chauffeur who handled a schedule change gracefully or navigated a Pittsburgh game-day exit without drama. Pitt Party Bus does not build gratuity into the quoted hourly rate, which is deliberate: it means the number we quote is the number you pay for the rental itself, and the tip stays a decision rather than a line item. Cash handed directly to the chauffeur at the end of the rental is the norm and is what drivers prefer, though we can add it to the final card payment if that is easier for your group.",
+      "Five things, and having them ready makes the quote exact the first time. First, the date and the start and end times, including where the night finishes, since the booking runs from pickup to final drop-off. Second, the pickup address and every stop in order, so the route and timing can be planned. Third, your real headcount, because that decides which vehicle fits, from the 12 and 14 passenger mini party buses to party buses for thirty. Fourth, the occasion, since a prom runs as a dry vehicle and a wedding often needs extra time for photos. Fifth, anything optional you want, such as decorations. Call Pitt Party Bus at (412) 385-3877 with those details and we will send a written quote that lists everything included before you book.",
   },
   {
-    question: "Are there hidden fees with party bus rentals?",
+    question: "What does every booking include?",
     answer:
-      "Not with Pitt Party Bus, and the way to verify that is to check the list rather than take the claim. Your quoted Pittsburgh rate includes the chauffeur, fuel, tolls, insurance and all vehicle amenities, plus up to three stops. The optional extras are decorations, stops beyond the first three, waiting time past fifteen minutes, and airport pickups, and each one is priced in your written quote before you book if you need it. Gratuity of eighteen to twenty percent is customary and separate. Damage or excessive cleaning is charged if it occurs, which is standard across the industry. That is the complete list. When you compare quotes from any operator, ask specifically which of fuel, tolls, insurance and gratuity are included, so you are comparing like with like.",
+      "Every Pitt Party Bus booking in Pittsburgh includes a professional chauffeur, fuel, tolls and insurance, along with the vehicle's own amenities. On the party buses that means a sound system, most of which connect by Bluetooth, LED lighting, climate control and tinted windows; the mini party buses and the Denali SUV limo add leather seating. We supply ice, cups and cooler space for passengers twenty-one and over who bring their own drinks, plus red carpet service and bottled water. Up to three stops are part of a standard booking. Optional extras, such as decorations or a longer route, are listed in your written quote if you want them, so nothing is added at the end of the night. When you compare operators, ask each one what is included so you are comparing the same service.",
   },
   {
     question: "What's the minimum rental time for a party bus?",
     answer:
-      "Three hours on the mini party buses and party vans, four hours on the executive and largest party buses. Pitt Party Bus applies the same minimums to every Pittsburgh booking. The minimum exists because a vehicle and chauffeur committed to your evening cannot take another booking around it, not as a way of inflating the total. In practice it rarely binds: most groups book four to six hours because that is what a wedding, a prom or a proper night out actually takes once you account for photos running long or a dinner reservation slipping. If you only need a one-way transfer, ask about a private car or shuttle instead.",
+      "Three hours on the mini party buses and the Denali SUV limo, four hours on the 22 to 30 passenger party buses. Pitt Party Bus applies the same minimums to every Pittsburgh booking. The minimum exists because a vehicle and chauffeur committed to your evening cannot take another booking around it, not as a way of inflating the total. In practice it rarely binds: most groups book four to six hours because that is what a wedding, a prom or a proper night out actually takes once you account for photos running long or a dinner reservation slipping. If you only need a one-way transfer, ask about a private car or shuttle instead.",
   },
 ];
 
@@ -513,37 +514,32 @@ export const FAQ_PAGE_FAQS: Faq[] = [
   {
     question: "What if I need to extend my rental time?",
     answer:
-      "Tell the chauffeur as early as you can and we will usually accommodate it at the same hourly rate — Pitt Party Bus does not apply a penalty rate for running over in Pittsburgh. The constraint is availability rather than price: if the vehicle is committed to another group later that night or early the next morning, we cannot hold it, and no amount of notice at midnight changes that. A group that raises the possibility at nine o'clock almost always gets the extra hour; a group that asks at closing time sometimes cannot. If you already suspect the evening will run long, book the extra hour up front. It costs the same either way and removes the risk entirely.",
+      "Tell the chauffeur as early as you can and we will usually accommodate it, because Pitt Party Bus can add time on the night in Pittsburgh whenever the vehicle is free. The constraint is availability: if the vehicle is committed to another group later that night or early the next morning, we cannot hold it, and no amount of notice at midnight changes that. A group that raises the possibility at nine o'clock almost always gets the extra hour; a group that asks at closing time sometimes cannot. If you already suspect the evening will run long, book the extra hour up front. It is then confirmed in your written quote from the start and removes the risk entirely.",
   },
   {
     question: "How much does a party bus rental cost in Pittsburgh?",
     answer:
-      "Pitt Party Bus quotes every Pittsburgh rental individually, with a three-hour minimum on the smaller vehicles and four hours on the larger buses. There are four vehicle sizes: a mini party bus for eight to twelve passengers, a party van for thirteen to fifteen, an executive bus for twenty to twenty-five, and our largest buses for up to thirty. The smaller the vehicle, the lower the hourly rate, so the most useful thing you can do before calling is pin down your real headcount. Vehicle size and hours drive the price, not distance, because there is no per-mile charge inside our standard service area. Fuel, tolls, insurance and the chauffeur are included. Gratuity of eighteen to twenty percent is customary and is not included in the quoted rate. Call or send your date and stops for a written quote.",
+      "Pitt Party Bus quotes every Pittsburgh rental individually and does not publish prices on the site, with a three-hour minimum on the smaller vehicles and four hours on the larger buses. The main sizes are the 12 and 14 passenger Ford mini party buses, the Denali SUV limo for up to fourteen, party buses for twenty-two, twenty-four and twenty-six passengers, and our largest buses for twenty-eight and thirty. The most useful thing you can do before calling is pin down your real headcount, because that decides the vehicle. The hours and the date shape the rest of the quote. Fuel, tolls, insurance and the chauffeur are part of every booking. Call (412) 385-3877 or send your date, headcount and stops, and we will put together a written quote for that exact trip.",
   },
   {
-    question: "What's included in the rental price?",
+    question: "What's included in every booking?",
     answer:
-      "The quoted hourly rate covers the professional chauffeur, fuel, tolls and insurance, plus the vehicle's amenities: premium sound with Bluetooth, LED lighting, climate control, tinted windows and a bar area with ice, cups and cooler space. Red carpet service and bottled water are standard on every Pitt Party Bus rental in Pittsburgh, and up to three stops are included. Larger buses add dance floor space. Excluded are gratuity, customarily eighteen to twenty percent, and a short list of optional extras — decorations, additional stops beyond three, waiting time past fifteen minutes, and airport pickups. Those are quoted up front on request rather than appearing at the end of the night, and none of them apply unless you actually use them.",
+      "Every Pitt Party Bus booking in Pittsburgh covers the professional chauffeur, fuel, tolls and insurance, plus the vehicle's amenities: premium sound with Bluetooth, LED lighting, climate control and tinted windows, along with ice, cups and cooler space for passengers who bring their own drinks. Red carpet service and bottled water are standard on every rental, and up to three stops are included. Optional extras, such as decorations, additional stops beyond three, extra waiting time and airport pickups, are listed in your written quote if you ask for them rather than appearing at the end of the night, and none of them apply unless you actually use them. If you are unsure whether something you have planned counts as an extra, ask when you call and we will tell you before you book.",
   },
   {
-    question: "Are there any hidden fees I should know about?",
+    question: "How do I get a quote?",
     answer:
-      "No, and the honest way to answer that is with the full list rather than a reassurance. On a Pitt Party Bus rental in Pittsburgh the optional charges are decorations, extra stops beyond the first three, waiting time past fifteen minutes, and airport pickup or drop-off, and each one is priced in your written quote before you book. Gratuity of eighteen to twenty percent is customary and separate from the rate. Damage or excessive cleaning is charged if it occurs, as it is with every operator. Everything else — chauffeur, fuel, tolls, insurance, amenities, red carpet — is inside the rate you were quoted. If you are comparing quotes, ask each operator which of those inclusions are in the headline number, so you are comparing the same service.",
-  },
-  {
-    question: "Do you offer any discounts?",
-    answer:
-      "Pitt Party Bus does not publish discounts or promotions on this site, because every Pittsburgh booking is quoted individually and the quote already reflects the vehicle, the date and the hours. What does change a quote is flexibility. Monday through Thursday, and off-season dates outside the spring prom and summer wedding peaks, have the most availability, so if your date can move you have more vehicle options to choose from. Booking the vehicle that fits your real headcount, rather than one size up, is the other choice that genuinely affects the total. Peak Saturdays book up first, so the earlier you call, the more choice you have. Tell us when you call if your date is flexible and we will tell you which options make the most sense for your group.",
+      "Call Pitt Party Bus at (412) 385-3877, or use the quote form on our contact page, with your date, start and end times, pickup address, every stop in order and your headcount. We will quote that exact trip in writing, so you know what is included before you pay anything. We do not publish prices on the site, because every quote depends on the vehicle, the date and the number of hours, and a Saturday in prom or wedding season is a different booking from a quiet weeknight in February. The more complete your details, the more accurate the quote. If you are still deciding between vehicles, tell us your headcount and the occasion and we will recommend the one that fits, rather than the biggest one available.",
   },
   {
     question: "What types of vehicles do you have?",
     answer:
-      "Pitt Party Bus operates thirteen vehicles in Pittsburgh, seating two to thirty passengers. Party buses come at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers. Ford mini party buses seat twelve and fourteen. For formal arrivals we run a Denali SUV limo taking ten to fourteen and a Lincoln Town Car for two to six. Luxury shuttles at fourteen and twenty-three passengers handle guest transport and corporate loops, where repeated runs matter more than a dance floor. Ford Expedition and Lincoln Continental private cars cover executive and airport transfers. Every vehicle carries premium sound, LED lighting and climate control. The full list with photos, capacities and hourly rates is on our fleet page, and you are welcome to view any vehicle before booking.",
+      "Pitt Party Bus operates thirteen vehicles in Pittsburgh, seating two to thirty passengers. Party buses come at twenty-two, twenty-four, twenty-six, twenty-eight and thirty passengers. Ford mini party buses seat twelve and fourteen. For formal arrivals we run a Denali SUV limo for up to fourteen and a Lincoln Town Car for up to six. Luxury shuttles at fourteen and twenty-three passengers handle guest transport and corporate loops, where repeated runs matter more than party lighting. Ford Expedition and Lincoln Continental private cars cover executive and airport transfers. Every vehicle carries premium sound, LED lighting and climate control. The full list with photos and capacities is on our fleet page, and you are welcome to view any vehicle before booking.",
   },
   {
     question: "What amenities are included in your party buses?",
     answer:
-      "Standard across the Pitt Party Bus fleet in Pittsburgh: premium leather seating, LED lighting systems, high-quality sound with Bluetooth, climate control, tinted windows, a bar area with ice and cups, and charging points. Our larger buses add dedicated dance floor space and upgraded entertainment systems. Red carpet service and complimentary bottled water come with every rental regardless of vehicle. What we supply for drinks is the infrastructure rather than the drinks themselves — ice, cups, napkins and cooler space — because we do not sell alcohol on any booking. Amenities vary slightly by vehicle, so if a particular feature matters to your event, name it when you call and we will tell you which vehicles have it rather than promising in general terms.",
+      "Standard across the Pitt Party Bus party buses in Pittsburgh: LED lighting, a high-quality sound system, most with Bluetooth, climate control and tinted windows. The mini party buses and the Denali SUV limo add leather seating, and the thirty passenger bus has the most open layout. Red carpet service and complimentary bottled water come with every rental regardless of vehicle. What we supply for drinks is the infrastructure rather than the drinks themselves — ice, cups, napkins and cooler space — because we do not sell alcohol on any booking. Amenities vary slightly by vehicle, so if a particular feature matters to your event, name it when you call and we will tell you which vehicles have it rather than promising in general terms.",
   },
   {
     question: "Can I see the vehicle before booking?",
@@ -568,7 +564,7 @@ export const FAQ_PAGE_FAQS: Faq[] = [
   {
     question: "What's your policy on smoking?",
     answer:
-      "No smoking or vaping inside any Pitt Party Bus vehicle, without exception. This is partly a legal requirement for commercial passenger vehicles in Pennsylvania and partly practical: smoke gets into upholstery and carries into the next group's booking, which is why a cleaning charge applies where it happens. What we do instead on Pittsburgh bookings is work smoke breaks into the stops. If members of your group smoke, tell us when you book and the chauffeur will factor short stops into the route rather than everyone discovering the policy an hour into the trip. That small piece of planning avoids essentially every problem this rule otherwise causes, and it costs nothing as long as it does not add unscheduled stops.",
+      "No smoking or vaping inside any Pitt Party Bus vehicle, without exception. This is partly a legal requirement for commercial passenger vehicles in Pennsylvania and partly practical: smoke gets into upholstery and carries into the next group's booking, which is why a cleaning charge applies where it happens. What we do instead on Pittsburgh bookings is work smoke breaks into the stops. If members of your group smoke, tell us when you book and the chauffeur will factor short stops into the route rather than everyone discovering the policy an hour into the trip. That small piece of planning avoids essentially every problem this rule otherwise causes, and it is no trouble as long as it does not add unscheduled stops.",
   },
   {
     question: "What happens if there's bad weather?",
@@ -578,12 +574,12 @@ export const FAQ_PAGE_FAQS: Faq[] = [
   {
     question: "Where do you provide service?",
     answer:
-      "Pitt Party Bus serves Pittsburgh and the surrounding Allegheny County area with no per-mile surcharge. Inside the city that covers Downtown, Oakland, the South Side, Shadyside, Squirrel Hill, the Strip District, Lawrenceville and the North Shore. To the north, Cranberry, Wexford, McCandless, Pine Township, Ross Township and Allison Park. To the south, Mt Lebanon, Upper St Clair, Peters Township, McMurray, Bethel Park and Canonsburg. East we cover Monroeville, Murrysville, Irwin and Greensburg; west, Moon Township, Robinson and Sewickley, including Pittsburgh International Airport. We maintain dedicated pages for the five areas we serve most often. If your pickup address falls outside that list, give it to us with your quote request and we will confirm coverage before you commit to anything.",
+      "Pitt Party Bus serves Pittsburgh and the surrounding Allegheny County area. Inside the city that covers Downtown, Oakland, the South Side, Shadyside, Squirrel Hill, the Strip District, Lawrenceville and the North Shore. To the north, Cranberry, Wexford, McCandless, Pine Township, Ross Township and Allison Park. To the south, Mt Lebanon, Upper St Clair, Peters Township, McMurray, Bethel Park and Canonsburg. East we cover Monroeville, Murrysville, Irwin and Greensburg; west, Moon Township, Robinson and Sewickley, including Pittsburgh International Airport. We maintain dedicated pages for the five areas we serve most often. If your pickup address falls outside that list, give it to us with your quote request and we will confirm coverage before you commit to anything.",
   },
   {
     question: "Do you travel outside of Pittsburgh?",
     answer:
-      "Yes, and those trips are quoted case by case rather than at the standard rate. Pitt Party Bus regularly runs into Washington, Westmoreland and Butler counties for wineries, breweries and venues outside the immediate Pittsburgh area, and longer trips — a concert in Cleveland, a wedding venue two hours out — are entirely possible. What changes is that a long-distance booking has to account for the vehicle being unavailable for anything else that day, so the hourly structure works differently than it does for a local night out. Tell us the destination and the timing when you call and we will give you a real figure. We would rather quote it properly than apply a local rate that does not fit the trip.",
+      "Yes, and those trips are quoted case by case. Pitt Party Bus regularly runs into Washington, Westmoreland and Butler counties for wineries, breweries and venues outside the immediate Pittsburgh area, and longer trips, such as a concert in Cleveland or a wedding venue two hours out, are entirely possible. What changes is that a long-distance booking has to account for the vehicle being unavailable for anything else that day, so it is planned differently from a local night out, and the minimum hours can differ too. Tell us the destination and the timing when you call and we will give you a written quote for that exact trip. We would rather plan it properly than force a long trip into a local booking that does not fit.",
   },
   {
     question: "How long does it take for pickup?",
@@ -593,7 +589,7 @@ export const FAQ_PAGE_FAQS: Faq[] = [
   {
     question: "Can you accommodate multiple stops?",
     answer:
-      "Yes — up to three stops are included in a standard Pitt Party Bus booking, and additional stops are priced in your quote, so a longer Pittsburgh route is a known cost rather than a negotiation on the night. Bar crawls, brewery tours and wedding days with several locations are routine work for us. The practical limit is time rather than the fee: each stop consumes fifteen to twenty minutes of a booking once people get off and back on, so a five-stop evening needs more hours than groups typically estimate. Give us the full list of addresses when you book and we will sequence them to minimise driving, which often saves more time than it costs. Changes to the route mid-trip are fine if the schedule allows.",
+      "Yes — up to three stops are included in a standard Pitt Party Bus booking, and additional stops are added to your written quote, so a longer Pittsburgh route is settled before the night rather than negotiated on it. Bar crawls, brewery tours and wedding days with several locations are routine work for us. The practical limit is time: each stop consumes fifteen to twenty minutes of a booking once people get off and back on, so a five-stop evening needs more hours than groups typically estimate. Give us the full list of addresses when you book and we will sequence them to minimise driving, which often saves more time than you expect. Changes to the route mid-trip are fine if the schedule allows.",
   },
 ];
 
@@ -606,7 +602,7 @@ export const LIMO_BUS_FAQS: Faq[] = [
   {
     question: "What is the difference between a limo bus and a party bus?",
     answer:
-      "In Pittsburgh the two names usually describe the same kind of vehicle, and Pitt Party Bus uses them interchangeably. Both are buses fitted out like a limousine inside, with seating around the walls, lighting, a sound system and a bar area, driven by a chauffeur. Operators tend to say limo bus when the booking is formal, such as a wedding or a corporate dinner, and party bus when it is a birthday or a bachelor night, but the vehicle is the same. The real difference worth caring about is between a limo bus and a stretch limo or SUV limo. A bus has more headroom, more seats and room to stand, while a limousine is lower, more formal and holds fewer people. For ten or more passengers the bus is usually the better fit. For a couple or a small wedding party, a car is often enough.",
+      "In Pittsburgh the two names usually describe the same kind of vehicle, and Pitt Party Bus uses them interchangeably. Both are buses fitted out like a limousine inside, with seating around the walls, lighting and a sound system, driven by a chauffeur. Operators tend to say limo bus when the booking is formal, such as a wedding or a corporate dinner, and party bus when it is a birthday or a bachelor night, but the vehicle is the same. The real difference worth caring about is between a limo bus and a stretch limo or SUV limo. A bus has more headroom, more seats and room to stand, while a limousine is lower, more formal and holds fewer people. For ten or more passengers the bus is usually the better fit. For a couple or a small wedding party, a car is often enough.",
   },
   {
     question: "Which vehicle should a group of ten to fourteen book?",
@@ -616,7 +612,7 @@ export const LIMO_BUS_FAQS: Faq[] = [
   {
     question: "How many hours do I need to book a limo bus in Pittsburgh?",
     answer:
-      "The rental minimum depends on the size of the vehicle. At Pitt Party Bus, vehicles for ten to fifteen passengers carry a three hour minimum, and party buses for twenty to thirty passengers carry a four hour minimum. Those are floors rather than recommendations. A Pittsburgh wedding that runs from the hotel to the ceremony, then to photos and on to the reception, usually needs more than the minimum, and so does a bar night with four or five stops, because every stop takes time once people get off and back on. The simplest way to plan is to write out the evening with a time for each stop, add a buffer for things running late, and book to that. An hour added when you book is a known cost. An hour added on the night depends on the vehicle being free for its next booking, which on a busy Saturday it often is not.",
+      "The rental minimum depends on the size of the vehicle. At Pitt Party Bus, vehicles for ten to fifteen passengers carry a three hour minimum, and party buses for twenty to thirty passengers carry a four hour minimum. Those are floors rather than recommendations. A Pittsburgh wedding that runs from the hotel to the ceremony, then to photos and on to the reception, usually needs more than the minimum, and so does a bar night with four or five stops, because every stop takes time once people get off and back on. The simplest way to plan is to write out the evening with a time for each stop, add a buffer for things running late, and book to that. An hour added when you book is guaranteed. An hour added on the night depends on the vehicle being free for its next booking, which on a busy Saturday it often is not.",
   },
   {
     question: "Can we bring alcohol on a limo bus?",
@@ -626,7 +622,7 @@ export const LIMO_BUS_FAQS: Faq[] = [
   {
     question: "How do I get a limo bus quote?",
     answer:
-      "Call Pitt Party Bus at (412) 385-3877 with your date, start and end times, pickup address, every stop in order and your headcount, and we will quote that exact trip. We do not publish prices on the site, because the rate for a limo bus in Pittsburgh moves with the vehicle size, the date and the number of hours, and a Saturday in prom or wedding season is not priced like a Tuesday in February. A starting-from figure would only be accurate for the cheapest possible night. When you compare quotes from other operators, ask the same three questions of each: whether the rate includes fuel, tolls and the chauffeur's gratuity, how many stops are included, and whether you can see the actual vehicle you are being assigned rather than a stock photo. Those answers tell you more than the headline number does.",
+      "Call Pitt Party Bus at (412) 385-3877 with your date, start and end times, pickup address, every stop in order and your headcount, and we will quote that exact trip. We do not publish prices on the site, because every limo bus quote in Pittsburgh depends on the vehicle size, the date and the number of hours, and a Saturday in prom or wedding season is a different booking from a Tuesday in February. When you compare quotes from other operators, ask the same three questions of each: whether the quote includes fuel, tolls and insurance, how many stops are included, and whether you can see the actual vehicle you are being assigned rather than a stock photo. Those answers tell you more than any advertised figure.",
   },
 ];
 
@@ -679,7 +675,7 @@ export const PROM_FAQS: Faq[] = [
   {
     question: "How many hours should we book for prom night?",
     answer:
-      "Four to five hours covers most Pittsburgh proms. That allows for the pickup and photos, the ride to the dance, the chauffeur waiting during the event, and the ride home or to an after-prom location. Pitt Party Bus party buses have a four-hour minimum and the Ford mini buses and Denali SUV Limo have a three-hour minimum, so very short trips still book at the minimum. If your group plans a stop for dinner or photos at Point State Park or Grandview Avenue before the dance, add time for it. Running over can usually be extended at the same hourly rate if the vehicle is free, but prom nights are busy, so it is safer to book the extra hour when you reserve.",
+      "Four to five hours covers most Pittsburgh proms. That allows for the pickup and photos, the ride to the dance, the chauffeur waiting during the event, and the ride home or to an after-prom location. Pitt Party Bus party buses have a four-hour minimum and the Ford mini buses and Denali SUV Limo have a three-hour minimum, so very short trips still book at the minimum. If your group plans a stop for dinner or photos at Point State Park or Grandview Avenue before the dance, add time for it. Running over can usually be extended if the vehicle is free, but prom nights are busy, so it is safer to book the extra hour when you reserve.",
   },
   {
     question: "When should we book a party bus for prom?",
@@ -697,12 +693,12 @@ export const BACHELOR_FAQS: Faq[] = [
   {
     question: "How many stops can we make on a bachelorette bar crawl?",
     answer:
-      "Up to three stops are included in a standard Pitt Party Bus booking, and extra stops are priced in your written quote, so a longer Pittsburgh crawl is a known cost rather than a surprise. The real limit is time. Each stop takes fifteen to twenty minutes once a group gets off, regroups and gets back on, so a five-stop night needs more hours than most groups expect. A common route works through one or two neighborhoods, such as East Carson Street on the South Side, the Strip District or Lawrenceville, instead of zigzagging across the city. Send us the addresses in order when you book and we will tell you how long the route takes. Changing the plan mid-trip is fine when the schedule allows.",
+      "Up to three stops are included in a standard Pitt Party Bus booking, and extra stops are added to your written quote, so a longer Pittsburgh crawl is planned rather than improvised. The real limit is time. Each stop takes fifteen to twenty minutes once a group gets off, regroups and gets back on, so a five-stop night needs more hours than most groups expect. A common route works through one or two neighborhoods, such as East Carson Street on the South Side, the Strip District or Lawrenceville, instead of zigzagging across the city. Send us the addresses in order when you book and we will tell you how long the route takes. Changing the plan mid-trip is fine when the schedule allows.",
   },
   {
     question: "How many hours do bachelor and bachelorette parties usually book?",
     answer:
-      "Five to six hours is typical for a Pittsburgh bachelor or bachelorette party with Pitt Party Bus. That covers the pickup, a dinner stop, two or three bars or a show, and the ride back to the hotel or rental at the end of the night. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum, so a short trip still books at the minimum. If the group might want to stay out later, book the extra hour up front. Extensions on the night are charged at the same hourly rate, but they depend on the vehicle being free afterward, and Saturday nights in wedding season are the busiest we see.",
+      "Five to six hours is typical for a Pittsburgh bachelor or bachelorette party with Pitt Party Bus. That covers the pickup, a dinner stop, two or three bars or a show, and the ride back to the hotel or rental at the end of the night. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum, so a short trip still books at the minimum. If the group might want to stay out later, book the extra hour up front. Extensions on the night depend on the vehicle being free afterward, and Saturday nights in wedding season are the busiest we see.",
   },
   {
     question: "How far ahead should we book a bachelorette party bus?",
@@ -712,7 +708,7 @@ export const BACHELOR_FAQS: Faq[] = [
   {
     question: "Which party bus fits a bachelor or bachelorette group?",
     answer:
-      "Count everyone who will ride, then choose the vehicle rated for that number. Pitt Party Bus has 12 and 14 passenger Ford mini party buses and a Denali SUV Limo for ten to fourteen people, and party buses that seat 22, 24, 26, 28 and 30 for larger Pittsburgh groups. Seat counts are firm, so a group of sixteen books a 22 passenger bus. Most bachelor and bachelorette parties in the region pick a 22 to 30 passenger bus, because the larger buses add dance floor space and room to move between stops. If the group is close to a size limit, go one size up. People add a plus-one or a cousin in the last few weeks far more often than they drop out.",
+      "Count everyone who will ride, then choose the vehicle rated for that number. Pitt Party Bus has 12 and 14 passenger Ford mini party buses and a Denali SUV Limo for ten to fourteen people, and party buses that seat 22, 24, 26, 28 and 30 for larger Pittsburgh groups. Seat counts are firm, so a group of sixteen books a 22 passenger bus. Most bachelor and bachelorette parties in the region pick a 22 to 30 passenger bus, because the larger buses add room to move between stops. If the group is close to a size limit, go one size up. People add a plus-one or a cousin in the last few weeks far more often than they drop out.",
   },
 ];
 
@@ -730,17 +726,17 @@ export const BIRTHDAY_FAQS: Faq[] = [
   {
     question: "Can you decorate the bus for a birthday?",
     answer:
-      "Decorations can be added to a Pitt Party Bus booking, and they are priced in your written quote before you book, so there is no surprise charge at the end of the night. Tell us the theme, the colors or the name and age to feature when you call. Every vehicle already has LED lighting and premium sound with Bluetooth, so the birthday playlist runs from someone's phone. Many Pittsburgh groups keep it simple and bring their own banner or balloons to add at pickup. If you plan to do that, mention it so the chauffeur can arrive a few minutes early. Glitter and confetti are best left off the bus, because they stay in the upholstery and a cleaning charge can apply.",
+      "Decorations can be added to a Pitt Party Bus booking, and they are set out in your written quote before you book, so everything is agreed before the night. Tell us the theme, the colors or the name and age to feature when you call. Every vehicle already has LED lighting and premium sound with Bluetooth, so the birthday playlist runs from someone's phone. Many Pittsburgh groups keep it simple and bring their own banner or balloons to add at pickup. If you plan to do that, mention it so the chauffeur can arrive a few minutes early. Glitter and confetti are best left off the bus, because they stay in the upholstery long after the party ends.",
   },
   {
     question: "How many hours should we book for a birthday party bus?",
     answer:
-      "Four to five hours covers most Pittsburgh birthday bookings with Pitt Party Bus. That allows time for pickups, a dinner stop, a party venue or a couple of bars, and the ride home. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum, so a short trip still books at the minimum. Up to three stops are included, and extra stops are priced in your quote. If the night might run late, book the extra hour when you reserve. Extensions on the night are charged at the same hourly rate, but they depend on the vehicle being free afterward, and Friday and Saturday nights are the busiest of the week.",
+      "Four to five hours covers most Pittsburgh birthday bookings with Pitt Party Bus. That allows time for pickups, a dinner stop, a party venue or a couple of bars, and the ride home. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum, so a short trip still books at the minimum. Up to three stops are included, and extra stops are added to your written quote. If the night might run late, book the extra hour when you reserve. Extensions on the night depend on the vehicle being free afterward, and Friday and Saturday nights are the busiest of the week.",
   },
   {
     question: "Which vehicle fits our birthday group?",
     answer:
-      "Count every guest who will ride, then pick the vehicle rated for that number. For small Pittsburgh birthday groups, Pitt Party Bus has 12 and 14 passenger Ford mini party buses and a Denali SUV Limo that seats ten to fourteen. Larger groups book party buses that seat 22, 24, 26, 28 and 30, which add dance floor space. Seat counts are firm, so a group of sixteen books a 22 passenger bus rather than squeezing into a 14. Two to four weeks ahead is usually enough to get the size you want, although prom and wedding weekends in spring and summer fill earlier. If your guest list is still growing, book for the number you expect and tell us early if it changes.",
+      "Count every guest who will ride, then pick the vehicle rated for that number. For small Pittsburgh birthday groups, Pitt Party Bus has 12 and 14 passenger Ford mini party buses and a Denali SUV Limo that seats ten to fourteen. Larger groups book party buses that seat 22, 24, 26, 28 and 30, which add room to move around. Seat counts are firm, so a group of sixteen books a 22 passenger bus rather than squeezing into a 14. Two to four weeks ahead is usually enough to get the size you want, although prom and wedding weekends in spring and summer fill earlier. If your guest list is still growing, book for the number you expect and tell us early if it changes.",
   },
 ];
 
@@ -763,7 +759,7 @@ export const GAME_DAY_FAQS: Faq[] = [
   {
     question: "How many hours should we book for a game-day party bus?",
     answer:
-      "Four to five hours covers most Pittsburgh game days with Pitt Party Bus, and the booking runs from pickup until the group is dropped back home, so it includes the chauffeur waiting while you watch. Football games and Pirates games often run long, and leaving a stadium with a sellout crowd takes time, so build slack into the return leg rather than booking to the minute. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum. If the game could go to overtime or extra innings, book the extra hour up front. Extensions are charged at the same hourly rate, but they depend on the vehicle being free later that night.",
+      "Four to five hours covers most Pittsburgh game days with Pitt Party Bus, and the booking runs from pickup until the group is dropped back home, so it includes the chauffeur waiting while you watch. Football games and Pirates games often run long, and leaving a stadium with a sellout crowd takes time, so build slack into the return leg rather than booking to the minute. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum. If the game could go to overtime or extra innings, book the extra hour up front. Extensions depend on the vehicle being free later that night.",
   },
   {
     question: "Which vehicle should we book for a game-day group?",
@@ -786,7 +782,7 @@ export const CONCERT_FAQS: Faq[] = [
   {
     question: "How many hours should we book for a concert party bus?",
     answer:
-      "Four to five hours covers most Pittsburgh concerts in town with Pitt Party Bus, and the booking runs from pickup until the group is dropped home, including the time the chauffeur waits during the show. A concert at Star Lake usually needs more, because of the drive out to Burgettstown and back. Openers, encores and the crowd leaving all take longer than the ticket suggests, so build slack into the return leg rather than booking to the last song. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum. Extensions on the night are charged at the same hourly rate, if the vehicle is free afterward.",
+      "Four to five hours covers most Pittsburgh concerts in town with Pitt Party Bus, and the booking runs from pickup until the group is dropped home, including the time the chauffeur waits during the show. A concert at Star Lake usually needs more, because of the drive out to Burgettstown and back. Openers, encores and the crowd leaving all take longer than the ticket suggests, so build slack into the return leg rather than booking to the last song. Our party buses have a four-hour minimum and the Ford mini buses and the Denali SUV Limo have a three-hour minimum. Extensions on the night are possible if the vehicle is free afterward.",
   },
   {
     question: "Can we drink on the bus before the concert?",

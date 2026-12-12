@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LastUpdated } from "@/components/LastUpdated";
 import Footer from "@/components/Footer";
 import { Link } from "react-router-dom";
+import { LOCATION_PAGE_SLUGS } from "@/data/location-pages";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -232,7 +233,7 @@ const Locations = () => {
               our <Link to="/fleet" className="text-accent hover:underline font-semibold">fleet</Link> reaches every corner of the Pittsburgh metro area.
             </p>
             <p className="text-lg text-muted-foreground">
-              Check our <Link to="/pricing" className="text-accent hover:underline font-semibold">transparent pricing</Link> and 
+              <Link to="/pricing" className="text-accent hover:underline font-semibold">Request a free quote</Link> and 
               read our <Link to="/blog/top-events-pittsburgh" className="text-accent hover:underline font-semibold">guide to top Pittsburgh events</Link> to 
               plan your perfect outing.
             </p>
@@ -240,7 +241,7 @@ const Locations = () => {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {serviceAreas.map((area, index) => {
-              const hasDetailPage = ['downtown', 'oakland', 'south-side', 'north-hills', 'south-hills', 'wexford', 'mt-lebanon', 'cranberry', 'monroeville', 'bethel-park', 'moon-robinson', 'sewickley'].includes(area.slug);
+              const hasDetailPage = LOCATION_PAGE_SLUGS.has(area.slug);
               
               return (
                 <Card key={index} className="border-border shadow-card-custom hover:shadow-party transition-all duration-300 relative">

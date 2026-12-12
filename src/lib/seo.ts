@@ -72,9 +72,9 @@ export const PAGE_SEO: Record<string, PageSeo> = {
       "Party bus and limo transportation for Pittsburgh weddings, proms, concerts, corporate events and game days. Professional chauffeurs. Get a free quote today.",
   },
   "/pricing": {
-    title: "Party Bus Prices Pittsburgh | What Sets Your Hourly Rate",
+    title: "Get a Party Bus Quote in Pittsburgh | Free & Written",
     description:
-      "What sets the cost of a party bus in Pittsburgh: vehicle size, date, hours, rental minimums and what the rate includes. Call for a free, no-obligation quote.",
+      "Request a free, written party bus quote in Pittsburgh. Tell us your date, headcount and stops and we will quote that exact trip. Call (412) 385-3877.",
   },
   "/locations": {
     title: "Party Bus Service Areas | Pittsburgh & Allegheny Co",
@@ -147,14 +147,14 @@ export const PAGE_SEO: Record<string, PageSeo> = {
       "Contact Pitt Party Bus for a free party bus or limo quote in Pittsburgh. Call (412) 385-3877 or send us your date, group size and stops. Available 24 hours.",
   },
   "/faqs": {
-    title: "Party Bus FAQs Pittsburgh | Booking, Rates & Rules",
+    title: "Party Bus FAQs Pittsburgh | Booking, Quotes & Rules",
     description:
-      "Answers to the questions Pittsburgh renters ask most: what a party bus costs, how far ahead to book, alcohol rules and what is included. Get a free quote today.",
+      "Answers to the questions Pittsburgh renters ask most: how quotes work, how far ahead to book, alcohol rules and what is included. Get a free quote today.",
   },
   "/blog": {
     title: "Party Bus Blog Pittsburgh | Tips, Guides & Event Ideas",
     description:
-      "Pittsburgh party bus guides on pricing, safety, weddings, proms and the best local events to book a bus for. Read up, then call us for a free quote today.",
+      "Pittsburgh party bus guides on booking, safety, weddings, proms and the best local events to book a bus for. Read up, then call us for a free quote today.",
   },
   "/about": {
     title: "About Pitt Party Bus | Pittsburgh Party Bus Company",
@@ -184,9 +184,9 @@ export const PAGE_SEO: Record<string, PageSeo> = {
 
   // --- Blog posts ---
   "/blog/party-bus-pricing-guide": {
-    title: "Party Bus Cost Pittsburgh | Complete Hourly Price Guide",
+    title: "Party Bus Cost in Pittsburgh | How Our Free Quotes Work",
     description:
-      "What a party bus costs in Pittsburgh, broken down by vehicle size, hours and extras, with real example totals and the fees to watch for. Get a free quote today.",
+      "How party bus quotes work in Pittsburgh: what decides your quote, what every booking includes and what to have ready when you call. Get a free quote today.",
   },
   "/blog/top-events-pittsburgh": {
     title: "Top 10 Pittsburgh Events to Book a Party Bus Rental For",
@@ -196,7 +196,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
   "/blog/party-bus-vs-limo": {
     title: "Party Bus vs Limo Pittsburgh | Which One Should You Book",
     description:
-      "Party bus or limousine for your Pittsburgh event? Compare capacity, cost per person, amenities and best use, then book the one that fits. Free quotes available.",
+      "Party bus or limousine for your Pittsburgh event? Compare capacity, group size, amenities and best use, then book the one that fits. Free quotes available.",
   },
   "/blog/bachelor-bachelorette-ideas": {
     title: "Bachelorette Party Bus Ideas Pittsburgh | Route Guide",
@@ -206,7 +206,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
   "/blog/wedding-transportation": {
     title: "Wedding Transportation Pittsburgh | Planning Guide",
     description:
-      "How to plan wedding transportation in Pittsburgh: guest shuttles, bridal party timing, how many vehicles you need and what it costs. Get a free quote today.",
+      "How to plan wedding transportation in Pittsburgh: guest shuttles, bridal party timing, how many vehicles you need and the route. Get a free quote today.",
   },
   "/blog/corporate-event-transportation": {
     title: "Corporate Event Transport Pittsburgh | Group Travel",
@@ -214,14 +214,14 @@ export const PAGE_SEO: Record<string, PageSeo> = {
       "Group transportation for Pittsburgh corporate events, conferences, retreats and holiday parties, plus how to budget it. Call (412) 385-3877 for a free quote.",
   },
   "/blog/concert-party-bus": {
-    title: "Concert Party Bus Pittsburgh | Venues, Rates & Tips",
+    title: "Concert Party Bus Pittsburgh | Venues, Timing & Tips",
     description:
-      "Taking a party bus to a Pittsburgh concert: venue drop-off points, timing, parking you avoid and what it costs per person. Get a free quote for your show date.",
+      "Taking a party bus to a Pittsburgh concert: venue drop-off points, timing, parking you avoid and group pickup plans. Get a free quote for your show date.",
   },
   "/blog/prom-transportation-safety": {
     title: "Prom Party Bus Pittsburgh | Safety Guide for Parents",
     description:
-      "What Pittsburgh parents should ask before booking prom transportation: chauffeur screening, alcohol policy, chaperones and cost sharing. Get a free quote today.",
+      "What Pittsburgh parents should ask before booking prom transportation: chauffeur screening, alcohol policy, chaperones and pickup plans. Get a free quote today.",
   },
   "/blog/party-bus-safety-tips": {
     title: "Party Bus Safety Tips | A Pittsburgh Rider's Checklist",
@@ -231,12 +231,12 @@ export const PAGE_SEO: Record<string, PageSeo> = {
   "/blog/accurate-party-bus-estimate": {
     title: "Party Bus Estimate Online | How to Get an Accurate Quote",
     description:
-      "How to get a party bus estimate in Pittsburgh that matches your final bill: the details to give, the fees to ask about and the red flags. Get a free quote.",
+      "How to get a party bus estimate in Pittsburgh that matches your trip: the details to give, the questions to ask and the red flags. Get a free quote.",
   },
   "/blog/party-buses-near-me": {
     title: "Party Buses Near Me Pittsburgh | Find Local Rentals",
     description:
-      "Searching for party buses near you in Pittsburgh? How to compare local operators on fleet, insurance and price, and what to book. Call for a free quote today.",
+      "Searching for party buses near you in Pittsburgh? How to compare local operators on fleet, insurance and service, and what to book. Call for a free quote today.",
   },
 };
 

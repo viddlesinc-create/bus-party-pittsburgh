@@ -43,29 +43,25 @@ const FAQs = () => {
         },
         {
           question: "What if I need to extend my rental time?",
-          answer: "Extensions can often be accommodated if the vehicle isn't needed for another booking. We charge our standard hourly rate for extensions. Let your driver know as early as possible during your event."
+          answer: "Extensions can often be accommodated if the vehicle isn't needed for another booking. Let your driver know as early as possible during your event."
         }
       ]
     },
     {
-      title: "Pricing & Payment",
+      title: "Quotes & Payment",
       icon: DollarSign,
       faqs: [
         {
           question: "How much does a party bus rental cost in Pittsburgh?",
-          answer: "Pricing varies by vehicle size, date, and duration. Mini buses (8-12 passengers) have the lowest hourly rate and our largest party buses (26-30 passengers) the highest. All rentals have a 3-4 hour minimum. Contact us for an exact quote for your event."
+          answer: "Every booking is quoted individually for the vehicle, the date and the hours, and we do not publish prices. All rentals have a 3-4 hour minimum. Contact us for an exact quote for your event."
         },
         {
-          question: "What's included in the rental price?",
-          answer: "Every rental includes: professional chauffeur, fuel and tolls, insurance coverage, basic amenities (ice, cups, napkins), red carpet service, and complimentary water. Additional services like decorations or extra stops may incur extra charges."
+          question: "What's included in every booking?",
+          answer: "Every rental includes: professional chauffeur, fuel and tolls, insurance coverage, basic amenities (ice, cups, napkins), red carpet service, and complimentary water. Optional extras like decorations or extra stops are listed in your written quote."
         },
         {
-          question: "Are there any hidden fees I should know about?",
-          answer: "No hidden fees. The only additional charges might be: gratuity (18-20% customary), extra stops beyond 3, waiting time beyond 15 minutes, and any damage or excessive cleaning. Each optional charge is listed in your written quote before you book."
-        },
-        {
-          question: "Do you offer any discounts?",
-          answer: "We do not publish discounts on this site. Every booking is quoted individually, and weekday and off-season dates have the most availability if your date is flexible."
+          question: "How do I get a quote?",
+          answer: "Call (412) 385-3877 or use the form on our contact page with your date, times, stops and headcount, and we will quote that exact trip in writing."
         }
       ]
     },
@@ -75,11 +71,11 @@ const FAQs = () => {
       faqs: [
         {
           question: "What types of vehicles do you have?",
-          answer: "Our fleet includes: Mini party buses (8-12), Party vans (13-15), Executive party buses (20-25), Large party buses (26-30), Stretch limousines (up to 10), and SUV limos (up to 20). Each vehicle is equipped with premium amenities and regularly maintained."
+          answer: "Our fleet includes party buses seating 22, 24, 26, 28 and 30 passengers, Ford mini party buses for 12 and 14 passengers, a Denali SUV limo for 10 to 14, 14- and 23-passenger luxury shuttles, a Lincoln Town Car, and Ford Expedition and Lincoln Continental private cars. The fleet page lists every vehicle with photos and capacities."
         },
         {
           question: "What amenities are included in your party buses?",
-          answer: "Standard amenities include: premium leather seating, LED lighting systems, high-quality sound systems with Bluetooth, climate control, tinted windows, bar areas with ice and cups, and charging stations. Larger buses also feature dance floors and premium entertainment systems."
+          answer: "Standard amenities on our party buses include LED lighting, high-quality sound systems with Bluetooth, climate control and tinted windows. The mini party buses and the Denali SUV limo add leather seating. We supply ice, cups and cooler space for passengers who bring their own drinks."
         },
         {
           question: "Can I see the vehicle before booking?",
@@ -105,7 +101,7 @@ const FAQs = () => {
         },
         {
           question: "What's your policy on smoking?",
-          answer: "Smoking is strictly prohibited inside all vehicles. This includes cigarettes, cigars, e-cigarettes, and vaping devices. Violations result in a cleaning fee. We can make stops for smoking breaks upon request."
+          answer: "Smoking is strictly prohibited inside all vehicles. This includes cigarettes, cigars, e-cigarettes, and vaping devices. We can make stops for smoking breaks upon request."
         },
         {
           question: "What happens if there's bad weather?",
@@ -123,7 +119,7 @@ const FAQs = () => {
         },
         {
           question: "Do you travel outside of Pittsburgh?",
-          answer: "Yes! We provide transportation throughout Western Pennsylvania and can arrange trips to other states. Long-distance trips (50+ miles from Pittsburgh) may include fuel surcharges and have different minimum hour requirements."
+          answer: "Yes! We provide transportation throughout Western Pennsylvania and can arrange trips to other states. Long-distance trips (50+ miles from Pittsburgh) are quoted separately and have different minimum hour requirements."
         },
         {
           question: "How long does it take for pickup?",
@@ -131,7 +127,7 @@ const FAQs = () => {
         },
         {
           question: "Can you accommodate multiple stops?",
-          answer: "Absolutely! Up to 3 stops are included in your rental. Additional stops are priced in your quote. We can coordinate complex itineraries including restaurant reservations, venue timing, and photo locations."
+          answer: "Absolutely! Up to 3 stops are included in your rental. Additional stops are added to your written quote. We can coordinate complex itineraries including restaurant reservations, venue timing, and photo locations."
         }
       ]
     }
@@ -158,7 +154,7 @@ const FAQs = () => {
     <div className="min-h-screen bg-background">
       <MetaTags 
         title="Pittsburgh Party Bus Rental FAQs | Questions Answered"
-        description="Frequently asked questions about party bus rentals in Pittsburgh. Learn about booking, party bus pricing, rental policies, and what to expect. Call (412) 385-3877!"
+        description="Frequently asked questions about party bus rentals in Pittsburgh. Learn about booking, quotes, vehicles, rental policies and what to expect. Call (412) 385-3877!"
         canonical="/faqs"
       />
       <FAQSchema faqs={allFaqs} />
@@ -173,12 +169,12 @@ const FAQs = () => {
       <section className="py-20 bg-hero-gradient">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-primary-foreground mb-6">
-            Pittsburgh Party Bus FAQs — Booking, Pricing & Policies
+            Pittsburgh Party Bus FAQs — Booking, Quotes & Policies
           </h1>
           <p className="text-xl text-primary-foreground/90 max-w-3xl mx-auto mb-8">
             Find answers to common questions about party bus rentals in Pittsburgh. Learn about 
             our <Link to="/fleet" className="text-white hover:underline font-semibold">vehicles</Link>, 
-            {" "}<Link to="/pricing" className="text-white hover:underline font-semibold">pricing</Link>, 
+            {" "}<Link to="/pricing" className="text-white hover:underline font-semibold">quotes</Link>, 
             {" "}<Link to="/locations" className="text-white hover:underline font-semibold">service areas</Link>, and 
             rental policies. Planning an <Link to="/events" className="text-white hover:underline font-semibold">event</Link>? 
             Read our <Link to="/blog" className="text-white hover:underline font-semibold">blog guides</Link> for expert tips. 
@@ -337,7 +333,7 @@ const FAQs = () => {
               { topic: "Booking Timeline", answer: "Book 2-4 weeks in advance for best availability" },
               { topic: "Group Size", answer: "We accommodate groups from 2 to 30 passengers" },
               { topic: "Service Area", answer: "All of Pittsburgh and surrounding communities" },
-              { topic: "Pricing", answer: "Quoted per booking, with 3-4 hour minimums" },
+              { topic: "Quotes", answer: "Free and written, with 3-4 hour minimums" },
               { topic: "Alcohol Policy", answer: "BYOB allowed for passengers 21+ with valid ID" },
               { topic: "Weather Policy", answer: "We operate in most conditions, safety first" },
               { topic: "Payment", answer: "Deposit required; terms in your booking agreement" },

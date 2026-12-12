@@ -6,7 +6,7 @@ const PartyBusVsLimo = () => {
   return (
     <BlogPostLayout
       title="Party Bus vs Limo in Pittsburgh: Which Is Best for Your Event?"
-      excerpt="Comparing party bus vs limo in Pittsburgh? Learn which is better for weddings, proms, bachelor parties, and nights out, plus pricing and experience differences."
+      excerpt="Comparing party bus vs limo in Pittsburgh? Learn which is better for weddings, proms, bachelor parties, and nights out, plus capacity and experience differences."
       category="Vehicle Guide"
       date="March 10, 2024"
       readTime="5 min read"
@@ -24,7 +24,7 @@ const PartyBusVsLimo = () => {
         For a <Link to="/" className="text-primary hover:underline">Pittsburgh party bus rental</Link>, browse our 
         complete <Link to="/fleet" className="text-primary hover:underline">party bus fleet</Link> including{" "}
         <Link to="/fleet" className="text-primary hover:underline">small party bus</Link> options. Check our{" "}
-        <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> for current rates.
+        <Link to="/pricing" className="text-primary hover:underline">party bus quote page</Link> to request a free quote.
         If you want the bus and the limo feel in one vehicle, see our{" "}
         <Link to="/limo-bus-rental" className="text-primary hover:underline">limo bus rental in Pittsburgh</Link> page.
       </p>
@@ -44,15 +44,14 @@ const PartyBusVsLimo = () => {
 
       <h3>Amenities and Features</h3>
       <p>
-        Modern party buses come equipped with entertainment features:
+        Our party buses come equipped for the ride to be part of the night:
       </p>
       <ul>
-        <li>Professional sound systems and DJ equipment</li>
-        <li>LED dance floor lighting</li>
-        <li>Multiple flat-screen TVs</li>
-        <li>Bar areas with coolers</li>
-        <li>Restroom facilities on larger models</li>
-        <li>Premium audio connectivity</li>
+        <li>Premium sound systems, most with Bluetooth</li>
+        <li>LED lighting throughout the cabin</li>
+        <li>Climate control</li>
+        <li>Tinted windows for privacy</li>
+        <li>Ice, cups and cooler space for passengers 21 and over who bring their own drinks</li>
       </ul>
 
       <h3>Best For:</h3>
@@ -80,15 +79,14 @@ const PartyBusVsLimo = () => {
 
       <h3>Amenities and Features</h3>
       <p>
-        Limousines focus on refined luxury:
+        Our Denali SUV limo and Lincoln Town Car focus on refined luxury:
       </p>
       <ul>
         <li>Premium leather seating</li>
-        <li>Sophisticated lighting</li>
-        <li>High-end sound systems</li>
-        <li>Champagne service and glassware</li>
-        <li>Privacy dividers</li>
-        <li>Climate-controlled luxury</li>
+        <li>LED accent lighting in the Denali</li>
+        <li>Sound system with Bluetooth in the Denali</li>
+        <li>Tinted windows and a quiet ride in the Town Car</li>
+        <li>Climate control</li>
       </ul>
 
       <h3>Best For:</h3>
@@ -126,18 +124,18 @@ const PartyBusVsLimo = () => {
 
       <h3>Entertainment Value</h3>
       <p>
-        <strong>Party Bus Wins:</strong> With dance floors, extensive sound systems, and entertainment 
-        features, party buses turn transportation into part of the event itself.
+        <strong>Party Bus Wins:</strong> With room to move, premium sound systems and LED lighting, 
+        party buses turn transportation into part of the event itself.
       </p>
       <p>
         <strong>Limo Wins:</strong> When conversation and intimate gathering matter more than dancing 
         and loud music, limousines provide the right atmosphere.
       </p>
 
-      <h3>Cost per Person</h3>
+      <h3>Group Size</h3>
       <p>
-        <strong>It depends on headcount:</strong> A party bus has a higher total rental cost, so compare
-        each option's quote divided by your real group size rather than assuming either is cheaper.
+        <strong>It depends on headcount:</strong> Ask us to quote both options for your real group size
+        and compare them side by side before you decide.
       </p>
 
       <h3>Accessibility</h3>
@@ -158,7 +156,6 @@ const PartyBusVsLimo = () => {
         <li>You want to dance and move around</li>
         <li>Energy and fun are top priorities</li>
         <li>You're visiting multiple venues</li>
-        <li>Restroom facilities are important</li>
         <li>You want the journey to be part of the party</li>
       </ul>
 
@@ -195,8 +192,8 @@ const PartyBusVsLimo = () => {
         Both party buses and limousines offer luxury transportation with unique advantages. Your choice 
         should reflect your group size, event type, and celebration style. Consider your priorities - 
         whether that's maximum fun, classic elegance, or practical accommodation - and select the vehicle 
-        that best delivers on those goals. Check our <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> for 
-        detailed rate information.
+        that best delivers on those goals. <Link to="/pricing" className="text-primary hover:underline">Request a free quote</Link> for 
+        either vehicle.
       </p>
       <p>
         When in doubt, consult with your transportation provider. Experienced companies can offer insights 

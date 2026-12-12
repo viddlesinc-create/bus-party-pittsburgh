@@ -143,10 +143,9 @@ const BachelorBacheloretteIdeas = () => {
 
       <h3>Budgeting</h3>
       <ul>
-        <li>Split party bus cost among attendees – check our <Link to="/pricing" className="text-primary hover:underline">party bus rental rates</Link></li>
+        <li>Confirm your headcount early – then <Link to="/pricing" className="text-primary hover:underline">request a party bus quote</Link></li>
         <li>Set expectations for individual spending at venues</li>
         <li>Consider a group fund for shared expenses</li>
-        <li>Factor in gratuity for your driver</li>
       </ul>
 
       <h3>Safety First</h3>

@@ -145,7 +145,6 @@ const Testimonials = () => {
     "image": "https://pittpartybus.com/og-image.jpg",
     "url": "https://pittpartybus.com",
     "telephone": "(412) 385-3877",
-    "priceRange": BUSINESS_INFO.priceRange,
     "address": getSchemaAddress(),
     "geo": getSchemaGeo(),
     // NO aggregateRating / review HERE — deliberately.
@@ -188,7 +187,7 @@ const Testimonials = () => {
             {" "}<Link to="/events" className="text-white hover:underline font-semibold">proms</Link>, 
             {" "}<Link to="/events" className="text-white hover:underline font-semibold">bachelor parties</Link>, and 
             more. Explore our <Link to="/fleet" className="text-white hover:underline font-semibold">fleet</Link>, 
-            check <Link to="/pricing" className="text-white hover:underline font-semibold">pricing</Link>, or 
+            <Link to="/pricing" className="text-white hover:underline font-semibold">request a quote</Link>, or 
             read our <Link to="/blog" className="text-white hover:underline font-semibold">blog</Link> for event planning tips.
           </p>
           
@@ -396,14 +395,14 @@ const Testimonials = () => {
                 <div className="mx-auto mb-4 p-3 bg-hero-gradient rounded-full w-fit">
                   <DollarSign className="h-6 w-6 text-primary-foreground" />
                 </div>
-                <CardTitle>Get Pricing</CardTitle>
+                <CardTitle>Get a Quote</CardTitle>
               </CardHeader>
               <CardContent className="text-center">
                 <p className="text-sm text-muted-foreground mb-4">
-                  Transparent rates and instant online estimates
+                  Free written quotes for your date and group
                 </p>
                 <Button variant="outline" size="sm" className="w-full" asChild>
-                  <Link to="/pricing">See Rates</Link>
+                  <Link to="/pricing">Request a Quote</Link>
                 </Button>
               </CardContent>
             </Card>

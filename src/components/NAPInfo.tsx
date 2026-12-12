@@ -91,7 +91,6 @@ export function NAPInfo({ variant = "full", showIcon = true, className = "" }: N
     >
       <meta itemProp="name" content={BUSINESS_INFO.name} />
       <meta itemProp="description" content={BUSINESS_INFO.description} />
-      <meta itemProp="priceRange" content={BUSINESS_INFO.priceRange} />
       <meta itemProp="url" content={BUSINESS_INFO.website} />
       
       <div 
