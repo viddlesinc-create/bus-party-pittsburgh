@@ -31,7 +31,7 @@
   publish = "dist"
 
 [build.environment]
-  NODE_VERSION = "20"
+  NODE_VERSION = "22"
 
 # Hashed assets are immutable; cache them for a year (parity with the caching
 # the old Apache .htaccess provided).
