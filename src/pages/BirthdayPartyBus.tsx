@@ -26,7 +26,7 @@ const BirthdayPartyBus = () => (
       heading: "Two kinds of birthday booking",
       body: [
         "Sweet sixteens and other teen birthdays run as a dry vehicle, with no alcohol on board for anyone, and parents can ask for that rule in writing before paying a deposit. Any group with a passenger under 21 rides dry.",
-        "Adult birthdays work like any night out: passengers 21 and over may bring their own drinks, we supply ice, cups and cooler space, and the chauffeur checks IDs. Up to three stops are included either way, and decorations or extra stops are priced in your quote. Most birthday groups book four to five hours.",
+        "Adult birthdays work like any night out: passengers 21 and over may bring their own drinks, we supply ice, cups and cooler space, and the chauffeur checks IDs. Up to three stops are included either way, and decorations or extra stops are added to your written quote. Most birthday groups book four to five hours.",
         <>
           Parents can read our{" "}
           <Link to="/blog/party-bus-safety-tips" className="text-primary underline">

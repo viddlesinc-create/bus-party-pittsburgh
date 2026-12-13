@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { BUSINESS_INFO } from "@/lib/business-info";
+import { LOCATION_PAGES } from "@/data/location-pages";
 import { Phone, ShieldCheck, MapPin, Bus, Clock, Users } from "lucide-react";
 
 /**
@@ -90,7 +91,7 @@ const About = () => {
             <p className="text-xl leading-relaxed text-foreground mb-6">
               <strong>{BUSINESS_INFO.name} is a party bus and limousine rental company in
               Pittsburgh, PA, founded in {BUSINESS_INFO.foundingYear}.</strong> We rent
-              chauffeured party buses, stretch limousines, luxury shuttles and private
+              chauffeured party buses, mini party buses, an SUV limo, luxury shuttles and private
               cars for weddings, proms, bachelor and bachelorette parties, corporate
               events, concerts and Steelers, Penguins and Pirates games, across
               Pittsburgh and the surrounding Allegheny County area.
@@ -105,11 +106,10 @@ const About = () => {
             </p>
 
             <p className="text-muted-foreground leading-relaxed">
-              We quote by the hour, with the rate set by vehicle size and date and
-              confirmed in writing before you book, and a rental minimum that varies
-              by vehicle. There
-              are no per-mile surcharges inside our standard service area, and fuel,
-              tolls and the chauffeur are included in the hourly rate.
+              Every booking is quoted individually for the vehicle, the date and the
+              hours, and confirmed in writing before you book, with a rental minimum
+              that varies by vehicle. Fuel, tolls and the chauffeur are part of every
+              booking.
             </p>
           </div>
         </section>
@@ -122,7 +122,7 @@ const About = () => {
               passengers: party buses from 12 up to 30 passengers, Ford mini party buses
               at 12 and 14 passengers, a Denali SUV limo, a Lincoln Town Car, 14- and
               23-passenger luxury shuttles, and Ford Expedition and Lincoln Continental
-              private cars. The full list, with photos, capacities and hourly rates, is
+              private cars. The full list, with photos and capacities, is
               on <Link to="/fleet" className="text-primary underline">our fleet page</Link>.
             </p>
 
@@ -195,12 +195,14 @@ const About = () => {
             </ul>
             <p className="text-muted-foreground leading-relaxed">
               Dedicated pages cover{" "}
-              <Link to="/locations/downtown" className="text-primary underline">Downtown</Link>,{" "}
-              <Link to="/locations/oakland" className="text-primary underline">Oakland</Link>,{" "}
-              <Link to="/locations/south-side" className="text-primary underline">the South Side</Link>,{" "}
-              <Link to="/locations/north-hills" className="text-primary underline">the North Hills</Link>{" "}
-              and{" "}
-              <Link to="/locations/south-hills" className="text-primary underline">the South Hills</Link>.
+              {LOCATION_PAGES.map((page, i) => (
+                <span key={page.slug}>
+                  <Link to={`/locations/${page.slug}`} className="text-primary underline">
+                    {page.label}
+                  </Link>
+                  {i < LOCATION_PAGES.length - 2 ? ", " : i === LOCATION_PAGES.length - 2 ? " and " : ". "}
+                </span>
+              ))}
               Trips outside the standard area are quoted case by case.
             </p>
           </div>
@@ -210,7 +212,7 @@ const About = () => {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl font-bold mb-4">Get a quote</h2>
             <p className="text-muted-foreground mb-6">
-              Tell us the date, the group size and the stops, and we&rsquo;ll price it.
+              Tell us the date, the group size and the stops, and we&rsquo;ll quote it.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mb-8">
               <Button size="lg" asChild>

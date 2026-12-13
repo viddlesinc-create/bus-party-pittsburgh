@@ -27,8 +27,8 @@ const PartyBusSafetyTips = () => {
 
       <h2>Before You Book: Choosing a Safe Company</h2>
       <p>
-        When comparing options, check our <Link to="/pricing" className="text-primary hover:underline">party bus rental rates</Link> for 
-        transparent pricing from a reputable provider.
+        When comparing options, ask each company for a written quote, and{" "}
+        <Link to="/pricing" className="text-primary hover:underline">request a free quote from us</Link> to compare.
       </p>
 
       <h3>Verify Credentials</h3>

@@ -60,14 +60,10 @@ export const BUSINESS_INFO = {
     ],
   },
   
-  // Pricing — deliberately NOT stated anywhere on the site.
-  // This is a lead-generation site; bookings are fulfilled by a partner
-  // operator whose rates are set per quote. Publishing hourly figures here
-  // contradicted the operator's own quotes and confused callers, so the site
-  // states no dollar amounts at all. "$$" is the schema.org price-level symbol
-  // Google accepts for LocalBusiness.priceRange; it names no figure.
-  // scripts/validate-seo.mjs fails the build if a dollar amount reappears.
-  priceRange: "$$",
+  // No pricing of any kind on the site (owner's rule, Dec 2026). Every
+  // booking is quoted individually, so there is deliberately no priceRange
+  // here, not even the "$$" price-level symbol. scripts/validate-seo.mjs
+  // fails the build if a dollar figure, a price level or price talk reappears.
 
   // Founded — used by the footer, /about and LocalBusiness.foundingDate.
   // Confirmed by the owner. Note the operator behind this brand publicly claims

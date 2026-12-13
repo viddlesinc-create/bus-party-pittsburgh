@@ -32,7 +32,6 @@ export const organizationSchema = {
   "alternateName": [
     "Pittsburgh Party Bus",
     "Pitt Party Bus Pittsburgh",
-    "Party Buses Near Me Pittsburgh",
     "Pittsburgh Party Bus Rental",
     "Party Bus Pittsburgh PA"
   ],
@@ -70,7 +69,6 @@ export const organizationSchema = {
       "closes": "23:59"
     }
   ],
-  "priceRange": BUSINESS_INFO.priceRange,
   "areaServed": [
     {
       "@type": "City",
@@ -131,7 +129,7 @@ export const organizationSchema = {
   "makesOffer": [
     {
       "@type": "Offer",
-      "name": "Party Bus Rental Near Me",
+      "name": "Party Bus Rental",
       "description": "Local party bus rentals in Pittsburgh and surrounding areas",
       "areaServed": { "@type": "City", "name": "Pittsburgh" }
     },
@@ -160,7 +158,7 @@ export const organizationSchema = {
         "itemOffered": {
           "@type": "Service",
           "name": "Party Bus Rental",
-          "description": "Luxury party buses for groups of 12-30 passengers with premium sound systems, LED lighting, and full bar setup",
+          "description": "Party buses for groups of 22 to 30 passengers with premium sound systems, LED lighting and climate control",
           "url": "https://pittpartybus.com/fleet"
         }
       },
@@ -169,7 +167,7 @@ export const organizationSchema = {
         "itemOffered": {
           "@type": "Service",
           "name": "Small Party Bus Rental",
-          "description": "Mini party buses for 8-14 passengers, perfect for small groups",
+          "description": "12 and 14 passenger Ford mini party buses for small groups",
           "url": "https://pittpartybus.com/fleet"
         }
       },
@@ -179,7 +177,7 @@ export const organizationSchema = {
           "@type": "Service",
           "name": "Wedding Transportation",
           "description": "Elegant transportation for weddings including bridal party shuttles and guest transportation",
-          "url": "https://pittpartybus.com/events"
+          "url": "https://pittpartybus.com/wedding-party-bus"
         }
       },
       {
@@ -197,7 +195,7 @@ export const organizationSchema = {
           "@type": "Service",
           "name": "Prom & Graduation Transportation",
           "description": "Safe, reliable transportation for students with professional chauffeurs",
-          "url": "https://pittpartybus.com/events"
+          "url": "https://pittpartybus.com/prom-party-bus"
         }
       },
       {
@@ -206,16 +204,43 @@ export const organizationSchema = {
           "@type": "Service",
           "name": "Bachelor & Bachelorette Parties",
           "description": "Premium party bus experiences for unforgettable celebrations",
-          "url": "https://pittpartybus.com/events"
+          "url": "https://pittpartybus.com/bachelor-party-bus"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Sporting Events & Concerts",
-          "description": "Group transportation to Steelers, Penguins, Pirates games and concerts",
-          "url": "https://pittpartybus.com/events"
+          "name": "Game Day Party Bus",
+          "description": "Group transportation to Steelers, Penguins and Pirates games",
+          "url": "https://pittpartybus.com/game-day-party-bus"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Concert Party Bus",
+          "description": "Group transportation to concerts at Pittsburgh venues",
+          "url": "https://pittpartybus.com/concert-party-bus-rental"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Limo Bus Rental",
+          "description": "Chauffeured limo bus rental in Pittsburgh",
+          "url": "https://pittpartybus.com/limo-bus-rental"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Birthday Party Bus",
+          "description": "Party bus rental for birthday celebrations in Pittsburgh",
+          "url": "https://pittpartybus.com/birthday-party-bus"
         }
       }
     ]
@@ -232,7 +257,6 @@ export const organizationSchema = {
   // verifiable source, and then generate them from that source — never inline.
   "knowsAbout": [
     "Party Bus Rental",
-    "Party Buses Near Me",
     "Limousine Service",
     "Wedding Transportation",
     "Prom Transportation",
@@ -242,10 +266,8 @@ export const organizationSchema = {
     "Pittsburgh Transportation",
     "Group Transportation Pittsburgh",
     "Luxury Bus Rental",
-    "Party Bus Pricing",
     "Event Transportation"
   ],
-  "keywords": "party buses near me, party bus pittsburgh, party bus rental pittsburgh, pittsburgh party bus, party buses near me pittsburgh, limo service pittsburgh, wedding transportation pittsburgh, prom party bus pittsburgh, bachelor party bus pittsburgh",
   "slogan": "Pittsburgh's Premier Party Bus & Limo Service",
   "foundingDate": "2010",
   "numberOfEmployees": {
@@ -258,8 +280,6 @@ export const organizationSchema = {
   "amenityFeature": [
     { "@type": "LocationFeatureSpecification", "name": "Premium Sound System", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "LED Lighting", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Bar Setup", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "WiFi", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Climate Control", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Professional Chauffeur", "value": true }
   ],
@@ -305,7 +325,6 @@ export const localBusinessSchema = {
   "email": BUSINESS_INFO.email,
   "address": getSchemaAddress(),
   "geo": getSchemaGeo(),
-  "priceRange": BUSINESS_INFO.priceRange,
   "image": absoluteUrl(BRAND_ASSETS.image.url),
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
@@ -326,15 +345,7 @@ export const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": BUSINESS_INFO.name,
-  "url": BUSINESS_INFO.website,
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": {
-      "@type": "EntryPoint",
-      "urlTemplate": `${BUSINESS_INFO.website}/fleet?search={search_term_string}`
-    },
-    "query-input": "required name=search_term_string"
-  }
+  "url": BUSINESS_INFO.website
 };
 
 export const breadcrumbSchema = (items: Array<{ name: string; url: string }>) => ({

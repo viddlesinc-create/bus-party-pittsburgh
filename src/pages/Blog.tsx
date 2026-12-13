@@ -56,11 +56,11 @@ const Blog = () => {
   const { data: ssrData } = useLoaderData<BlogData>();
   
   const featuredPost = {
-    title: "How Much Does a Party Bus Cost in Pittsburgh? Complete 2024 Guide",
-    excerpt: "Everything you need to know about party bus rental pricing in Pittsburgh, including factors that affect cost, seasonal variations, and money-saving tips.",
+    title: "How Much Does a Party Bus Cost in Pittsburgh? How Quotes Work",
+    excerpt: "How party bus quotes work in Pittsburgh: what decides your quote, what every booking includes and what to have ready when you call.",
     image: pricingGuideImg,
     imageWebP: pricingGuideImgWebP,
-    category: "Pricing Guide",
+    category: "Booking Guide",
     date: "March 15, 2024",
     readTime: "8 min read",
     author: "Pittsburgh Party Bus Team"
@@ -158,7 +158,7 @@ const Blog = () => {
     },
     {
       title: "How to Get an Accurate Party Bus Estimate Online",
-      excerpt: "Learn what information to provide when requesting quotes to get the most accurate pricing estimates.",
+      excerpt: "Learn what information to provide when requesting quotes to get the most accurate quote.",
       image: onlineEstimateImg,
       imageWebP: onlineEstimateImgWebP,
       category: "Booking Tips",
@@ -169,7 +169,7 @@ const Blog = () => {
     },
     {
       title: "Party Buses Near Me: Find the Best Pittsburgh Party Bus Rental",
-      excerpt: "Looking for party buses near me in Pittsburgh? Discover local party bus rental services, pricing, availability, and tips.",
+      excerpt: "Looking for party buses near me in Pittsburgh? Discover local party bus rental services, quotes, availability, and tips.",
       image: fleetShowcaseImg,
       imageWebP: fleetShowcaseImgWebP,
       category: "Local Guide",
@@ -182,7 +182,7 @@ const Blog = () => {
 
   const categories = [
     "All Posts",
-    "Pricing Guide",
+    "Booking Guide",
     "Event Planning", 
     "Vehicle Guide",
     "Wedding Tips",
@@ -213,7 +213,7 @@ const Blog = () => {
           </h1>
           <p className="text-xl text-primary-foreground/90 max-w-3xl mx-auto mb-8">
             Expert tips, event ideas, and insider knowledge for planning the perfect 
-            celebration with luxury transportation in Pittsburgh. Discover <Link to="/pricing" className="text-white hover:underline font-semibold">pricing guides</Link>, 
+            celebration with luxury transportation in Pittsburgh. Request <Link to="/pricing" className="text-white hover:underline font-semibold">free quotes</Link>, 
             explore <Link to="/events" className="text-white hover:underline font-semibold">event planning tips</Link>, 
             learn about our <Link to="/fleet" className="text-white hover:underline font-semibold">vehicle options</Link>, and 
             find answers to your questions. Serving all <Link to="/locations" className="text-white hover:underline font-semibold">Pittsburgh areas</Link>.
@@ -430,7 +430,7 @@ const Blog = () => {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { icon: Heart, title: "Wedding Transportation", count: "12 articles" },
-              { icon: DollarSign, title: "Pricing Guides", count: "8 articles" },
+              { icon: DollarSign, title: "Booking Guides", count: "8 articles" },
               { icon: Users, title: "Party Planning", count: "15 articles" },
               { icon: Shield, title: "Safety Tips", count: "6 articles" },
               { icon: Car, title: "Vehicle Guides", count: "9 articles" },

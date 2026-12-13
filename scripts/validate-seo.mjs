@@ -31,13 +31,16 @@ const FAQ_MIN = 100, FAQ_MAX = 200;
  * before that six contradictory price stories at once) disagreed with the
  * operator's quotes and confused callers, so the site states no dollar
  * amounts at all — not in copy, titles, meta descriptions or JSON-LD.
- * LocalBusiness.priceRange uses the symbol "$$", which names no figure and
- * does not match this pattern.
+ * Since Dec 2026 the owner's rule is no pricing of any kind, so PRICE_TALK
+ * below also fails a price level ("$$", priceRange) and price language.
  *
  * The check runs on the full HTML rather than the visible text so that a
  * figure in <title>, a meta tag or structured data is caught too.
  */
 const DOLLAR_FIGURE = /\$\s?\d[\d,.]*(?:\s?[kKmM]\b)?/g;
+// Price language that must not appear in visible text, the title or the meta
+// description. "We do not publish prices" is allowed; rate talk is not.
+const PRICE_TALK = /\b(?:pricing|hourly rates?|(?:party bus |rental )rates?|per[- ]hour|gratuity|surcharges?|discounts?|hidden fees?|price (?:list|range|guide|tiers?)|cheaper)\b/gi;
 
 /**
  * Largest vehicle we actually operate.
@@ -230,6 +233,12 @@ for (const abs of files) {
   for (const m of scanned.matchAll(DOLLAR_FIGURE)) {
     const ctx = decode(scanned.slice(Math.max(0, m.index - 40), m.index + m[0].length + 30)).replace(/\s+/g, ' ').trim();
     fail(file, `states a dollar figure "${m[0]}" — the site quotes per booking and must not publish prices. Context: "${ctx}"`);
+  }
+  if (/\$\$|priceRange/.test(scanned)) fail(file, 'states a price level ("$$" or priceRange); the site publishes no pricing of any kind');
+  const priceText = [visible, ...titles, ...descs].join(' ');
+  for (const m of priceText.matchAll(PRICE_TALK)) {
+    const ctx = priceText.slice(Math.max(0, m.index - 40), m.index + m[0].length + 30).replace(/\s+/g, ' ').trim();
+    fail(file, `uses price language "${m[0]}" — the site publishes no pricing of any kind. Context: "${ctx}"`);
   }
 
   // No page may advertise a vehicle larger than the one we operate.

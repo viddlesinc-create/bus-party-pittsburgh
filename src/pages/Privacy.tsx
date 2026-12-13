@@ -241,7 +241,7 @@ const Privacy = () => {
                     → View Our Fleet
                   </Link>
                   <Link to="/pricing" className="text-accent hover:underline flex items-center">
-                    → Get Pricing Information
+                    → Get a Free Quote
                   </Link>
                   <Link to="/events" className="text-accent hover:underline flex items-center">
                     → Event Services

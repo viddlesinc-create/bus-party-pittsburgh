@@ -112,7 +112,7 @@ const LimoBusRental = () => {
           <h2 className="text-3xl font-bold text-foreground">What is a limo bus?</h2>
           <p className="text-muted-foreground">
             A limo bus is a bus fitted out like a limousine inside: seating around the walls instead of rows,
-            lighting, a sound system and a bar area, with a chauffeur up front. It carries more people than a
+            lighting and a sound system, with a chauffeur up front. It carries more people than a
             stretch limo and lets everyone face each other, which is why groups of ten or more usually book
             one instead of two or three cars.
           </p>
@@ -181,8 +181,8 @@ const LimoBusRental = () => {
             ))}
           </ul>
           <p className="text-muted-foreground mt-6">
-            Price depends on the vehicle, the date and the hours booked. Our{" "}
-            <Link to="/pricing" className="text-accent hover:underline">pricing page</Link> explains what sets the rate.
+            Every booking is quoted individually for the vehicle, the date and the hours.{" "}
+            <Link to="/pricing" className="text-accent hover:underline">Request a free limo bus quote</Link>.
           </p>
         </div>
       </section>
@@ -209,8 +209,8 @@ const LimoBusRental = () => {
             icon: Heart,
           },
           {
-            title: "Pricing",
-            description: "What sets the hourly rate and the rental minimum.",
+            title: "Get a quote",
+            description: "What we need for your quote, and the rental minimums.",
             href: "/pricing",
             icon: Receipt,
           },

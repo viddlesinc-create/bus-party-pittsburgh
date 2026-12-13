@@ -82,10 +82,9 @@ const Terms = () => {
                 <div>
                   <h3 className="font-semibold text-foreground mb-2">Additional Charges</h3>
                   <ul className="list-disc pl-6 space-y-2">
-                    <li>Gratuity: 18-20% gratuity is customary and appreciated</li>
-                    <li>Extra stops: Up to 3 stops are included; additional stops are priced in your quote</li>
-                    <li>Waiting time: Waiting beyond 15 minutes may be charged, at the rate in your booking agreement</li>
-                    <li>Fuel surcharge: May apply for trips exceeding 50 miles</li>
+                    <li>Extra stops: Up to 3 stops are included; additional stops are added to your written quote</li>
+                    <li>Waiting time: Waiting beyond 15 minutes may be charged, as set out in your booking agreement</li>
+                    <li>Long-distance trips: Trips exceeding 50 miles are quoted separately</li>
                     <li>Cleaning fee: Charged for excessive mess or damage, as set out in your booking agreement</li>
                   </ul>
                 </div>
@@ -204,7 +203,7 @@ const Terms = () => {
                   <h3 className="font-semibold text-foreground mb-2">Service Area</h3>
                   <ul className="list-disc pl-6 space-y-2">
                     <li>We primarily serve <Link to="/locations" className="text-accent hover:underline">Pittsburgh and surrounding Allegheny County areas</Link></li>
-                    <li>Out-of-area trips may require fuel surcharges and extended minimum hours</li>
+                    <li>Out-of-area trips are quoted separately and may require extended minimum hours</li>
                     <li>Long-distance trips must be discussed and approved in advance</li>
                   </ul>
                 </div>
@@ -289,7 +288,7 @@ const Terms = () => {
                     → Browse Our Fleet
                   </Link>
                   <Link to="/pricing" className="text-accent hover:underline flex items-center">
-                    → View Pricing & Packages
+                    → Get a Free Quote
                   </Link>
                   <Link to="/events" className="text-accent hover:underline flex items-center">
                     → Event Types We Serve

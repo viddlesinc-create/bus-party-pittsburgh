@@ -5,8 +5,8 @@ import onlineEstimateImg from "@/assets/blog-online-party-bus-estimate.jpg";
 const AccuratePartyBusEstimate = () => {
   return (
     <BlogPostLayout
-      title="How to Get an Accurate Party Bus Estimate Online"
-      excerpt="Learn what information to provide when requesting quotes to get the most accurate pricing estimates."
+      title="How to Get an Accurate Party Bus Quote in Pittsburgh"
+      excerpt="What to have ready when you ask for a party bus quote in Pittsburgh, and the questions worth asking before you book."
       category="Booking Tips"
       date="February 20, 2024"
       readTime="4 min read"
@@ -15,19 +15,19 @@ const AccuratePartyBusEstimate = () => {
     >
       <h2>Getting Accurate Quotes: The Foundation of Great Planning</h2>
       <p>
-        Nothing is more frustrating than receiving a quote online, only to discover the actual price is 
-        significantly different when you try to book. The key to getting accurate party bus estimates is 
-        providing complete, specific information upfront. Browse our{" "}
+        Nothing is more frustrating than receiving a quote, only to find it no longer fits once the real
+        details come out. The key to getting an accurate party bus quote is providing complete, specific
+        information upfront. Browse our{" "}
         <Link to="/fleet" className="text-primary hover:underline">party bus fleet</Link> to see available vehicles 
-        before requesting a quote. This guide shows you exactly what details to include for quotes that match your actual costs.
+        before requesting a quote. This guide shows you exactly what details to include so the quote matches the trip you actually take.
       </p>
 
       <h2>Essential Information for Accurate Quotes</h2>
 
       <h3>1. Event Date and Time</h3>
       <p>
-        <strong>Why it matters:</strong> Pricing varies significantly based on day of week, time of year, 
-        and specific dates.
+        <strong>Why it matters:</strong> Availability changes with the day of the week, the time of year
+        and specific dates such as prom weekends.
       </p>
       <p><strong>What to provide:</strong></p>
       <ul>
@@ -41,7 +41,7 @@ const AccuratePartyBusEstimate = () => {
 
       <h3>2. Passenger Count</h3>
       <p>
-        <strong>Why it matters:</strong> Vehicle size directly impacts cost. Accurate headcount ensures 
+        <strong>Why it matters:</strong> Your headcount decides the vehicle. An accurate count ensures
         you're quoted the right size vehicle.
       </p>
       <p><strong>What to provide:</strong></p>
@@ -50,13 +50,13 @@ const AccuratePartyBusEstimate = () => {
         <li>Note if number might increase</li>
         <li>Mention if you need room for coats, bags, etc.</li>
       </ul>
-      <p><strong>Tip:</strong> Don't underestimate to get a lower quote. If your group doesn't fit, you'll 
+      <p><strong>Tip:</strong> Don't underestimate your headcount. If your group doesn't fit, you'll
       need a larger vehicle anyway. Be honest about your needs.</p>
 
       <h3>3. Pickup and Drop-off Locations</h3>
       <p>
-        <strong>Why it matters:</strong> Distance traveled affects fuel costs and may incur additional fees 
-        for service outside primary areas.
+        <strong>Why it matters:</strong> The route sets how long the trip takes, and addresses outside
+        the standard service area need to be confirmed before you book.
       </p>
       <p><strong>What to provide:</strong></p>
       <ul>
@@ -68,8 +68,8 @@ const AccuratePartyBusEstimate = () => {
 
       <h3>4. Type of Event</h3>
       <p>
-        <strong>Why it matters:</strong> Different events may have different requirements, availability, 
-        and sometimes pricing structures.
+        <strong>Why it matters:</strong> Different events have different requirements. A prom runs as a
+        dry vehicle, and a wedding often needs extra time for photos.
       </p>
       <p><strong>What to provide:</strong></p>
       <ul>
@@ -80,8 +80,8 @@ const AccuratePartyBusEstimate = () => {
 
       <h3>5. Vehicle Preferences</h3>
       <p>
-        <strong>Why it matters:</strong> Different vehicles have different rates. Luxury options cost more 
-        than standard buses. View our <Link to="/fleet" className="text-primary hover:underline">small party bus</Link> and 
+        <strong>Why it matters:</strong> Vehicles differ in size and features, so say what matters to
+        you. View our <Link to="/fleet" className="text-primary hover:underline">small party bus</Link> and 
         larger vehicle options for comparison.
       </p>
       <p><strong>What to specify:</strong></p>
@@ -143,20 +143,19 @@ const AccuratePartyBusEstimate = () => {
 
       <h3>What's Included?</h3>
       <ul>
-        <li>Driver gratuity</li>
-        <li>Fuel costs</li>
+        <li>The chauffeur</li>
+        <li>Fuel, tolls and insurance</li>
         <li>Standard amenities</li>
-        <li>Basic cleaning</li>
+        <li>How many stops</li>
         <li>Water and ice</li>
       </ul>
 
-      <h3>What's Extra?</h3>
+      <h3>What's Optional?</h3>
       <ul>
-        <li>Overtime charges</li>
+        <li>Extra time on the night</li>
         <li>Additional stops</li>
-        <li>Premium amenities</li>
-        <li>Excessive cleaning fees</li>
-        <li>Tolls or parking</li>
+        <li>Decorations</li>
+        <li>Airport pickups</li>
       </ul>
 
       <h3>Policies to Clarify</h3>
@@ -188,9 +187,9 @@ const AccuratePartyBusEstimate = () => {
         </ul>
         <p><strong>Please include in your quote:</strong></p>
         <ul>
-          <li>Total cost breakdown</li>
-          <li>What's included vs. additional charges</li>
-          <li>Overtime policy and rates</li>
+          <li>The vehicle you are assigning</li>
+          <li>What's included and what's optional</li>
+          <li>What happens if we run over</li>
           <li>Deposit and payment terms</li>
           <li>Cancellation policy</li>
           <li>Your alcohol and decoration policies</li>
@@ -202,7 +201,7 @@ const AccuratePartyBusEstimate = () => {
 
       <h3>Too Vague</h3>
       <ul>
-        <li>No breakdown of costs</li>
+        <li>No written quote</li>
         <li>Unclear what's included</li>
         <li>Missing policy information</li>
         <li>Avoiding specific questions</li>
@@ -210,7 +209,6 @@ const AccuratePartyBusEstimate = () => {
 
       <h3>Too Good to Be True</h3>
       <ul>
-        <li>Significantly lower than other quotes</li>
         <li>Pressure to book immediately</li>
         <li>Reluctance to provide written confirmation</li>
         <li>Won't share licensing/insurance info</li>
@@ -218,8 +216,7 @@ const AccuratePartyBusEstimate = () => {
 
       <h3>Bait and Switch Indicators</h3>
       <ul>
-        <li>Prices "subject to change"</li>
-        <li>Many unlisted potential fees</li>
+        <li>Terms that change after you agree</li>
         <li>Vague vehicle descriptions</li>
         <li>Won't commit to specific vehicle</li>
       </ul>
@@ -238,12 +235,12 @@ const AccuratePartyBusEstimate = () => {
         <li>Similar vehicle quality/age</li>
       </ul>
 
-      <h3>Look Beyond Price</h3>
+      <h3>Look Beyond the Quote</h3>
       <ul>
         <li>Company reputation and reviews</li>
         <li>Responsiveness to your questions</li>
         <li>Professionalism of communication</li>
-        <li>Transparency about all costs</li>
+        <li>A written quote that lists what's included</li>
         <li>Clear policies in writing</li>
       </ul>
 
@@ -274,17 +271,17 @@ const AccuratePartyBusEstimate = () => {
         <li><strong>Be honest:</strong> Accurate info gets accurate quotes</li>
         <li><strong>Be specific:</strong> Details prevent surprises</li>
         <li><strong>Be thorough:</strong> Ask all your questions upfront</li>
-        <li><strong>Be realistic:</strong> Don't lowball numbers to get cheaper quotes</li>
+        <li><strong>Be realistic:</strong> Don't trim the headcount or the hours to make the trip look smaller</li>
         <li><strong>Get it in writing:</strong> Protect yourself with documentation</li>
-        <li><strong>Compare carefully:</strong> Look at total value, not just price</li>
+        <li><strong>Compare carefully:</strong> Look at what each quote includes</li>
         <li><strong>Trust your instincts:</strong> If something seems off, it probably is</li>
       </ul>
 
       <p>
         Getting an accurate party bus quote isn't complicated – it just requires providing complete information 
         and asking the right questions. Companies that are transparent, responsive, and thorough in their 
-        quotes are typically the ones that deliver great service. For a clear understanding of typical costs, 
-        visit our <Link to="/pricing" className="text-primary hover:underline">party bus rental rates</Link> page. 
+        quotes are typically the ones that deliver great service. When you're ready,{" "}
+        <Link to="/pricing" className="text-primary hover:underline">request a free party bus quote</Link>. 
         Take the time to gather accurate quotes, and you'll avoid surprises while finding the perfect party bus 
         for your Pittsburgh celebration.
       </p>

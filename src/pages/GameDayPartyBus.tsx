@@ -68,7 +68,7 @@ const GameDayPartyBus = () => (
         },
         {
           name: "Leave slack on the way home",
-          text: "Overtime, extra innings and a sellout crowd all slow the exit. Booking an extra hour up front costs the same as an extension and removes the risk.",
+          text: "Overtime, extra innings and a sellout crowd all slow the exit. Booking an extra hour up front removes the risk, since an extension on the night depends on the vehicle being free.",
         },
       ],
       note: "Venues are listed as places our groups go, not as partners.",

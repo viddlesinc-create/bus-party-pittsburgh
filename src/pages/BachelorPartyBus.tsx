@@ -25,7 +25,7 @@ const BachelorPartyBus = () => (
       heading: "How a bachelor or bachelorette night works on the bus",
       body: [
         "Passengers 21 and over may bring their own drinks. We supply ice, cups and cooler space, we do not sell alcohol, and the chauffeur checks IDs. If anyone in the group is under 21, the whole vehicle runs dry. Open containers stay on the bus, so the drinking happens between stops.",
-        "Up to three stops are included, and extra stops are priced in your written quote. Most groups book five to six hours and reserve four to eight weeks ahead, earlier for Saturdays in wedding season.",
+        "Up to three stops are included, and extra stops are added to your written quote. Most groups book five to six hours and reserve four to eight weeks ahead, earlier for Saturdays in wedding season.",
         <>
           For route ideas across the South Side, the Strip District and Lawrenceville, read our{" "}
           <Link to="/blog/bachelor-bachelorette-ideas" className="text-primary underline">

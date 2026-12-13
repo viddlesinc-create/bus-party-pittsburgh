@@ -75,8 +75,7 @@ export function LocationPageLayout({
     "areaServed": {
       "@type": "Place",
       "name": areaName
-    },
-    "priceRange": BUSINESS_INFO.priceRange
+    }
     // No aggregateRating — the 5.0/500 that used to sit here was unverifiable and
     // was being repeated on every one of the five location pages. See the note in
     // StructuredData.tsx.
@@ -303,23 +302,23 @@ export function LocationPageLayout({
       </section>
       )}
 
-      {/* Pricing CTA */}
+      {/* Quote CTA */}
       <section className="py-16 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-hero-gradient rounded-2xl p-8 md:p-12 text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground mb-4">
-              {areaName} Party Bus Pricing
+              Get a Free {areaName} Party Bus Quote
             </h2>
             <p className="text-xl text-primary-foreground/90 mb-6 max-w-2xl mx-auto">
-              Get transparent, competitive pricing for party bus rentals in {areaName}. 
-              No hidden fees, no surprises.
+              Every {areaName} booking is quoted individually, in writing, for your date, vehicle and hours.
+              Tell us your headcount and stops and we will quote that exact trip.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button variant="accent" size="lg" asChild>
-                <Link to="/pricing">View Pricing</Link>
+                <Link to="/pricing">Request a Quote</Link>
               </Button>
               <Button variant="outline" size="lg" className="bg-primary-foreground/10 border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-foreground" asChild>
-                <Link to="/blog/party-bus-pricing-guide">Read Pricing Guide</Link>
+                <Link to="/blog/party-bus-pricing-guide">How Quotes Work</Link>
               </Button>
             </div>
           </div>

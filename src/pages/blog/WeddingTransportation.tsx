@@ -86,7 +86,7 @@ const WeddingTransportation = () => {
         <li>Confirm all addresses and timing</li>
         <li>Review contingency plans for weather</li>
         <li>Share transportation details with wedding party</li>
-        <li>Finalize payment and gratuity arrangements</li>
+        <li>Finalize payment arrangements</li>
       </ul>
 
       <h3>1 Week Before</h3>
@@ -162,13 +162,13 @@ const WeddingTransportation = () => {
         <li>Beautiful scenic routes for photos</li>
       </ul>
 
-      <h2>Cost Considerations and Budgeting</h2>
+      <h2>Getting a Wedding Transportation Quote</h2>
       <p>
-        For current <Link to="/pricing" className="text-primary hover:underline">party bus rental rates</Link> and{" "}
-        <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link>, visit our pricing page.
+        Every wedding is quoted individually.{" "}
+        <Link to="/pricing" className="text-primary hover:underline">Request a free wedding party bus quote</Link> with your date, venues and headcount.
       </p>
 
-      <h3>What Drives Wedding Transportation Costs</h3>
+      <h3>What Decides a Wedding Quote</h3>
       <ul>
         <li><strong>Vehicle type:</strong> A limousine for the couple, a party bus for the wedding party and a guest shuttle are each quoted separately</li>
         <li><strong>Hours booked:</strong> Most weddings need five to six hours once photos and the reception exit are counted</li>
@@ -176,7 +176,7 @@ const WeddingTransportation = () => {
         <li><strong>Number of vehicles:</strong> Large guest counts may need a second vehicle or multiple shuttle loops</li>
       </ul>
 
-      <h3>Money-Saving Tips</h3>
+      <h3>Planning Tips</h3>
       <ul>
         <li>Weekday and off-season dates have the most availability</li>
         <li>Combine transportation needs (one vehicle for multiple purposes)</li>
@@ -261,7 +261,7 @@ const WeddingTransportation = () => {
         <li>✓ All vehicles booked and confirmed</li>
         <li>✓ Complete timeline shared with all vendors</li>
         <li>✓ Emergency contact information exchanged</li>
-        <li>✓ Payment and gratuity arrangements finalized</li>
+        <li>✓ Payment arrangements finalized</li>
         <li>✓ Guest transportation information distributed</li>
         <li>✓ Weather contingency plans in place</li>
         <li>✓ Vehicle decoration plans confirmed</li>

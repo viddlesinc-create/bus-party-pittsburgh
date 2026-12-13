@@ -208,16 +208,15 @@ const PromTransportationSafety = () => {
         <li>Curfew adherence</li>
       </ul>
 
-      <h2>Cost vs. Value for Safety</h2>
+      <h2>What Families Get for Prom Night</h2>
 
-      <h3>Investment in Peace of Mind</h3>
+      <h3>Peace of Mind</h3>
       <p>
-        Most prom bookings run four to six hours, and the cost is shared across the group. See our 
-        complete <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> for 
-        current <Link to="/pricing" className="text-primary hover:underline">party bus rental rates</Link>:
+        Most prom bookings run four to six hours, with one vehicle for the whole group.
+        <Link to="/pricing" className="text-primary hover:underline">Request a free prom party bus quote</Link> for your date:
       </p>
       <ul>
-        <li>Cost split evenly among 10-15 students</li>
+        <li>One vehicle for a group of 10-15 students</li>
         <li>Includes all safety features and professional service</li>
         <li>Eliminates teen driving risks entirely</li>
         <li>Provides parent monitoring capabilities</li>
@@ -258,7 +257,7 @@ const PromTransportationSafety = () => {
         <li>Clear contracts with all terms specified</li>
         <li>Multiple contact methods (phone, text, email)</li>
         <li>24/7 emergency support</li>
-        <li>Transparent pricing with no hidden fees</li>
+        <li>A written quote before you book</li>
       </ul>
 
       <h2>Day-of-Prom Safety Checklist</h2>
@@ -314,12 +313,12 @@ const PromTransportationSafety = () => {
       <h2>Final Thoughts for Parents</h2>
       <p>
         Prom night is a milestone you want your teenager to remember fondly for years to come. Professional 
-        transportation ensures those memories are positive ones. By investing in professional prom 
-        transportation, you're not just paying for a ride – you're investing in your teenager's safety, 
-        your own peace of mind, and a celebration that everyone can enjoy without worry.
+        transportation ensures those memories are positive ones. By choosing professional prom 
+        transportation, you're not just booking a ride – you're putting your teenager's safety, 
+        your own peace of mind, and a celebration that everyone can enjoy without worry first.
       </p>
       <p>
-        The small investment in professional transportation provides returns that far exceed the cost: 
+        Professional transportation gives you what matters most: 
         a safe, memorable evening and the knowledge that you've given your teenager the best possible 
         prom experience while maintaining the safety standards you expect.
       </p>

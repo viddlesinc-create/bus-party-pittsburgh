@@ -142,10 +142,10 @@ const Contact = () => {
     },
     {
       question: "Do you provide transportation outside Pittsburgh?",
-      answer: "Yes! We serve all of Pittsburgh and surrounding areas. Long-distance trips may have additional fuel charges."
+      answer: "Yes! We serve all of Pittsburgh and surrounding areas. Long-distance trips are quoted case by case."
     },
     {
-      question: "What's included in the rental price?",
+      question: "What's included in every booking?",
       answer: "Professional chauffeur, fuel, insurance, basic amenities (ice, cups, napkins), and red carpet service."
     },
     {
@@ -178,7 +178,7 @@ const Contact = () => {
             Ready to book your luxury transportation? Have questions about our services? 
             We're here to help make your event planning easy and stress-free. Browse 
             our <Link to="/fleet" className="text-white hover:underline font-semibold">fleet</Link>, 
-            check <Link to="/pricing" className="text-white hover:underline font-semibold">pricing</Link>, 
+            see <Link to="/pricing" className="text-white hover:underline font-semibold">how quotes work</Link>, 
             explore <Link to="/events" className="text-white hover:underline font-semibold">events we serve</Link>, or 
             verify we serve your <Link to="/locations" className="text-white hover:underline font-semibold">area</Link>. 
             Read our <Link to="/blog" className="text-white hover:underline font-semibold">blog</Link> or 
@@ -203,7 +203,7 @@ const Contact = () => {
             <p className="text-xl text-muted-foreground mb-4">
               Multiple ways to reach us - choose what's most convenient for you. Need help deciding on 
               a <Link to="/fleet" className="text-accent hover:underline font-semibold">vehicle</Link>? 
-              Questions about <Link to="/pricing" className="text-accent hover:underline font-semibold">pricing</Link>? 
+              Questions about <Link to="/pricing" className="text-accent hover:underline font-semibold">quotes</Link>? 
               Want to know if we serve your <Link to="/locations" className="text-accent hover:underline font-semibold">area</Link>? 
               We're available 24/7 to assist with all your party bus rental needs.
             </p>

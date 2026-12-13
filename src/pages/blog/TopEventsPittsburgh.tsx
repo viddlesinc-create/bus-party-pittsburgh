@@ -82,7 +82,7 @@ const TopEventsPittsburgh = () => {
         <li>Professional appearance for business events</li>
         <li>Team bonding during travel</li>
         <li>Reliable, punctual service</li>
-        <li>Productive travel time with Wi-Fi</li>
+        <li>Productive travel time together</li>
       </ul>
 
       <h3>6. Concert and Music Festival Transportation</h3>
@@ -175,11 +175,9 @@ const TopEventsPittsburgh = () => {
 
       <h2>Planning Your Pittsburgh Party Bus Event</h2>
       <p>
-        No matter which event you're planning, booking your party bus early ensures availability and the 
-        best <Link to="/pricing" className="text-primary hover:underline">party bus rental rates</Link>. 
-        Consider your group size, desired amenities, and event schedule when selecting your vehicle. 
-        Check our <Link to="/pricing" className="text-primary hover:underline">party bus pricing in Pittsburgh</Link> page 
-        for detailed rate information.
+        No matter which event you're planning, booking your party bus early ensures availability. 
+        Consider your group size, desired amenities, and event schedule when selecting your vehicle, then{" "}
+        <Link to="/pricing" className="text-primary hover:underline">request a free party bus quote</Link> for your date.
       </p>
 
       <h3>Tips for a Successful Event</h3>

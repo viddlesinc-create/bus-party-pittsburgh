@@ -60,15 +60,14 @@ export const locationsLoader: LoaderFunction<LocationsData> = async () => {
   };
 };
 
-// Pricing page data
-// No dollar figures: rates are quoted per booking (see BUSINESS_INFO.priceRange).
+// /pricing is the quote-request page. No pricing of any kind (owner's rule, Dec 2026).
 export type PricingData = PageData;
 
 export const pricingLoader: LoaderFunction<PricingData> = async () => {
   return {
     meta: {
-      title: "Party Bus Pricing & Rates | Pittsburgh Party Bus",
-      description: "How party bus rental pricing works in Pittsburgh: vehicle size, date, hours and rental minimums. Get a free quote for limousines, party buses, and shuttles.",
+      title: "Get a Party Bus Quote in Pittsburgh | Free & Written",
+      description: "Request a free, written party bus quote in Pittsburgh. Tell us your date, headcount and stops and we quote that exact trip. Call (412) 385-3877.",
       canonical: "/pricing"
     },
   };
@@ -108,13 +107,13 @@ export const faqsLoader: LoaderFunction<FAQsData> = async () => {
   return {
     meta: {
       title: "Frequently Asked Questions | Pittsburgh Party Bus",
-      description: "Find answers to common questions about party bus rentals in Pittsburgh. Learn about pricing, booking, vehicle amenities, policies, and more.",
+      description: "Find answers to common questions about party bus rentals in Pittsburgh. Learn about quotes, booking, vehicle amenities, policies, and more.",
       canonical: "/faqs"
     },
     faqCount: 20,
     categories: [
       'Booking & Reservations',
-      'Pricing & Payment',
+      'Quotes & Payment',
       'Vehicle Amenities',
       'Policies & Safety',
       'Service Areas',
