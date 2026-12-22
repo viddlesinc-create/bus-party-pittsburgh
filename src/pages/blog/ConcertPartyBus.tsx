@@ -242,7 +242,7 @@ const ConcertPartyBus = () => {
 
       <h3>One Vehicle for the Group</h3>
       <p>
-        A party bus carries 15-25 people together, which removes the parking, rideshares and
+        A party bus carries 12 to 30 people together, which removes the parking, rideshares and
         designated-driver hassle of everyone driving separately. <Link to="/pricing" className="text-primary hover:underline">Request a free quote</Link> for 
         your concert date.
       </p>

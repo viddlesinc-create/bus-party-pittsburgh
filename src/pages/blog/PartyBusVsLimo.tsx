@@ -36,7 +36,7 @@ const PartyBusVsLimo = () => {
         Party buses excel when it comes to accommodating larger groups:
       </p>
       <ul>
-        <li>Typical capacity: 15-30 passengers</li>
+        <li>Capacity: 12 to 30 passengers, from our 12 and 14 passenger mini party buses to party buses for 22 to 30</li>
         <li>Standing room allows for movement and dancing</li>
         <li>Spacious interior with multiple seating areas</li>
         <li>Room for everyone to mingle and socialize</li>
@@ -71,7 +71,7 @@ const PartyBusVsLimo = () => {
         Limousines provide intimate luxury for smaller groups:
       </p>
       <ul>
-        <li>Typical capacity: 6-20 passengers</li>
+        <li>Capacity: up to 6 passengers in the Lincoln Town Car, or up to 14 in the Denali SUV limo</li>
         <li>Face-to-face seating arrangements</li>
         <li>Intimate, sophisticated atmosphere</li>
         <li>Lower profile for easier venue access</li>

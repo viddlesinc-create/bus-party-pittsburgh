@@ -27,7 +27,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
       "Party bus and limo rental in Pittsburgh for 2 to 30 passengers. Weddings, proms and bachelor parties, quoted per date. Call (412) 385-3877 for a free quote.",
   },
   "/fleet": {
-    title: "Party Bus Fleet Pittsburgh | 12 to 30 Passenger Buses",
+    title: "Party Bus Fleet Pittsburgh | 2 to 30 Passenger Vehicles",
     description:
       "See every party bus, limo and shuttle in our Pittsburgh fleet, with photos, passenger capacities and amenities. Book the right vehicle for your group today.",
   },
