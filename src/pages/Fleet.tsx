@@ -325,7 +325,7 @@ const Fleet = () => {
   return (
     <div className="min-h-screen bg-background">
       <MetaTags 
-        title="Party Bus Fleet Pittsburgh | 12 to 30 Passenger Buses"
+        title="Party Bus Fleet Pittsburgh | 2 to 30 Passenger Vehicles"
         description="See our Pittsburgh fleet: 22 to 30 passenger party buses, 12 and 14 passenger mini buses, a Denali SUV limo, shuttles and private cars, with photos."
         canonical="/fleet"
       />

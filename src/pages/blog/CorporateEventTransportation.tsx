@@ -110,8 +110,8 @@ const CorporateEventTransportation = () => {
         <li>Perfect for airport transfers</li>
       </ul>
 
-      <h3>Mini Coaches and Shuttle Buses</h3>
-      <p><strong>Best for:</strong> 15-25 people, conference shuttles, team outings</p>
+      <h3>Shuttle Buses</h3>
+      <p><strong>Best for:</strong> groups of up to 23 people, conference shuttles, team outings</p>
       <ul>
         <li>Efficient for larger groups</li>
         <li>Keeps the whole group together</li>
