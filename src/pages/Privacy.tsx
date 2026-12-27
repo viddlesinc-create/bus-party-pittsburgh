@@ -183,7 +183,7 @@ const Privacy = () => {
                   <li>Object to processing of your personal information</li>
                 </ul>
                 <p className="mt-4">
-                  To exercise these rights, please contact us at Pittpartybus412@gmail.com or call (412) 385-3877.
+                  To exercise these rights, please contact us at info@pittpartybus.com or call (412) 385-3877.
                 </p>
               </CardContent>
             </Card>
@@ -220,9 +220,9 @@ const Privacy = () => {
                 </p>
                 <div className="space-y-2">
                   <p><strong>Pitt Party Bus</strong></p>
-                  <p>2101 Centre Ave, Pittsburgh, PA 15219</p>
-                  <p>Phone: <a href="tel:4123853877" className="text-accent hover:underline">(412) 385-3877</a></p>
-                  <p>Email: <a href="mailto:Pittpartybus412@gmail.com" className="text-accent hover:underline">Pittpartybus412@gmail.com</a></p>
+                  <p>Pittsburgh, PA 15222</p>
+                  <p>Phone: <a href="tel:+14123853877" className="text-accent hover:underline">(412) 385-3877</a></p>
+                  <p>Email: <a href="mailto:info@pittpartybus.com" className="text-accent hover:underline">info@pittpartybus.com</a></p>
                 </div>
               </CardContent>
             </Card>

@@ -193,7 +193,7 @@ export function LocationPageLayout({
               <CardContent>
                 <p className="text-muted-foreground text-sm">
                   {testimonial
-                    ? `Hundreds of 5-star reviews from ${areaName} residents.`
+                    ? `Local pickups and drop-offs for ${areaName} events, quoted in writing.`
                     : `A professional chauffeur drives every ${areaName} booking, door to door.`}
                 </p>
               </CardContent>

@@ -88,7 +88,7 @@ const WeddingPartyBus = () => (
       ],
       note: (
         <>
-          Call <a href="tel:4123853877" className="text-primary underline">(412) 385-3877</a> and we will name the vehicles and hours the day needs.
+          Call <a href="tel:+14123853877" className="text-primary underline">(412) 385-3877</a> and we will name the vehicles and hours the day needs.
         </>
       ),
     }}

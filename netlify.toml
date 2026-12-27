@@ -62,6 +62,14 @@
 # both /foo and /foo/. The `from` paths below are therefore written bare.
 # ---------------------------------------------------------------------------
 
+# Single-hop canonical host. HTTP www must land on HTTPS apex in one 301,
+# rather than upgrading to HTTPS www and then bouncing to the apex domain.
+[[redirects]]
+  from = "http://www.pittpartybus.com/*"
+  to = "https://pittpartybus.com/:splat"
+  status = 301
+  force = true
+
 # --- Pricing intent ---
 [[redirects]]
   from = "/party-bus-costs"

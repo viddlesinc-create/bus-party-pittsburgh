@@ -56,7 +56,7 @@ const PartyBusesNearMe = () => {
       <h3>Community Reputation</h3>
       <p>
         We've built our reputation serving Pittsburgh families, businesses, and organizations for years. 
-        Our 500+ five-star reviews come from your neighbors, coworkers, and friends. Check out 
+        Neighbors, coworkers, and friends book with us for local events across Greater Pittsburgh. Check out 
         our <Link to="/testimonials" className="text-primary hover:underline">customer testimonials</Link> to 
         see what the Pittsburgh community says about us.
       </p>

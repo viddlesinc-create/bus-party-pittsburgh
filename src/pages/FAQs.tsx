@@ -178,7 +178,7 @@ const FAQs = () => {
             {" "}<Link to="/locations" className="text-white hover:underline font-semibold">service areas</Link>, and 
             rental policies. Planning an <Link to="/events" className="text-white hover:underline font-semibold">event</Link>? 
             Read our <Link to="/blog" className="text-white hover:underline font-semibold">blog guides</Link> for expert tips. 
-            Can't find what you're looking for? Give us a call at <a href="tel:4123853877" className="text-white hover:underline font-semibold">(412) 385-3877</a>!
+            Can't find what you're looking for? Give us a call at <a href="tel:+14123853877" className="text-white hover:underline font-semibold">(412) 385-3877</a>!
           </p>
           
           {/* Search Bar */}
