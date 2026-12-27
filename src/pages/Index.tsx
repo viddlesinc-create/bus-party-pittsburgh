@@ -59,8 +59,8 @@ const Index = () => {
     },
     {
       icon: Trophy,
-      title: "#1 Rated Service",
-      description: "Highest rated party bus service in Pittsburgh with 500+ five-star reviews."
+      title: "Transparent Quotes",
+      description: "Written quotes for your date, vehicle, and hours, with Greater Pittsburgh coverage."
     }
   ];
 
@@ -578,8 +578,8 @@ const Index = () => {
               What Our Customers Say
             </h2>
             <p className="text-xl text-muted-foreground">
-              Don't just take our word for it - read over 500+ five-star reviews from happy Pittsburgh customers. 
-              Visit our <Link to="/testimonials" className="text-accent hover:underline font-semibold">testimonials page</Link> to see why we're the #1 rated party bus service.
+              Read what Pittsburgh customers say about weddings, proms, and nights out with our chauffeurs.
+              Visit our <Link to="/testimonials" className="text-accent hover:underline font-semibold">testimonials page</Link> for more stories from Greater Pittsburgh events.
             </p>
           </div>
           
@@ -710,7 +710,7 @@ const Index = () => {
               className="bg-primary-foreground/10 backdrop-blur-sm border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
               asChild
             >
-              <a href="tel:4123853877">
+              <a href="tel:+14123853877">
                 Call (412) 385-3877
               </a>
             </Button>

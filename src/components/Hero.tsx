@@ -115,7 +115,7 @@ const Hero = () => {
               <div className="flex text-accent">
                 {[...Array(5)].map((_, i) => <Star key={i} className="h-5 w-5 fill-current" />)}
               </div>
-              <span className="ml-2 text-primary-foreground font-medium">Rated #1 in Pittsburgh</span>
+              <span className="ml-2 text-primary-foreground font-medium">Serving Greater Pittsburgh</span>
             </div>
             
             <h1 id="hero-heading" className="text-4xl md:text-6xl font-bold text-primary-foreground mb-6 leading-tight">

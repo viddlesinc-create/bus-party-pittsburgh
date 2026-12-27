@@ -170,7 +170,7 @@ const Events = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="accent" size="xl" className="shadow-glow" asChild>
-              <a href="tel:4123853877">
+              <a href="tel:+14123853877">
                 <Phone className="mr-2 h-5 w-5" />
                 Call (412) 385-3877
               </a>
@@ -468,7 +468,7 @@ const Events = () => {
         title="Ready to Make Your Event Unforgettable?"
         description="Let us handle the transportation while you focus on enjoying your special occasion. Available 24/7 for all your event needs."
         primaryLink={{ text: "Get Free Quote", href: "/contact" }}
-        secondaryLink={{ text: "Call (412) 385-3877", href: "tel:4123853877" }}
+        secondaryLink={{ text: "Call (412) 385-3877", href: "tel:+14123853877" }}
         bgClass="bg-accent"
       />
 

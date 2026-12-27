@@ -83,7 +83,7 @@ const GameDayPartyBus = () => (
       ],
       note: (
         <>
-          Call <a href="tel:4123853877" className="text-primary underline">(412) 385-3877</a> as soon as you have tickets.
+          Call <a href="tel:+14123853877" className="text-primary underline">(412) 385-3877</a> as soon as you have tickets.
         </>
       ),
     }}

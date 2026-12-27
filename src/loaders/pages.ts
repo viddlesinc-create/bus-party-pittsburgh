@@ -131,11 +131,11 @@ export const testimonialsLoader: LoaderFunction<TestimonialsData> = async () => 
   return {
     meta: {
       title: "Customer Reviews & Testimonials | Pittsburgh Party Bus",
-      description: "Read reviews from satisfied customers who chose Pittsburgh Party Bus for their celebrations. 5-star rated party bus and limousine service.",
+      description: "Read customer stories from Pittsburgh celebrations with Pitt Party Bus. Professional chauffeurs, written quotes, and Greater Pittsburgh coverage.",
       canonical: "/testimonials"
     },
-    averageRating: 4.9,
-    totalReviews: 150,
+    averageRating: 0,
+    totalReviews: 0,
   };
 };
 

@@ -122,18 +122,18 @@ const Testimonials = () => {
   ];
 
   const stats = [
-    { number: "500+", label: "5-Star Reviews", icon: Star },
-    { number: "98%", label: "Customer Satisfaction", icon: Trophy },
-    { number: "1000+", label: "Events Completed", icon: Calendar },
+    { number: "Quotes", label: "Written for your date", icon: Star },
+    { number: "Chauffeurs", label: "Professional drivers", icon: Trophy },
+    { number: "Pittsburgh", label: "Greater area coverage", icon: Calendar },
     { number: "24/7", label: "Customer Support", icon: MessageSquare }
   ];
 
   const categories = [
-    { name: "Weddings", count: 150, icon: Heart, color: "bg-rose-100 text-rose-600" },
-    { name: "Proms", count: 89, icon: GraduationCap, color: "bg-blue-100 text-blue-600" },
-    { name: "Bachelor/Bachelorette", count: 123, icon: Users, color: "bg-purple-100 text-purple-600" },
-    { name: "Corporate Events", count: 67, icon: Briefcase, color: "bg-green-100 text-green-600" },
-    { name: "Birthday Parties", count: 94, icon: Camera, color: "bg-yellow-100 text-yellow-600" }
+    { name: "Weddings", icon: Heart, color: "bg-rose-100 text-rose-600" },
+    { name: "Proms", icon: GraduationCap, color: "bg-blue-100 text-blue-600" },
+    { name: "Bachelor/Bachelorette", icon: Users, color: "bg-purple-100 text-purple-600" },
+    { name: "Corporate Events", icon: Briefcase, color: "bg-green-100 text-green-600" },
+    { name: "Birthday Parties", icon: Camera, color: "bg-yellow-100 text-yellow-600" }
   ];
 
   // Enhanced Review Schema for Rich Snippets
@@ -144,15 +144,14 @@ const Testimonials = () => {
     "name": "Pitt Party Bus",
     "image": "https://pittpartybus.com/og-image.jpg",
     "url": "https://pittpartybus.com",
-    "telephone": "(412) 385-3877",
+    "telephone": BUSINESS_INFO.phoneRaw,
     "address": getSchemaAddress(),
     "geo": getSchemaGeo(),
     // NO aggregateRating / review HERE — deliberately.
     //
-    // This page used to mark up a 4.9 rating over 523 reviews plus six named
-    // Review objects. Those numbers also contradicted the 5.0/500 asserted
-    // elsewhere in the codebase, and the business has no Google Business
-    // Profile or other verifiable review source behind either figure.
+    // This page used to mark up an unverified aggregate rating plus six named
+    // Review objects. The business has no Google Business Profile or other
+    // verifiable review source behind those figures.
     // Self-authored review markup violates Google's structured-data policies.
     //
     // The visible testimonial content on this page is intentionally left as-is;
@@ -162,8 +161,8 @@ const Testimonials = () => {
   return (
     <div className="min-h-screen bg-background">
       <MetaTags 
-        title="Reviews & Testimonials - 500+ Five Star Reviews"
-        description="Read real reviews from satisfied customers. Over 500 five-star reviews for our party bus and limousine service in Pittsburgh. See why we're #1 rated."
+        title="Pittsburgh Party Bus Customer Reviews & Testimonials"
+        description="What Pittsburgh customers say about Pitt Party Bus for weddings, proms, and nights out. Professional chauffeurs, written quotes, Greater Pittsburgh coverage."
         canonical="/testimonials"
       />
       <StructuredData data={reviewSchema} />
@@ -197,8 +196,8 @@ const Testimonials = () => {
                 <Star key={i} className="h-8 w-8 fill-current" />
               ))}
             </div>
-            <div className="text-2xl font-bold">4.9/5</div>
-            <div className="text-lg">500+ Reviews</div>
+            <div className="text-2xl font-bold">Customer stories</div>
+            <div className="text-lg">Greater Pittsburgh events</div>
           </div>
         </div>
       </section>
@@ -213,7 +212,7 @@ const Testimonials = () => {
                   <div className="mx-auto mb-4 p-3 bg-hero-gradient rounded-full w-fit">
                     <stat.icon className="h-6 w-6 text-primary-foreground" />
                   </div>
-                  <div className="text-3xl font-bold text-accent mb-2">{stat.number}</div>
+                  <div className="text-2xl font-bold text-accent mb-2">{stat.number}</div>
                   <div className="text-muted-foreground">{stat.label}</div>
                 </CardContent>
               </Card>
@@ -299,7 +298,7 @@ const Testimonials = () => {
                     <category.icon className="h-6 w-6" />
                   </div>
                   <h3 className="font-semibold mb-2">{category.name}</h3>
-                  <p className="text-sm text-muted-foreground">{category.count} reviews</p>
+                  <p className="text-sm text-muted-foreground">Pittsburgh events</p>
                 </CardContent>
               </Card>
             ))}

@@ -6,6 +6,7 @@ import { LastUpdated } from "@/components/LastUpdated";
 import Footer from "@/components/Footer";
 import { Link } from "react-router-dom";
 import { LOCATION_PAGE_SLUGS } from "@/data/location-pages";
+import { getFormattedAddress } from "@/lib/business-info";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -203,7 +204,7 @@ const Locations = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="accent" size="xl" className="shadow-glow" asChild>
-              <a href="tel:4123853877">
+              <a href="tel:+14123853877">
                 <Phone className="mr-2 h-5 w-5" />
                 Call (412) 385-3877
               </a>
@@ -327,7 +328,7 @@ const Locations = () => {
                   <MapPin className="h-5 w-5 text-accent" />
                   <div>
                     <div className="font-semibold">Pitt Party Bus</div>
-                    <div className="text-muted-foreground">2101 Centre Ave, Pittsburgh, PA 15219</div>
+                    <div className="text-muted-foreground">{getFormattedAddress()}</div>
                   </div>
                 </div>
                 <div className="flex items-center space-x-3">

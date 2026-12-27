@@ -112,7 +112,7 @@ const Pricing = () => {
               </Link>
             </Button>
             <Button asChild variant="outline" size="xl" className="bg-primary-foreground/10 border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-foreground backdrop-blur-sm">
-              <a href="tel:4123853877">
+              <a href="tel:+14123853877">
                 <Phone className="mr-2 h-5 w-5" />
                 Call (412) 385-3877
               </a>
@@ -306,7 +306,7 @@ const Pricing = () => {
         title="Ready for Your Free Quote?"
         description="Tell us your date, group size and stops, and we will put together a written quote. No pressure and no obligation."
         primaryLink={{ text: "Get Quote Online", href: "/contact" }}
-        secondaryLink={{ text: "Call (412) 385-3877", href: "tel:4123853877" }}
+        secondaryLink={{ text: "Call (412) 385-3877", href: "tel:+14123853877" }}
         bgClass="bg-accent"
       />
 

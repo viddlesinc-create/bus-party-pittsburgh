@@ -4,7 +4,7 @@
 export const BUSINESS_INFO = {
   name: "Pitt Party Bus",
   legalName: "Pitt Party Bus LLC",
-  description: "Pittsburgh's #1 party bus rental company. Premium party buses and limousines for weddings, proms, bachelor parties, corporate events, and special occasions.",
+  description: "Pittsburgh party bus rental company. Premium party buses and limousines for weddings, proms, bachelor parties, corporate events, and special occasions.",
   
   // Address
   // NOTE: no street address is published. `streetAddress` used to be set to

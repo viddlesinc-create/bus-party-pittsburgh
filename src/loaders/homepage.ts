@@ -13,8 +13,8 @@ export const homepageLoader: LoaderFunction<HomepageData> = async () => {
   // For now, return static data that could be dynamic later
   return {
     featuredVehicles: 12,
-    totalReviews: 500,
-    avgRating: 5.0,
+    totalReviews: 0,
+    avgRating: 0,
     yearsInBusiness: 10,
   };
 };
